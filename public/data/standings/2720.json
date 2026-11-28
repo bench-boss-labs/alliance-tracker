@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-11-28T22:30:36.258Z",
+ "updatedAt": "2026-11-28T22:59:49.420Z",
  "regular": [
   {
    "name": "",
@@ -51,21 +51,6 @@
      "strk": "W2"
     },
     {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97073",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 10,
-     "w": 6,
-     "l": 2,
-     "t": 2,
-     "pts": 14,
-     "gf": 33,
-     "ga": 25,
-     "diff": 8,
-     "l10": "6-2-2",
-     "strk": "W2"
-    },
-    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97068",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -79,6 +64,21 @@
      "diff": 9,
      "l10": "7-3",
      "strk": "W4"
+    },
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97073",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 11,
+     "w": 6,
+     "l": 3,
+     "t": 2,
+     "pts": 14,
+     "gf": 34,
+     "ga": 27,
+     "diff": 7,
+     "l10": "6-3-1",
+     "strk": "L1"
     },
     {
      "team": "Mt. Brydges Cougars",
@@ -114,16 +114,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97071",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 10,
-     "w": 3,
+     "gp": 11,
+     "w": 4,
      "l": 5,
      "t": 2,
-     "pts": 8,
-     "gf": 28,
-     "ga": 26,
-     "diff": 2,
-     "l10": "3-5-2",
-     "strk": "L2"
+     "pts": 10,
+     "gf": 30,
+     "ga": 27,
+     "diff": 3,
+     "l10": "4-4-2",
+     "strk": "W1"
     },
     {
      "team": "Burlington Raiders",

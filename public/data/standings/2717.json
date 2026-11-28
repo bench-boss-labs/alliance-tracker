@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-11-28T22:29:56.415Z",
+ "updatedAt": "2026-11-28T22:58:59.330Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97056",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 10,
+     "gp": 11,
      "w": 9,
-     "l": 0,
+     "l": 1,
      "t": 1,
      "pts": 19,
-     "gf": 61,
-     "ga": 11,
-     "diff": 50,
-     "l10": "9-0-1",
-     "strk": "W8"
+     "gf": 62,
+     "ga": 14,
+     "diff": 48,
+     "l10": "8-1-1",
+     "strk": "L1"
     },
     {
      "team": "Mt. Brydges Cougars",
@@ -66,6 +66,21 @@
      "strk": "W1"
     },
     {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97058",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 11,
+     "w": 6,
+     "l": 3,
+     "t": 2,
+     "pts": 14,
+     "gf": 34,
+     "ga": 23,
+     "diff": 11,
+     "l10": "6-2-2",
+     "strk": "W2"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97061",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -79,21 +94,6 @@
      "diff": 0,
      "l10": "5-3-2",
      "strk": "L1"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97058",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 10,
-     "w": 5,
-     "l": 3,
-     "t": 2,
-     "pts": 12,
-     "gf": 31,
-     "ga": 22,
-     "diff": 9,
-     "l10": "5-3-2",
-     "strk": "W1"
     },
     {
      "team": "Brantford 99ers",
