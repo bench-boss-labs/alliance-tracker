@@ -1580,14 +1580,17 @@
   "start": "2026-11-28T13:30:00-05:00",
   "away": "Lambton Shores Predators",
   "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Bostwick (B)",
   "code": "U10BRS-136",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-11-28/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3198830
+  }
  },
  {
   "id": 2408471,

@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-11-28T18:53:26.257Z",
+ "updatedAt": "2026-11-28T19:43:53.713Z",
  "regular": [
   {
    "name": "East Division",
@@ -149,16 +149,16 @@
      "team": "West London Hawks",
      "teamId": "odb-97180",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 5,
+     "gp": 6,
      "w": 4,
-     "l": 0,
+     "l": 1,
      "t": 1,
      "pts": 9,
      "gf": 15,
-     "ga": 8,
-     "diff": 7,
-     "l10": "4-0-1",
-     "strk": "W1"
+     "ga": 12,
+     "diff": 3,
+     "l10": "4-1-1",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",
