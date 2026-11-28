@@ -1136,14 +1136,17 @@
   "start": "2026-11-28T14:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "PERC (PERC)",
   "code": "U18P139",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2026-11-28/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3198527
+  }
  },
  {
   "id": 2373401,
