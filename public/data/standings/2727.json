@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-11-28T19:14:42.021Z",
+ "updatedAt": "2026-11-28T21:14:45.330Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W1"
     },
     {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97262",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 12,
+     "w": 8,
+     "l": 1,
+     "t": 3,
+     "pts": 19,
+     "gf": 46,
+     "ga": 18,
+     "diff": 28,
+     "l10": "7-1-2",
+     "strk": "T1"
+    },
+    {
      "team": "West London Hawks",
      "teamId": "odb-97257",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -36,34 +51,19 @@
      "strk": "W2"
     },
     {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97262",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 11,
-     "w": 8,
-     "l": 1,
-     "t": 2,
-     "pts": 18,
-     "gf": 45,
-     "ga": 17,
-     "diff": 28,
-     "l10": "7-1-2",
-     "strk": "W2"
-    },
-    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97266",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 12,
+     "gp": 13,
      "w": 7,
      "l": 3,
-     "t": 2,
-     "pts": 16,
-     "gf": 45,
-     "ga": 24,
+     "t": 3,
+     "pts": 17,
+     "gf": 46,
+     "ga": 25,
      "diff": 21,
-     "l10": "6-2-2",
-     "strk": "L1"
+     "l10": "5-2-3",
+     "strk": "T1"
     },
     {
      "team": "Waterloo Wolves",

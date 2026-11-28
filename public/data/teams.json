@@ -512,6 +512,14 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
+  "id": "2714:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
+ },
+ {
   "id": "2714:cambridge-hawks",
   "name": "Cambridge Hawks",
   "divisionId": 2714,
@@ -526,14 +534,6 @@
   "division": "U11 AA-A",
   "association": null,
   "logo": "logos/612db499a971.png"
- },
- {
-  "id": "2714:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2714,
-  "division": "U11 AA-A",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2714:kitchener-jr-rangers-blue",
@@ -1824,20 +1824,20 @@
   "logo": "logos/704c833c6aca.png"
  },
  {
-  "id": "2727:west-london-hawks",
-  "name": "West London Hawks",
-  "divisionId": 2727,
-  "division": "U15 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/2237c5fc46ea.png"
- },
- {
   "id": "2727:st-thomas-jr-stars",
   "name": "St. Thomas Jr Stars",
   "divisionId": 2727,
   "division": "U15 BB",
   "association": null,
   "logo": "logos/612db499a971.png"
+ },
+ {
+  "id": "2727:west-london-hawks",
+  "name": "West London Hawks",
+  "divisionId": 2727,
+  "division": "U15 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/2237c5fc46ea.png"
  },
  {
   "id": "2727:oakridge-aeros",
