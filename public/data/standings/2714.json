@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-11-28T21:13:25.856Z",
+ "updatedAt": "2026-11-28T22:29:26.689Z",
  "regular": [
   {
    "name": "",
@@ -144,16 +144,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97050",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 9,
+     "gp": 10,
      "w": 2,
-     "l": 5,
+     "l": 6,
      "t": 2,
      "pts": 6,
-     "gf": 13,
-     "ga": 35,
-     "diff": -22,
-     "l10": "2-5-2",
-     "strk": "L1"
+     "gf": 15,
+     "ga": 40,
+     "diff": -25,
+     "l10": "2-6-2",
+     "strk": "L2"
     },
     {
      "team": "Kitchener Jr Rangers Blue",
@@ -174,16 +174,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97046",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 9,
-     "w": 0,
+     "gp": 10,
+     "w": 1,
      "l": 9,
      "t": 0,
-     "pts": 0,
-     "gf": 15,
-     "ga": 51,
-     "diff": -36,
-     "l10": "0-9",
-     "strk": "L9"
+     "pts": 2,
+     "gf": 20,
+     "ga": 53,
+     "diff": -33,
+     "l10": "1-9",
+     "strk": "W1"
     }
    ]
   }

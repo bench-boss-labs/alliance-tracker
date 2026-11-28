@@ -1079,14 +1079,17 @@
   "start": "2026-11-28T15:45:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U11S40",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198898
+  }
  },
  {
   "id": 2375374,

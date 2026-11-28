@@ -792,20 +792,20 @@
   "logo": "logos/704c833c6aca.png"
  },
  {
-  "id": "2717:stratford-warriors",
-  "name": "Stratford Warriors",
-  "divisionId": 2717,
-  "division": "U12 AA-A",
-  "association": "Stratford Minor Hockey",
-  "logo": "logos/51ff29ef905f.png"
- },
- {
   "id": "2717:brantford-99ers",
   "name": "Brantford 99ers",
   "divisionId": 2717,
   "division": "U12 AA-A",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
+ },
+ {
+  "id": "2717:stratford-warriors",
+  "name": "Stratford Warriors",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": "Stratford Minor Hockey",
+  "logo": "logos/51ff29ef905f.png"
  },
  {
   "id": "2717:st-thomas-jr-stars",
