@@ -1178,14 +1178,17 @@
   "start": "2026-11-28T13:00:00-05:00",
   "away": "Burlington Raiders",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U10S24",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198879
+  }
  },
  {
   "id": 2390717,

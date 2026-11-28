@@ -696,6 +696,14 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
+  "id": "2716:huron-perth-lakers",
+  "name": "Huron-Perth Lakers",
+  "divisionId": 2716,
+  "division": "U12 AAA",
+  "association": "Huron-Perth Lakers",
+  "logo": "logos/e85b73e63ae2.png"
+ },
+ {
   "id": "2716:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2716,
@@ -718,14 +726,6 @@
   "division": "U12 AAA",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
- },
- {
-  "id": "2716:huron-perth-lakers",
-  "name": "Huron-Perth Lakers",
-  "divisionId": 2716,
-  "division": "U12 AAA",
-  "association": "Huron-Perth Lakers",
-  "logo": "logos/e85b73e63ae2.png"
  },
  {
   "id": "2716:sault-major-jr-greyhounds",
@@ -1816,6 +1816,14 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2727:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2727,
+  "division": "U15 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
+ },
+ {
   "id": "2727:west-london-hawks",
   "name": "West London Hawks",
   "divisionId": 2727,
@@ -1830,14 +1838,6 @@
   "division": "U15 BB",
   "association": null,
   "logo": "logos/612db499a971.png"
- },
- {
-  "id": "2727:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2727,
-  "division": "U15 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2727:oakridge-aeros",

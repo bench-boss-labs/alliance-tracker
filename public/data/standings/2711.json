@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-11-28T00:28:01.750Z",
+ "updatedAt": "2026-11-28T19:13:02.263Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97030",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 10,
-     "w": 7,
+     "gp": 11,
+     "w": 8,
      "l": 3,
      "t": 0,
-     "pts": 14,
-     "gf": 60,
-     "ga": 18,
-     "diff": 42,
+     "pts": 16,
+     "gf": 69,
+     "ga": 19,
+     "diff": 50,
      "l10": "7-3",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Waterloo Wolves",
@@ -174,16 +174,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97294",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 10,
+     "gp": 11,
      "w": 0,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 1,
-     "gf": 16,
-     "ga": 51,
-     "diff": -35,
+     "gf": 17,
+     "ga": 60,
+     "diff": -43,
      "l10": "0-9-1",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Kitchener Jr Rangers Blue",
