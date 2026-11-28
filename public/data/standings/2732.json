@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-11-28T03:07:38.504Z",
+ "updatedAt": "2026-11-28T22:14:35.762Z",
  "regular": [
   {
    "name": "",
@@ -21,21 +21,6 @@
      "strk": "W8"
     },
     {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97116",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 11,
-     "w": 6,
-     "l": 5,
-     "t": 0,
-     "pts": 12,
-     "gf": 41,
-     "ga": 32,
-     "diff": 9,
-     "l10": "6-4",
-     "strk": "W2"
-    },
-    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97114",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -49,6 +34,36 @@
      "diff": 25,
      "l10": "6-3",
      "strk": "W4"
+    },
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97117",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 10,
+     "w": 5,
+     "l": 3,
+     "t": 2,
+     "pts": 12,
+     "gf": 30,
+     "ga": 21,
+     "diff": 9,
+     "l10": "5-3-2",
+     "strk": "W2"
+    },
+    {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97116",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 11,
+     "w": 6,
+     "l": 5,
+     "t": 0,
+     "pts": 12,
+     "gf": 41,
+     "ga": 32,
+     "diff": 9,
+     "l10": "6-4",
+     "strk": "W2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -66,36 +81,6 @@
      "strk": "L1"
     },
     {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97117",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 9,
-     "w": 4,
-     "l": 3,
-     "t": 2,
-     "pts": 10,
-     "gf": 26,
-     "ga": 19,
-     "diff": 7,
-     "l10": "4-3-2",
-     "strk": "W1"
-    },
-    {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97292",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 11,
-     "w": 4,
-     "l": 5,
-     "t": 2,
-     "pts": 10,
-     "gf": 29,
-     "ga": 32,
-     "diff": -3,
-     "l10": "3-5-2",
-     "strk": "W2"
-    },
-    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97119",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -108,6 +93,21 @@
      "ga": 34,
      "diff": -8,
      "l10": "3-3-4",
+     "strk": "L1"
+    },
+    {
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97292",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 12,
+     "w": 4,
+     "l": 6,
+     "t": 2,
+     "pts": 10,
+     "gf": 31,
+     "ga": 36,
+     "diff": -5,
+     "l10": "3-5-2",
      "strk": "L1"
     },
     {

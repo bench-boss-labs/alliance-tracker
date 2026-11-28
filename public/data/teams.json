@@ -640,20 +640,20 @@
   "logo": "logos/2237c5fc46ea.png"
  },
  {
-  "id": "2715:burlington-raiders",
-  "name": "Burlington Raiders",
-  "divisionId": 2715,
-  "division": "U11 BB",
-  "association": "Burlington Raiders Hockey Club",
-  "logo": "logos/8845e5146a9b.png"
- },
- {
   "id": "2715:oakridge-aeros",
   "name": "Oakridge Aeros",
   "divisionId": 2715,
   "division": "U11 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/ae847321ae88.png"
+ },
+ {
+  "id": "2715:burlington-raiders",
+  "name": "Burlington Raiders",
+  "divisionId": 2715,
+  "division": "U11 BB",
+  "association": "Burlington Raiders Hockey Club",
+  "logo": "logos/8845e5146a9b.png"
  },
  {
   "id": "2715:london-bandits",
@@ -880,6 +880,14 @@
   "logo": "logos/612db499a971.png"
  },
  {
+  "id": "2718:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
+ },
+ {
   "id": "2718:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2718,
@@ -894,14 +902,6 @@
   "division": "U12 BB",
   "association": "Burlington Lions Optimist Minor Hockey",
   "logo": "logos/49dba036a6a8.png"
- },
- {
-  "id": "2718:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2718:oakridge-aeros",
@@ -2320,28 +2320,12 @@
   "logo": "logos/08d490425be3.png"
  },
  {
-  "id": "2732:stratford-warriors",
-  "name": "Stratford Warriors",
-  "divisionId": 2732,
-  "division": "U18 AA-A",
-  "association": "Stratford Minor Hockey",
-  "logo": "logos/51ff29ef905f.png"
- },
- {
   "id": "2732:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2732,
   "division": "U18 AA-A",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
- },
- {
-  "id": "2732:woodstock-jr-navy-vets",
-  "name": "Woodstock Jr Navy Vets",
-  "divisionId": 2732,
-  "division": "U18 AA-A",
-  "association": "Woodstock Minor Hockey",
-  "logo": "logos/6c3aa7a1db2c.png"
  },
  {
   "id": "2732:waterloo-wolves",
@@ -2352,12 +2336,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2732:mt-brydges-cougars",
-  "name": "Mt. Brydges Cougars",
+  "id": "2732:stratford-warriors",
+  "name": "Stratford Warriors",
   "divisionId": 2732,
   "division": "U18 AA-A",
-  "association": null,
-  "logo": "logos/0f4ddfdee820.png"
+  "association": "Stratford Minor Hockey",
+  "logo": "logos/51ff29ef905f.png"
+ },
+ {
+  "id": "2732:woodstock-jr-navy-vets",
+  "name": "Woodstock Jr Navy Vets",
+  "divisionId": 2732,
+  "division": "U18 AA-A",
+  "association": "Woodstock Minor Hockey",
+  "logo": "logos/6c3aa7a1db2c.png"
  },
  {
   "id": "2732:sarnia-jr-sting",
@@ -2366,6 +2358,14 @@
   "division": "U18 AA-A",
   "association": "Sarnia Minor Hockey",
   "logo": "logos/704c833c6aca.png"
+ },
+ {
+  "id": "2732:mt-brydges-cougars",
+  "name": "Mt. Brydges Cougars",
+  "divisionId": 2732,
+  "division": "U18 AA-A",
+  "association": null,
+  "logo": "logos/0f4ddfdee820.png"
  },
  {
   "id": "2732:brantford-99ers",

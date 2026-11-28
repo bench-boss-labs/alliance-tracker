@@ -1043,14 +1043,17 @@
   "start": "2026-11-28T15:00:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "RIM Park (Pillers)",
   "code": "U18S84",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198885
+  }
  },
  {
   "id": 2375957,
