@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-11-28T18:54:26.000Z",
+ "updatedAt": "2026-11-28T20:53:45.920Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97196",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 12,
-     "w": 10,
+     "gp": 13,
+     "w": 11,
      "l": 2,
      "t": 0,
-     "pts": 20,
-     "gf": 63,
-     "ga": 24,
-     "diff": 39,
+     "pts": 22,
+     "gf": 66,
+     "ga": 25,
+     "diff": 41,
      "l10": "9-1",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "Burlington Bulldogs Gold",
@@ -69,16 +69,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97194",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 12,
+     "gp": 13,
      "w": 6,
-     "l": 4,
+     "l": 5,
      "t": 2,
      "pts": 14,
-     "gf": 29,
-     "ga": 24,
-     "diff": 5,
+     "gf": 30,
+     "ga": 27,
+     "diff": 3,
      "l10": "5-4-1",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Cambridge Hawks",

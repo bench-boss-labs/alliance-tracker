@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-11-28T02:36:45.162Z",
+ "updatedAt": "2026-11-28T20:55:06.006Z",
  "regular": [
   {
    "name": "",
@@ -84,16 +84,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97097",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 11,
-     "w": 5,
+     "gp": 12,
+     "w": 6,
      "l": 4,
      "t": 2,
-     "pts": 12,
-     "gf": 27,
+     "pts": 14,
+     "gf": 32,
      "ga": 29,
-     "diff": -2,
-     "l10": "5-3-2",
-     "strk": "L1"
+     "diff": 3,
+     "l10": "6-2-2",
+     "strk": "W1"
     },
     {
      "team": "London Jr Knights White",
@@ -174,16 +174,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97098",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 10,
+     "gp": 11,
      "w": 1,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "pts": 3,
      "gf": 18,
-     "ga": 42,
-     "diff": -24,
+     "ga": 47,
+     "diff": -29,
      "l10": "1-8-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",
