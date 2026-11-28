@@ -1436,14 +1436,17 @@
   "start": "2026-11-28T16:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U15BR37",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-11-28/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3198869
+  }
  },
  {
   "id": 2378904,

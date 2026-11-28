@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-11-28T21:14:45.330Z",
+ "updatedAt": "2026-11-28T22:42:17.112Z",
  "regular": [
   {
    "name": "",
@@ -66,6 +66,21 @@
      "strk": "T1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97250",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 12,
+     "w": 7,
+     "l": 4,
+     "t": 1,
+     "pts": 15,
+     "gf": 40,
+     "ga": 32,
+     "diff": 8,
+     "l10": "6-4",
+     "strk": "W1"
+    },
+    {
      "team": "Waterloo Wolves",
      "teamId": "odb-97254",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
@@ -79,21 +94,6 @@
      "diff": 3,
      "l10": "7-3",
      "strk": "W4"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97250",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 11,
-     "w": 6,
-     "l": 4,
-     "t": 1,
-     "pts": 13,
-     "gf": 38,
-     "ga": 32,
-     "diff": 6,
-     "l10": "5-4-1",
-     "strk": "L1"
     },
     {
      "team": "North London Nationals",
@@ -204,16 +204,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97261",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 11,
+     "l": 12,
      "t": 0,
      "pts": 2,
      "gf": 23,
-     "ga": 66,
-     "diff": -43,
+     "ga": 68,
+     "diff": -45,
      "l10": "1-9",
-     "strk": "L5"
+     "strk": "L6"
     }
    ]
   }
