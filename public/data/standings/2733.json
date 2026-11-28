@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-28T03:43:16.189Z",
+ "updatedAt": "2026-11-28T21:42:36.204Z",
  "regular": [
   {
    "name": "",
@@ -9,31 +9,31 @@
      "team": "Waterloo Wolves White",
      "teamId": "odb-97133",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
-     "w": 10,
+     "gp": 14,
+     "w": 11,
      "l": 1,
      "t": 2,
-     "pts": 22,
-     "gf": 52,
-     "ga": 22,
-     "diff": 30,
+     "pts": 24,
+     "gf": 55,
+     "ga": 24,
+     "diff": 31,
      "l10": "8-0-2",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "West London Hawks Gold",
      "teamId": "odb-97126",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 13,
+     "gp": 14,
      "w": 10,
-     "l": 1,
+     "l": 2,
      "t": 2,
      "pts": 22,
-     "gf": 65,
-     "ga": 32,
-     "diff": 33,
-     "l10": "9-0-1",
-     "strk": "W1"
+     "gf": 67,
+     "ga": 35,
+     "diff": 32,
+     "l10": "8-1-1",
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
