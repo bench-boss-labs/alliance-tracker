@@ -1040,20 +1040,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2719:cambridge-hawks",
-  "name": "Cambridge Hawks",
-  "divisionId": 2719,
-  "division": "U13 AAA",
-  "association": "Cambridge Minor Hockey",
-  "logo": "logos/e0787358df89.png"
- },
- {
   "id": "2719:elgin-middlesex-canucks",
   "name": "Elgin-Middlesex Canucks",
   "divisionId": 2719,
   "division": "U13 AAA",
   "association": "Elgin-Middlesex Canucks",
   "logo": "logos/2573db2f4749.png"
+ },
+ {
+  "id": "2719:cambridge-hawks",
+  "name": "Cambridge Hawks",
+  "divisionId": 2719,
+  "division": "U13 AAA",
+  "association": "Cambridge Minor Hockey",
+  "logo": "logos/e0787358df89.png"
  },
  {
   "id": "2719:sault-major-jr-greyhounds",
