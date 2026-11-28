@@ -1481,14 +1481,17 @@
   "start": "2026-11-28T13:30:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 13,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U14P70",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-11-28/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3198630
+  }
  },
  {
   "id": 2374763,

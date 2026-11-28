@@ -1232,14 +1232,17 @@
   "start": "2026-11-28T13:30:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U10S74",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-11-28/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198882
+  }
  },
  {
   "id": 2376180,

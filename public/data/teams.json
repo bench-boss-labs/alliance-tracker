@@ -176,20 +176,20 @@
   "logo": "logos/51ff29ef905f.png"
  },
  {
-  "id": "2711:burlington-raiders",
-  "name": "Burlington Raiders",
-  "divisionId": 2711,
-  "division": "U10 AA-A",
-  "association": "Burlington Raiders Hockey Club",
-  "logo": "logos/8845e5146a9b.png"
- },
- {
   "id": "2711:kitchener-jr-rangers-blue",
   "name": "Kitchener Jr Rangers Blue",
   "divisionId": 2711,
   "division": "U10 AA-A",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
+ },
+ {
+  "id": "2711:burlington-raiders",
+  "name": "Burlington Raiders",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": "Burlington Raiders Hockey Club",
+  "logo": "logos/8845e5146a9b.png"
  },
  {
   "id": "2712:burlington-bulldogs-blue",
