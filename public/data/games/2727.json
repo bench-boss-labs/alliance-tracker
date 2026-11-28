@@ -1421,14 +1421,17 @@
   "start": "2026-11-28T15:15:00-05:00",
   "away": "North London Nationals",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rec Complex (Rec Complex)",
   "code": "U15BR89",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-11-28/15:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3198868
+  }
  },
  {
   "id": 2378854,

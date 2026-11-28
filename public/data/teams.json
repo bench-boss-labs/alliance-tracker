@@ -1552,14 +1552,6 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2724:north-london-nationals",
-  "name": "North London Nationals",
-  "divisionId": 2724,
-  "division": "U14 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/41275c8a7241.png"
- },
- {
   "id": "2724:lambeth-lancers",
   "name": "Lambeth Lancers",
   "divisionId": 2724,
@@ -1574,6 +1566,14 @@
   "division": "U14 BB",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
+ },
+ {
+  "id": "2724:north-london-nationals",
+  "name": "North London Nationals",
+  "divisionId": 2724,
+  "division": "U14 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/41275c8a7241.png"
  },
  {
   "id": "2724:west-london-hawks",
@@ -1840,6 +1840,14 @@
   "logo": "logos/2237c5fc46ea.png"
  },
  {
+  "id": "2727:waterloo-wolves",
+  "name": "Waterloo Wolves",
+  "divisionId": 2727,
+  "division": "U15 BB",
+  "association": "Waterloo Minor Hockey",
+  "logo": "logos/1953df906ca9.png"
+ },
+ {
   "id": "2727:oakridge-aeros",
   "name": "Oakridge Aeros",
   "divisionId": 2727,
@@ -1854,14 +1862,6 @@
   "division": "U15 BB",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
- },
- {
-  "id": "2727:waterloo-wolves",
-  "name": "Waterloo Wolves",
-  "divisionId": 2727,
-  "division": "U15 BB",
-  "association": "Waterloo Minor Hockey",
-  "logo": "logos/1953df906ca9.png"
  },
  {
   "id": "2727:north-london-nationals",
@@ -2352,12 +2352,12 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
-  "id": "2732:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
+  "id": "2732:brantford-99ers",
+  "name": "Brantford 99ers",
   "divisionId": 2732,
   "division": "U18 AA-A",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2732:mt-brydges-cougars",
@@ -2368,12 +2368,12 @@
   "logo": "logos/0f4ddfdee820.png"
  },
  {
-  "id": "2732:brantford-99ers",
-  "name": "Brantford 99ers",
+  "id": "2732:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
   "divisionId": 2732,
   "division": "U18 AA-A",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2732:st-thomas-jr-stars",
