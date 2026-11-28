@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-11-28T04:23:20.281Z",
+ "updatedAt": "2026-11-28T23:28:27.814Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-97019",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 17,
-     "w": 10,
+     "gp": 18,
+     "w": 11,
      "l": 6,
      "t": 0,
-     "pts": 21,
-     "gf": 77,
-     "ga": 62,
-     "diff": 15,
-     "l10": "5-5-0",
-     "strk": "W1"
+     "pts": 23,
+     "gf": 82,
+     "ga": 64,
+     "diff": 18,
+     "l10": "6-4-0",
+     "strk": "W2"
     },
     {
      "team": "London Jr Knights",
@@ -114,16 +114,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-97020",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 11,
+     "l": 12,
      "t": 0,
      "pts": 2,
-     "gf": 26,
-     "ga": 60,
-     "diff": -34,
+     "gf": 28,
+     "ga": 65,
+     "diff": -37,
      "l10": "1-9-0",
-     "strk": "L5"
+     "strk": "L6"
     }
    ]
   }
