@@ -1223,14 +1223,17 @@
   "start": "2026-11-28T16:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U13S10",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-11-28/16:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198713
+  }
  },
  {
   "id": 2375550,
