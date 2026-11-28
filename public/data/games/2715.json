@@ -1370,14 +1370,17 @@
   "start": "2026-11-28T10:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "London Bandits",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U11BR54",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3197832
+  }
  },
  {
   "id": 2379358,
@@ -1385,14 +1388,17 @@
   "start": "2026-11-28T12:15:00-05:00",
   "away": "Burlington Raiders",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U11BR15",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-11-28/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3197833
+  }
  },
  {
   "id": 2379386,

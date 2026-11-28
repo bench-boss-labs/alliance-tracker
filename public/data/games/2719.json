@@ -1289,14 +1289,17 @@
   "start": "2026-11-28T11:30:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 10,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U13P148",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-11-28/11:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3197834
+  }
  },
  {
   "id": 2374538,

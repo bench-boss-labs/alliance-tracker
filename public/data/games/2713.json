@@ -1025,14 +1025,17 @@
   "start": "2026-11-28T12:15:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U11P73",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-11-28/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3197799
+  }
  },
  {
   "id": 2373636,

@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-11-18T02:53:58.607Z",
+ "updatedAt": "2026-11-28T18:55:26.183Z",
  "regular": [
   {
    "name": "",
@@ -204,31 +204,31 @@
      "team": "London Bandits",
      "teamId": "odb-97211",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
      "l": 10,
-     "t": 0,
-     "pts": 4,
-     "gf": 35,
-     "ga": 69,
+     "t": 1,
+     "pts": 5,
+     "gf": 37,
+     "ga": 71,
      "diff": -34,
-     "l10": "1-9",
-     "strk": "L7"
+     "l10": "1-8-1",
+     "strk": "T1"
     },
     {
      "team": "Cambridge Hawks",
      "teamId": "odb-97219",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 11,
+     "gp": 12,
      "w": 2,
      "l": 9,
-     "t": 0,
-     "pts": 4,
-     "gf": 18,
-     "ga": 56,
+     "t": 1,
+     "pts": 5,
+     "gf": 20,
+     "ga": 58,
      "diff": -38,
-     "l10": "2-8",
-     "strk": "W1"
+     "l10": "2-7-1",
+     "strk": "T1"
     },
     {
      "team": "Stratford Warriors",

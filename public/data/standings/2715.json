@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-11-22T21:29:25.278Z",
+ "updatedAt": "2026-11-28T18:54:26.000Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97192",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 11,
-     "w": 10,
+     "gp": 12,
+     "w": 11,
      "l": 0,
      "t": 1,
-     "pts": 21,
-     "gf": 46,
-     "ga": 15,
-     "diff": 31,
+     "pts": 23,
+     "gf": 53,
+     "ga": 17,
+     "diff": 36,
      "l10": "9-0-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -96,6 +96,21 @@
      "strk": "L1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97205",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 11,
+     "w": 6,
+     "l": 5,
+     "t": 0,
+     "pts": 12,
+     "gf": 30,
+     "ga": 30,
+     "diff": 0,
+     "l10": "5-5",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97190",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -109,21 +124,6 @@
      "diff": 6,
      "l10": "5-4-1",
      "strk": "L1"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97205",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 10,
-     "w": 5,
-     "l": 5,
-     "t": 0,
-     "pts": 10,
-     "gf": 26,
-     "ga": 29,
-     "diff": -3,
-     "l10": "5-5",
-     "strk": "L3"
     },
     {
      "team": "Waterloo Wolves",
@@ -174,16 +174,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97199",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 11,
+     "gp": 12,
      "w": 1,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 3,
-     "gf": 26,
-     "ga": 52,
-     "diff": -26,
+     "gf": 28,
+     "ga": 59,
+     "diff": -31,
      "l10": "1-8-1",
-     "strk": "L6"
+     "strk": "L7"
     },
     {
      "team": "Oakridge Aeros",
@@ -204,16 +204,16 @@
      "team": "London Bandits",
      "teamId": "odb-97200",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 11,
+     "gp": 12,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 0,
      "pts": 2,
-     "gf": 25,
-     "ga": 65,
-     "diff": -40,
+     "gf": 26,
+     "ga": 69,
+     "diff": -43,
      "l10": "1-9",
-     "strk": "L5"
+     "strk": "L6"
     }
    ]
   }
