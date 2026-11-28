@@ -1499,14 +1499,17 @@
   "start": "2026-11-28T15:00:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Sarnia-Lambton Jr Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U14P146",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-11-28/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3198631
+  }
  },
  {
   "id": 2374735,

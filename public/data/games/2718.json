@@ -1730,14 +1730,17 @@
   "start": "2026-11-28T17:30:00-05:00",
   "away": "West London Hawks",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U12BR81",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-11-28/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199454
+  }
  },
  {
   "id": 2377936,
@@ -1745,14 +1748,17 @@
   "start": "2026-11-28T17:30:00-05:00",
   "away": "Burlington Bulldogs Gold",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U12BR22",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-11-28/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199455
+  }
  },
  {
   "id": 2377981,

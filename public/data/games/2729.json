@@ -1286,14 +1286,17 @@
   "start": "2026-11-28T16:30:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U16S127",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-11-28/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198481
+  }
  },
  {
   "id": 2375781,
