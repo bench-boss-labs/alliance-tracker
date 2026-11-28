@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-11-28T08:59:43.298Z",
+ "updatedAt": "2026-11-28T20:39:13.917Z",
  "regular": [
   {
    "name": "",
@@ -54,31 +54,31 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97044",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 10,
+     "gp": 11,
      "w": 6,
      "l": 4,
-     "t": 0,
-     "pts": 12,
-     "gf": 32,
-     "ga": 23,
+     "t": 1,
+     "pts": 13,
+     "gf": 35,
+     "ga": 26,
      "diff": 9,
-     "l10": "6-4",
-     "strk": "W1"
+     "l10": "5-4-1",
+     "strk": "T1"
     },
     {
      "team": "Waterloo Wolves",
      "teamId": "odb-97047",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 9,
+     "gp": 10,
      "w": 6,
      "l": 3,
-     "t": 0,
-     "pts": 12,
-     "gf": 28,
-     "ga": 21,
+     "t": 1,
+     "pts": 13,
+     "gf": 31,
+     "ga": 24,
      "diff": 7,
-     "l10": "6-3",
-     "strk": "W1"
+     "l10": "6-3-1",
+     "strk": "T1"
     },
     {
      "team": "Brantford 99ers",

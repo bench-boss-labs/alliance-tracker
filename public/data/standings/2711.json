@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-11-28T20:08:28.959Z",
+ "updatedAt": "2026-11-28T20:38:23.798Z",
  "regular": [
   {
    "name": "",
@@ -203,5 +203,211 @@
    ]
   }
  ],
- "playoffs": null
+ "playoffs": [
+  {
+   "name": "Bristol",
+   "rows": [
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97026",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Burlington Raiders",
+     "teamId": "odb-97294",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97036",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97303",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97029",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97033",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    }
+   ]
+  },
+  {
+   "name": "Constellation",
+   "rows": [
+    {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97030",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "London Jr Knights White",
+     "teamId": "odb-97031",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97293",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97032",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97037",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97034",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97035",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    }
+   ]
+  }
+ ]
 }
