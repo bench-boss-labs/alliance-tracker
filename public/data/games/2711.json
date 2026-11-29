@@ -1301,14 +1301,17 @@
   "start": "2026-11-29T11:15:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U10S22",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-11-29/11:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3200235
+  }
  },
  {
   "id": 2376173,
