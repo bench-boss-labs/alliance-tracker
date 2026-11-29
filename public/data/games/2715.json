@@ -1478,14 +1478,17 @@
   "start": "2026-11-29T16:00:00-05:00",
   "away": "Burlington Raiders",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Carling (A)",
   "code": "U11BR24",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2026-11-29/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201484
+  }
  },
  {
   "id": 2379399,
