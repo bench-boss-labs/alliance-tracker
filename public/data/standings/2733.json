@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-29T21:23:55.434Z",
+ "updatedAt": "2026-11-29T23:09:25.186Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97123",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 13,
+     "gp": 14,
      "w": 11,
      "l": 2,
-     "t": 0,
-     "pts": 22,
-     "gf": 70,
-     "ga": 29,
+     "t": 1,
+     "pts": 23,
+     "gf": 73,
+     "ga": 32,
      "diff": 41,
-     "l10": "8-2",
-     "strk": "W4"
+     "l10": "7-2-1",
+     "strk": "T1"
     },
     {
      "team": "West London Hawks Gold",
@@ -51,6 +51,21 @@
      "strk": "L1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97128",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 12,
+     "w": 7,
+     "l": 2,
+     "t": 3,
+     "pts": 17,
+     "gf": 46,
+     "ga": 24,
+     "diff": 22,
+     "l10": "5-2-3",
+     "strk": "T1"
+    },
+    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97124",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -64,21 +79,6 @@
      "diff": 31,
      "l10": "6-3-1",
      "strk": "T1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97128",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 11,
-     "w": 7,
-     "l": 2,
-     "t": 2,
-     "pts": 16,
-     "gf": 43,
-     "ga": 21,
-     "diff": 22,
-     "l10": "6-2-2",
-     "strk": "W5"
     },
     {
      "team": "West London Hawks Black",

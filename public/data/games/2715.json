@@ -1496,14 +1496,17 @@
   "start": "2026-11-29T17:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Bostwick (A)",
   "code": "U11BR53",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-11-29/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201485
+  }
  },
  {
   "id": 2379403,
