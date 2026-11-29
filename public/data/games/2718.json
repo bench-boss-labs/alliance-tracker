@@ -1856,14 +1856,17 @@
   "start": "2026-11-29T14:00:00-05:00",
   "away": "Burlington Raiders",
   "home": "Burlington Bulldogs Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Mountainside (Mountainside)",
   "code": "U12BR91",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4336/2026-11-29/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3202959
+  }
  },
  {
   "id": 2377894,
