@@ -2152,12 +2152,12 @@
   "logo": "logos/ae847321ae88.png"
  },
  {
-  "id": "2730:burlington-bulldogs-gold",
-  "name": "Burlington Bulldogs Gold",
+  "id": "2730:brantford-99ers",
+  "name": "Brantford 99ers",
   "divisionId": 2730,
   "division": "U16 BB",
-  "association": "Burlington Lions Optimist Minor Hockey",
-  "logo": "logos/49dba036a6a8.png"
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2730:st-thomas-jr-stars",
@@ -2168,20 +2168,20 @@
   "logo": "logos/612db499a971.png"
  },
  {
+  "id": "2730:burlington-bulldogs-gold",
+  "name": "Burlington Bulldogs Gold",
+  "divisionId": 2730,
+  "division": "U16 BB",
+  "association": "Burlington Lions Optimist Minor Hockey",
+  "logo": "logos/49dba036a6a8.png"
+ },
+ {
   "id": "2730:kitchener-jr-rangers-red",
   "name": "Kitchener Jr Rangers Red",
   "divisionId": 2730,
   "division": "U16 BB",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
- },
- {
-  "id": "2730:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2730,
-  "division": "U16 BB",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2730:cambridge-hawks",
