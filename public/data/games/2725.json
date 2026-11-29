@@ -1481,14 +1481,17 @@
   "start": "2026-11-29T13:30:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U15P49",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-11-29/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3201684
+  }
  },
  {
   "id": 2374921,
