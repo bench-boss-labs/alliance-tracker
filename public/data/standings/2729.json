@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-11-29T02:26:28.060Z",
+ "updatedAt": "2026-11-29T02:56:02.455Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97109",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
-     "w": 11,
+     "gp": 14,
+     "w": 12,
      "l": 1,
      "t": 1,
-     "pts": 23,
-     "gf": 65,
-     "ga": 19,
-     "diff": 46,
+     "pts": 25,
+     "gf": 71,
+     "ga": 20,
+     "diff": 51,
      "l10": "8-1-1",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Mt. Brydges Cougars",
@@ -129,16 +129,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97108",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 15,
+     "gp": 16,
      "w": 4,
-     "l": 9,
+     "l": 10,
      "t": 2,
      "pts": 10,
-     "gf": 41,
-     "ga": 72,
-     "diff": -31,
+     "gf": 42,
+     "ga": 78,
+     "diff": -36,
      "l10": "2-7-1",
-     "strk": "L6"
+     "strk": "L7"
     },
     {
      "team": "London Jr Knights White",
