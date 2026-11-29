@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-11-29T18:09:04.467Z",
+ "updatedAt": "2026-11-29T19:06:51.340Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "T1"
     },
     {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97220",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 15,
+     "w": 10,
+     "l": 3,
+     "t": 2,
+     "pts": 22,
+     "gf": 71,
+     "ga": 47,
+     "diff": 24,
+     "l10": "6-3-1",
+     "strk": "W2"
+    },
+    {
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97432",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -49,21 +64,6 @@
      "diff": 44,
      "l10": "8-1-1",
      "strk": "L1"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97220",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 14,
-     "w": 9,
-     "l": 3,
-     "t": 2,
-     "pts": 20,
-     "gf": 62,
-     "ga": 46,
-     "diff": 16,
-     "l10": "6-3-1",
-     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -204,16 +204,16 @@
      "team": "London Bandits",
      "teamId": "odb-97211",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 13,
+     "gp": 14,
      "w": 2,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "pts": 5,
-     "gf": 37,
-     "ga": 71,
-     "diff": -34,
+     "gf": 38,
+     "ga": 80,
+     "diff": -42,
      "l10": "1-8-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",
