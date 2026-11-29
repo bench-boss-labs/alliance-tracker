@@ -1634,14 +1634,17 @@
   "start": "2026-11-28T20:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Lambeth Lancers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Lambeth (Lambeth)",
   "code": "U18BR205",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199451
+  }
  },
  {
   "id": 2379277,
