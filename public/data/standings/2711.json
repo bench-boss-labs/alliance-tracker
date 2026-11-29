@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-11-29T18:07:34.849Z",
+ "updatedAt": "2026-11-29T20:15:50.603Z",
  "regular": [
   {
    "name": "",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97036",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 11,
+     "gp": 12,
      "w": 2,
      "l": 9,
-     "t": 0,
-     "pts": 4,
-     "gf": 20,
-     "ga": 89,
+     "t": 1,
+     "pts": 5,
+     "gf": 23,
+     "ga": 92,
      "diff": -69,
-     "l10": "1-9",
-     "strk": "L2"
+     "l10": "1-8-1",
+     "strk": "T1"
     },
     {
      "team": "Stratford Warriors",
@@ -189,16 +189,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97294",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 11,
+     "gp": 12,
      "w": 0,
      "l": 10,
-     "t": 1,
-     "pts": 1,
-     "gf": 17,
-     "ga": 60,
+     "t": 2,
+     "pts": 2,
+     "gf": 20,
+     "ga": 63,
      "diff": -43,
-     "l10": "0-9-1",
-     "strk": "L5"
+     "l10": "0-8-2",
+     "strk": "T1"
     }
    ]
   }
