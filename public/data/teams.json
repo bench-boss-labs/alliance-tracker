@@ -912,20 +912,20 @@
   "logo": "logos/ae847321ae88.png"
  },
  {
-  "id": "2718:burlington-bulldogs-blue",
-  "name": "Burlington Bulldogs Blue",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Burlington Lions Optimist Minor Hockey",
-  "logo": "logos/49dba036a6a8.png"
- },
- {
   "id": "2718:brantford-99ers",
   "name": "Brantford 99ers",
   "divisionId": 2718,
   "division": "U12 BB",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
+ },
+ {
+  "id": "2718:burlington-bulldogs-blue",
+  "name": "Burlington Bulldogs Blue",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Burlington Lions Optimist Minor Hockey",
+  "logo": "logos/49dba036a6a8.png"
  },
  {
   "id": "2718:west-london-hawks",
@@ -2048,12 +2048,12 @@
   "logo": "logos/d5124fd4f472.png"
  },
  {
-  "id": "2729:london-jr-knights-green",
-  "name": "London Jr Knights Green",
+  "id": "2729:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
   "divisionId": 2729,
   "division": "U16 AA-A",
-  "association": "London Jr Knights",
-  "logo": "logos/08d490425be3.png"
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2729:st-thomas-jr-stars",
@@ -2064,20 +2064,20 @@
   "logo": "logos/612db499a971.png"
  },
  {
+  "id": "2729:london-jr-knights-green",
+  "name": "London Jr Knights Green",
+  "divisionId": 2729,
+  "division": "U16 AA-A",
+  "association": "London Jr Knights",
+  "logo": "logos/08d490425be3.png"
+ },
+ {
   "id": "2729:kitchener-jr-rangers-red",
   "name": "Kitchener Jr Rangers Red",
   "divisionId": 2729,
   "division": "U16 AA-A",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
- },
- {
-  "id": "2729:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2729,
-  "division": "U16 AA-A",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2729:cambridge-hawks",

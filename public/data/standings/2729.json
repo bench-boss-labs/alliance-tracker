@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-11-29T20:45:54.452Z",
+ "updatedAt": "2026-11-29T23:57:47.949Z",
  "regular": [
   {
    "name": "",
@@ -51,19 +51,19 @@
      "strk": "W2"
     },
     {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97105",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 10,
-     "w": 6,
-     "l": 3,
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97107",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 13,
+     "w": 7,
+     "l": 5,
      "t": 1,
-     "pts": 13,
-     "gf": 44,
-     "ga": 25,
-     "diff": 19,
+     "pts": 15,
+     "gf": 50,
+     "ga": 48,
+     "diff": 2,
      "l10": "6-3-1",
-     "strk": "L2"
+     "strk": "W3"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -81,6 +81,21 @@
      "strk": "W2"
     },
     {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97105",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 10,
+     "w": 6,
+     "l": 3,
+     "t": 1,
+     "pts": 13,
+     "gf": 44,
+     "ga": 25,
+     "diff": 19,
+     "l10": "6-3-1",
+     "strk": "L2"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97104",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -96,34 +111,19 @@
      "strk": "L1"
     },
     {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97107",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 12,
-     "w": 6,
-     "l": 5,
-     "t": 1,
-     "pts": 13,
-     "gf": 44,
-     "ga": 45,
-     "diff": -1,
-     "l10": "6-3-1",
-     "strk": "W2"
-    },
-    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97103",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
+     "gp": 15,
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 3,
      "pts": 13,
-     "gf": 39,
-     "ga": 40,
-     "diff": -1,
-     "l10": "4-3-3",
-     "strk": "L1"
+     "gf": 42,
+     "ga": 46,
+     "diff": -4,
+     "l10": "3-4-3",
+     "strk": "L2"
     },
     {
      "team": "Stratford Warriors",

@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-11-29T22:47:27.317Z",
+ "updatedAt": "2026-11-29T23:56:07.807Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97077",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 11,
+     "gp": 12,
      "w": 7,
      "l": 2,
-     "t": 2,
-     "pts": 16,
-     "gf": 37,
-     "ga": 25,
+     "t": 3,
+     "pts": 17,
+     "gf": 39,
+     "ga": 27,
      "diff": 12,
      "l10": "6-2-2",
-     "strk": "L1"
+     "strk": "T1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -159,16 +159,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97078",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 11,
+     "gp": 12,
      "w": 2,
      "l": 9,
-     "t": 0,
-     "pts": 4,
-     "gf": 23,
-     "ga": 40,
+     "t": 1,
+     "pts": 5,
+     "gf": 25,
+     "ga": 42,
      "diff": -17,
-     "l10": "2-8",
-     "strk": "L5"
+     "l10": "2-7-1",
+     "strk": "T1"
     },
     {
      "team": "Waterloo Wolves",

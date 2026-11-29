@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-11-29T20:31:58.640Z",
+ "updatedAt": "2026-11-29T23:54:57.940Z",
  "regular": [
   {
    "name": "",
@@ -126,6 +126,21 @@
      "strk": "W1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97206",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 14,
+     "w": 4,
+     "l": 8,
+     "t": 2,
+     "pts": 10,
+     "gf": 39,
+     "ga": 62,
+     "diff": -23,
+     "l10": "3-6-1",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97218",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -138,21 +153,6 @@
      "ga": 59,
      "diff": -6,
      "l10": "2-6-2",
-     "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97206",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 13,
-     "w": 3,
-     "l": 8,
-     "t": 2,
-     "pts": 8,
-     "gf": 34,
-     "ga": 62,
-     "diff": -28,
-     "l10": "2-7-1",
      "strk": "L1"
     },
     {
@@ -189,16 +189,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97212",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 13,
+     "gp": 14,
      "w": 3,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 7,
      "gf": 32,
-     "ga": 52,
-     "diff": -20,
+     "ga": 57,
+     "diff": -25,
      "l10": "2-7-1",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "London Bandits",
