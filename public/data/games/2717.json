@@ -1307,14 +1307,17 @@
   "start": "2026-11-29T12:15:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U12S53",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-11-29/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3200347
+  }
  },
  {
   "id": 2375475,
@@ -1322,14 +1325,17 @@
   "start": "2026-11-29T13:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Rec Complex (Rec Complex)",
   "code": "U12S73",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-11-29/13:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3201722
+  }
  },
  {
   "id": 2375441,

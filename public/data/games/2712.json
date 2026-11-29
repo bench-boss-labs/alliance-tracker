@@ -1616,14 +1616,17 @@
   "start": "2026-11-28T15:45:00-05:00",
   "away": "South Kent Lightning",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Clearwater (Blue)",
   "code": "U10BRS-155",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3198832
+  }
  },
  {
   "id": 2379492,
