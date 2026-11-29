@@ -1208,14 +1208,17 @@
   "start": "2026-11-29T15:15:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U18P14",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3202964
+  }
  },
  {
   "id": 2373333,

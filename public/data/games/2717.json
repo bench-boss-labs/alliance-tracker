@@ -1361,13 +1361,16 @@
   "start": "2026-11-29T16:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 15,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12S77",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-11-29/16:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3201724
+  }
  }
 ]
