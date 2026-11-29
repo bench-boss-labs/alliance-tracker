@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-11-29T20:33:28.660Z",
+ "updatedAt": "2026-11-29T23:46:07.773Z",
  "regular": [
   {
    "name": "",
@@ -84,31 +84,31 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97250",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 12,
+     "gp": 13,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 1,
      "pts": 15,
      "gf": 40,
-     "ga": 32,
-     "diff": 8,
+     "ga": 36,
+     "diff": 4,
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "North London Nationals",
      "teamId": "odb-97256",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 12,
-     "w": 4,
+     "gp": 13,
+     "w": 5,
      "l": 5,
      "t": 3,
-     "pts": 11,
-     "gf": 46,
+     "pts": 13,
+     "gf": 50,
      "ga": 36,
-     "diff": 10,
-     "l10": "2-5-3",
-     "strk": "L2"
+     "diff": 14,
+     "l10": "3-5-2",
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",

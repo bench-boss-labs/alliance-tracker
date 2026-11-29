@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-29T23:09:25.186Z",
+ "updatedAt": "2026-11-29T23:46:27.817Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "T1"
     },
     {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97132",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 12,
+     "w": 5,
+     "l": 5,
+     "t": 2,
+     "pts": 12,
+     "gf": 42,
+     "ga": 33,
+     "diff": 9,
+     "l10": "5-3-2",
+     "strk": "W1"
+    },
+    {
      "team": "West London Hawks Black",
      "teamId": "odb-97129",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -109,21 +124,6 @@
      "diff": -8,
      "l10": "2-5-3",
      "strk": "T1"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97132",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 11,
-     "w": 4,
-     "l": 5,
-     "t": 2,
-     "pts": 10,
-     "gf": 34,
-     "ga": 33,
-     "diff": 1,
-     "l10": "4-4-2",
-     "strk": "L2"
     },
     {
      "team": "Burlington Bulldogs Blue",
@@ -234,16 +234,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-98278",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "pts": 3,
      "gf": 19,
-     "ga": 64,
-     "diff": -45,
-     "l10": "1-8-1",
-     "strk": "L8"
+     "ga": 72,
+     "diff": -53,
+     "l10": "0-9-1",
+     "strk": "L9"
     }
    ]
   }
