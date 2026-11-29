@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-11-28T22:40:37.046Z",
+ "updatedAt": "2026-11-29T09:03:04.760Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96991",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 15,
-     "w": 11,
+     "gp": 16,
+     "w": 12,
      "l": 3,
      "t": 1,
-     "pts": 23,
-     "gf": 57,
-     "ga": 27,
-     "diff": 30,
+     "pts": 25,
+     "gf": 61,
+     "ga": 28,
+     "diff": 33,
      "l10": "7-2-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Sun County Panthers",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96987",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 13,
+     "gp": 14,
      "w": 7,
-     "l": 6,
+     "l": 7,
      "t": 0,
      "pts": 14,
-     "gf": 44,
-     "ga": 33,
-     "diff": 11,
-     "l10": "5-5",
-     "strk": "L2"
+     "gf": 45,
+     "ga": 37,
+     "diff": 8,
+     "l10": "4-6",
+     "strk": "L3"
     },
     {
      "team": "London Jr Knights",

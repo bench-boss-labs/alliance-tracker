@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-11-29T01:56:31.846Z",
+ "updatedAt": "2026-11-29T09:06:56.190Z",
  "regular": [
   {
    "name": "",
@@ -66,34 +66,34 @@
      "strk": "W1"
     },
     {
-     "team": "Sarnia-Lambton Jr Sting",
-     "teamId": "odb-97022",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 20,
-     "w": 7,
-     "l": 12,
-     "t": 0,
-     "pts": 15,
-     "gf": 67,
-     "ga": 91,
-     "diff": -24,
-     "l10": "4-5-1",
-     "strk": "L1"
-    },
-    {
      "team": "Brantford 99ers",
      "teamId": "odb-97018",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
-     "w": 7,
+     "gp": 16,
+     "w": 8,
      "l": 8,
      "t": 0,
-     "pts": 14,
-     "gf": 59,
-     "ga": 68,
-     "diff": -9,
-     "l10": "4-6-0",
-     "strk": "W4"
+     "pts": 16,
+     "gf": 64,
+     "ga": 70,
+     "diff": -6,
+     "l10": "5-5-0",
+     "strk": "W5"
+    },
+    {
+     "team": "Sarnia-Lambton Jr Sting",
+     "teamId": "odb-97022",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
+     "gp": 21,
+     "w": 7,
+     "l": 13,
+     "t": 0,
+     "pts": 15,
+     "gf": 69,
+     "ga": 96,
+     "diff": -27,
+     "l10": "3-6-1",
+     "strk": "L2"
     },
     {
      "team": "Windsor Jr Spitfires",

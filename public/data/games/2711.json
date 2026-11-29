@@ -1351,5 +1351,20 @@
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-11-29/14:30",
   "type": "regular",
   "gamesheet": null
+ },
+ {
+  "id": 2469013,
+  "divisionId": 2711,
+  "start": "2026-12-06T13:00:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Civic Centre",
+  "code": "U10B10",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
  }
 ]

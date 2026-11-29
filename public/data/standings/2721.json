@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-11-28T23:57:06.441Z",
+ "updatedAt": "2026-11-29T09:02:39.049Z",
  "regular": [
   {
    "name": "",
@@ -96,6 +96,21 @@
      "strk": "W3"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97231",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 12,
+     "w": 6,
+     "l": 5,
+     "t": 1,
+     "pts": 13,
+     "gf": 37,
+     "ga": 33,
+     "diff": 4,
+     "l10": "5-4-1",
+     "strk": "T1"
+    },
+    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97230",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -111,34 +126,19 @@
      "strk": "T1"
     },
     {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97231",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 11,
-     "w": 6,
-     "l": 5,
-     "t": 0,
-     "pts": 12,
-     "gf": 36,
-     "ga": 32,
-     "diff": 4,
-     "l10": "6-4",
-     "strk": "W1"
-    },
-    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97227",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 9,
+     "gp": 10,
      "w": 5,
      "l": 4,
-     "t": 0,
-     "pts": 10,
-     "gf": 28,
-     "ga": 29,
+     "t": 1,
+     "pts": 11,
+     "gf": 29,
+     "ga": 30,
      "diff": -1,
-     "l10": "5-4",
-     "strk": "L3"
+     "l10": "5-4-1",
+     "strk": "T1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
