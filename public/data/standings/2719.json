@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-11-29T22:09:21.454Z",
+ "updatedAt": "2026-11-29T23:13:51.210Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96973",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 15,
-     "w": 14,
+     "gp": 16,
+     "w": 15,
      "l": 0,
      "t": 1,
-     "pts": 29,
-     "gf": 104,
-     "ga": 11,
-     "diff": 93,
+     "pts": 31,
+     "gf": 109,
+     "ga": 14,
+     "diff": 95,
      "l10": "10-0",
-     "strk": "W14"
+     "strk": "W15"
     },
     {
      "team": "Brantford 99ers",
@@ -54,16 +54,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96977",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 12,
+     "gp": 13,
      "w": 8,
-     "l": 2,
+     "l": 3,
      "t": 2,
      "pts": 18,
-     "gf": 64,
-     "ga": 32,
-     "diff": 32,
-     "l10": "7-2-1",
-     "strk": "L1"
+     "gf": 67,
+     "ga": 37,
+     "diff": 30,
+     "l10": "6-3-1",
+     "strk": "L2"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
