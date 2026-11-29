@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-28T21:42:36.204Z",
+ "updatedAt": "2026-11-29T00:27:22.950Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W2"
     },
     {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97123",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 13,
+     "w": 11,
+     "l": 2,
+     "t": 0,
+     "pts": 22,
+     "gf": 70,
+     "ga": 29,
+     "diff": 41,
+     "l10": "8-2",
+     "strk": "W4"
+    },
+    {
      "team": "West London Hawks Gold",
      "teamId": "odb-97126",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -34,21 +49,6 @@
      "diff": 32,
      "l10": "8-1-1",
      "strk": "L1"
-    },
-    {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97123",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 12,
-     "w": 10,
-     "l": 2,
-     "t": 0,
-     "pts": 20,
-     "gf": 66,
-     "ga": 26,
-     "diff": 40,
-     "l10": "8-2",
-     "strk": "W3"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -144,16 +144,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97131",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 10,
+     "gp": 11,
      "w": 3,
-     "l": 4,
+     "l": 5,
      "t": 3,
      "pts": 9,
-     "gf": 24,
-     "ga": 38,
-     "diff": -14,
-     "l10": "3-4-3",
-     "strk": "T1"
+     "gf": 27,
+     "ga": 42,
+     "diff": -15,
+     "l10": "3-5-2",
+     "strk": "L1"
     },
     {
      "team": "Burlington Bulldogs White",
