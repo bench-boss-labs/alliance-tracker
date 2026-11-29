@@ -1391,14 +1391,17 @@
   "start": "2026-11-28T18:30:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U13BR32",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199458
+  }
  },
  {
   "id": 2378061,
