@@ -1688,14 +1688,17 @@
   "start": "2026-11-29T17:00:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U18BR59",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-11-29/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201650
+  }
  },
  {
   "id": 2379265,
