@@ -1445,14 +1445,17 @@
   "start": "2026-11-28T19:00:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Sault Major Jr Greyhounds",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U15P46",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-11-28/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3199491
+  }
  },
  {
   "id": 2375113,
