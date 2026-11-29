@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-11-28T23:27:57.786Z",
+ "updatedAt": "2026-11-28T23:59:06.550Z",
  "regular": [
   {
    "name": "",
@@ -129,16 +129,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97270",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 13,
+     "gp": 14,
      "w": 6,
      "l": 5,
-     "t": 2,
-     "pts": 14,
-     "gf": 36,
-     "ga": 33,
+     "t": 3,
+     "pts": 15,
+     "gf": 38,
+     "ga": 35,
      "diff": 3,
      "l10": "5-3-2",
-     "strk": "L1"
+     "strk": "T1"
     },
     {
      "team": "Burlington Bulldogs White",
@@ -234,16 +234,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97279",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 12,
+     "gp": 13,
      "w": 0,
      "l": 11,
-     "t": 1,
-     "pts": 1,
-     "gf": 17,
-     "ga": 80,
+     "t": 2,
+     "pts": 2,
+     "gf": 19,
+     "ga": 82,
      "diff": -63,
-     "l10": "0-9-1",
-     "strk": "L8"
+     "l10": "0-8-2",
+     "strk": "T1"
     }
    ]
   }

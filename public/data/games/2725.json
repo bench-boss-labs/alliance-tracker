@@ -1409,14 +1409,17 @@
   "start": "2026-11-28T17:00:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "RIM Park (Pillers)",
   "code": "U15P51",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3199012
+  }
  },
  {
   "id": 2375103,
@@ -1424,14 +1427,17 @@
   "start": "2026-11-28T17:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U15P84",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-11-28/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3199011
+  }
  },
  {
   "id": 2381549,
