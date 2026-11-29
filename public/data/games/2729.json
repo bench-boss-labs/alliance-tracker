@@ -1304,14 +1304,17 @@
   "start": "2026-11-28T19:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Sportsworld (Prac)",
   "code": "U16S60",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2026-11-28/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3199494
+  }
  },
  {
   "id": 2375804,
@@ -1319,14 +1322,17 @@
   "start": "2026-11-28T19:30:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U16S75",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3199495
+  }
  },
  {
   "id": 2375872,
