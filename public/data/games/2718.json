@@ -1784,14 +1784,17 @@
   "start": "2026-11-28T18:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U12BR20",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199457
+  }
  },
  {
   "id": 2377984,

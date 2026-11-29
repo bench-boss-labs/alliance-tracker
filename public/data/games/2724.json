@@ -1802,14 +1802,17 @@
   "start": "2026-11-28T19:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U14BR24",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-11-28/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199468
+  }
  },
  {
   "id": 2378180,
@@ -1817,14 +1820,17 @@
   "start": "2026-11-28T19:30:00-05:00",
   "away": "Brantford 99ers",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 12,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U14BR60",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3199469
+  }
  },
  {
   "id": 2378107,

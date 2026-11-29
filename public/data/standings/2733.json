@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-29T00:27:22.950Z",
+ "updatedAt": "2026-11-29T01:46:59.945Z",
  "regular": [
   {
    "name": "",
@@ -51,6 +51,21 @@
      "strk": "L1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97128",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 11,
+     "w": 7,
+     "l": 2,
+     "t": 2,
+     "pts": 16,
+     "gf": 43,
+     "ga": 21,
+     "diff": 22,
+     "l10": "6-2-2",
+     "strk": "W5"
+    },
+    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97124",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -66,34 +81,19 @@
      "strk": "W1"
     },
     {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97128",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 10,
-     "w": 6,
-     "l": 2,
-     "t": 2,
-     "pts": 14,
-     "gf": 40,
-     "ga": 20,
-     "diff": 20,
-     "l10": "6-2-2",
-     "strk": "W4"
-    },
-    {
      "team": "West London Hawks Black",
      "teamId": "odb-97129",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 10,
+     "gp": 11,
      "w": 4,
-     "l": 3,
+     "l": 4,
      "t": 3,
      "pts": 11,
-     "gf": 36,
-     "ga": 29,
-     "diff": 7,
-     "l10": "4-3-3",
-     "strk": "T1"
+     "gf": 37,
+     "ga": 32,
+     "diff": 5,
+     "l10": "3-4-3",
+     "strk": "L1"
     },
     {
      "team": "Waterloo Wolves Gold",
@@ -156,6 +156,21 @@
      "strk": "L1"
     },
     {
+     "team": "Burlington Raiders",
+     "teamId": "odb-98275",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "gp": 10,
+     "w": 2,
+     "l": 4,
+     "t": 4,
+     "pts": 8,
+     "gf": 24,
+     "ga": 34,
+     "diff": -10,
+     "l10": "2-4-4",
+     "strk": "T1"
+    },
+    {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97127",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -169,21 +184,6 @@
      "diff": -22,
      "l10": "3-6-1",
      "strk": "W1"
-    },
-    {
-     "team": "Burlington Raiders",
-     "teamId": "odb-98275",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 9,
-     "w": 2,
-     "l": 4,
-     "t": 3,
-     "pts": 7,
-     "gf": 22,
-     "ga": 32,
-     "diff": -10,
-     "l10": "2-4-3",
-     "strk": "L3"
     },
     {
      "team": "Oakridge Aeros",
@@ -219,16 +219,16 @@
      "team": "North London Nationals",
      "teamId": "odb-98277",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 10,
+     "gp": 11,
      "w": 2,
      "l": 8,
-     "t": 0,
-     "pts": 4,
-     "gf": 19,
-     "ga": 41,
+     "t": 1,
+     "pts": 5,
+     "gf": 21,
+     "ga": 43,
      "diff": -22,
-     "l10": "2-8",
-     "strk": "L1"
+     "l10": "2-7-1",
+     "strk": "T1"
     },
     {
      "team": "Stratford Warriors",
