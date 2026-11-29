@@ -1528,6 +1528,14 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
+  "id": "2724:waterloo-wolves",
+  "name": "Waterloo Wolves",
+  "divisionId": 2724,
+  "division": "U14 BB",
+  "association": "Waterloo Minor Hockey",
+  "logo": "logos/1953df906ca9.png"
+ },
+ {
   "id": "2724:sarnia-jr-sting",
   "name": "Sarnia Jr. Sting",
   "divisionId": 2724,
@@ -1542,14 +1550,6 @@
   "division": "U14 BB",
   "association": "Cambridge Minor Hockey",
   "logo": "logos/e0787358df89.png"
- },
- {
-  "id": "2724:waterloo-wolves",
-  "name": "Waterloo Wolves",
-  "divisionId": 2724,
-  "division": "U14 BB",
-  "association": "Waterloo Minor Hockey",
-  "logo": "logos/1953df906ca9.png"
  },
  {
   "id": "2724:lambeth-lancers",
@@ -1624,20 +1624,20 @@
   "logo": "logos/d5124fd4f472.png"
  },
  {
-  "id": "2725:elgin-middlesex-canucks",
-  "name": "Elgin-Middlesex Canucks",
-  "divisionId": 2725,
-  "division": "U15 AAA",
-  "association": "Elgin-Middlesex Canucks",
-  "logo": "logos/2573db2f4749.png"
- },
- {
   "id": "2725:chatham-kent-cyclones",
   "name": "Chatham-Kent Cyclones",
   "divisionId": 2725,
   "division": "U15 AAA",
   "association": "Chatham-Kent Cyclones",
   "logo": "logos/b0bd0d065caa.png"
+ },
+ {
+  "id": "2725:elgin-middlesex-canucks",
+  "name": "Elgin-Middlesex Canucks",
+  "divisionId": 2725,
+  "division": "U15 AAA",
+  "association": "Elgin-Middlesex Canucks",
+  "logo": "logos/2573db2f4749.png"
  },
  {
   "id": "2725:kitchener-jr-rangers",
