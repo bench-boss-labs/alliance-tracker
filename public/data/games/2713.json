@@ -1097,14 +1097,17 @@
   "start": "2026-11-29T12:00:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Galt Arena (Galt Arena)",
   "code": "U11P42",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-11-29/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3200250
+  }
  },
  {
   "id": 2373690,
