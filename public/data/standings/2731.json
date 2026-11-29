@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-11-29T09:06:56.190Z",
+ "updatedAt": "2026-11-29T19:39:58.108Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 18,
-     "w": 16,
+     "gp": 19,
+     "w": 17,
      "l": 2,
      "t": 0,
-     "pts": 32,
-     "gf": 97,
+     "pts": 34,
+     "gf": 105,
      "ga": 31,
-     "diff": 66,
+     "diff": 74,
      "l10": "9-1-0",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -99,16 +99,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97025",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 16,
+     "gp": 17,
      "w": 6,
-     "l": 10,
+     "l": 11,
      "t": 0,
      "pts": 12,
      "gf": 49,
-     "ga": 82,
-     "diff": -33,
+     "ga": 90,
+     "diff": -41,
      "l10": "4-6-0",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Huron-Perth Lakers",

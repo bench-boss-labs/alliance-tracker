@@ -1442,14 +1442,17 @@
   "start": "2026-11-29T13:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U11BR49",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-11-29/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201482
+  }
  },
  {
   "id": 2379322,

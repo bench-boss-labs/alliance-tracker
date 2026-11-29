@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-11-29T18:55:25.899Z",
+ "updatedAt": "2026-11-29T19:36:08.394Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97042",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 10,
-     "w": 8,
+     "gp": 11,
+     "w": 9,
      "l": 2,
      "t": 0,
-     "pts": 16,
-     "gf": 59,
+     "pts": 18,
+     "gf": 63,
      "ga": 30,
-     "diff": 29,
+     "diff": 33,
      "l10": "8-2",
-     "strk": "W6"
+     "strk": "W7"
     },
     {
      "team": "London Jr Knights White",
@@ -129,16 +129,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97049",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 10,
+     "gp": 11,
      "w": 2,
-     "l": 6,
+     "l": 7,
      "t": 2,
      "pts": 6,
      "gf": 25,
-     "ga": 53,
-     "diff": -28,
+     "ga": 57,
+     "diff": -32,
      "l10": "2-6-2",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "St. Thomas Jr Stars",
