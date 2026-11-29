@@ -1343,14 +1343,17 @@
   "start": "2026-11-29T15:15:00-05:00",
   "away": "Cambridge Hawks",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12S45",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-11-29/15:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3201723
+  }
  },
  {
   "id": 2375435,

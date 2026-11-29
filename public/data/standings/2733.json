@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-11-29T03:06:29.802Z",
+ "updatedAt": "2026-11-29T21:23:55.434Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves White",
      "teamId": "odb-97133",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
-     "w": 11,
+     "gp": 15,
+     "w": 12,
      "l": 1,
      "t": 2,
-     "pts": 24,
-     "gf": 55,
-     "ga": 24,
-     "diff": 31,
+     "pts": 26,
+     "gf": 58,
+     "ga": 25,
+     "diff": 33,
      "l10": "8-0-2",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Cambridge Hawks",
@@ -189,16 +189,16 @@
      "team": "Lambeth Lancers",
      "teamId": "odb-98279",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 6,
+     "l": 7,
      "t": 5,
      "pts": 7,
-     "gf": 22,
-     "ga": 50,
-     "diff": -28,
-     "l10": "1-4-5",
-     "strk": "T2"
+     "gf": 23,
+     "ga": 53,
+     "diff": -30,
+     "l10": "0-5-5",
+     "strk": "L1"
     },
     {
      "team": "Oakridge Aeros",

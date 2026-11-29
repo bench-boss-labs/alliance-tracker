@@ -1652,14 +1652,17 @@
   "start": "2026-11-29T14:45:00-05:00",
   "away": "Lambeth Lancers",
   "home": "Waterloo Wolves White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rec Complex (Rec Complex)",
   "code": "U18BR123",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-11-29/14:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201648
+  }
  },
  {
   "id": 2379111,
