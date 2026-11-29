@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-11-28T22:29:26.689Z",
+ "updatedAt": "2026-11-29T18:55:25.899Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97286",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 10,
-     "w": 9,
+     "gp": 11,
+     "w": 10,
      "l": 1,
      "t": 0,
-     "pts": 18,
-     "gf": 66,
-     "ga": 26,
-     "diff": 40,
+     "pts": 20,
+     "gf": 74,
+     "ga": 27,
+     "diff": 47,
      "l10": "9-1",
-     "strk": "W7"
+     "strk": "W8"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -144,16 +144,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97050",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 10,
+     "gp": 11,
      "w": 2,
-     "l": 6,
+     "l": 7,
      "t": 2,
      "pts": 6,
-     "gf": 15,
-     "ga": 40,
-     "diff": -25,
-     "l10": "2-6-2",
-     "strk": "L2"
+     "gf": 16,
+     "ga": 48,
+     "diff": -32,
+     "l10": "1-7-2",
+     "strk": "L3"
     },
     {
      "team": "Kitchener Jr Rangers Blue",

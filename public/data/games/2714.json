@@ -1097,14 +1097,17 @@
   "start": "2026-11-29T12:15:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U11S14",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3200342
+  }
  },
  {
   "id": 2375356,
