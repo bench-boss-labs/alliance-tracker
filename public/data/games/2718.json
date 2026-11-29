@@ -1820,14 +1820,17 @@
   "start": "2026-11-29T12:30:00-05:00",
   "away": "London Bandits",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12BR7",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-11-29/12:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3200553
+  }
  },
  {
   "id": 2377972,
