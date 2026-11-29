@@ -1355,14 +1355,17 @@
   "start": "2026-11-29T14:30:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 0,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U10S31",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-11-29/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3201582
+  }
  },
  {
   "id": 2469013,

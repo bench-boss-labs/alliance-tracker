@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-11-29T09:05:38.931Z",
+ "updatedAt": "2026-11-29T20:45:24.476Z",
  "regular": [
   {
    "name": "",
@@ -99,16 +99,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-97009",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 13,
-     "w": 4,
+     "gp": 14,
+     "w": 5,
      "l": 7,
      "t": 2,
-     "pts": 10,
-     "gf": 39,
+     "pts": 12,
+     "gf": 42,
      "ga": 49,
-     "diff": -10,
-     "l10": "3-6-1",
-     "strk": "T1"
+     "diff": -7,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -129,16 +129,16 @@
      "team": "Cambridge Jr RedHawks",
      "teamId": "odb-97006",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
-     "l": 10,
+     "l": 11,
      "t": 0,
      "pts": 4,
      "gf": 29,
-     "ga": 80,
-     "diff": -51,
+     "ga": 83,
+     "diff": -54,
      "l10": "2-8",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",

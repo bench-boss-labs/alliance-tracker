@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-11-29T09:03:04.760Z",
+ "updatedAt": "2026-11-29T20:44:24.371Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96991",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 16,
-     "w": 12,
+     "gp": 17,
+     "w": 13,
      "l": 3,
      "t": 1,
-     "pts": 25,
-     "gf": 61,
+     "pts": 27,
+     "gf": 74,
      "ga": 28,
-     "diff": 33,
+     "diff": 46,
      "l10": "7-2-1",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Sun County Panthers",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96983",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 2,
      "gf": 11,
-     "ga": 80,
-     "diff": -69,
+     "ga": 93,
+     "diff": -82,
      "l10": "1-9",
-     "strk": "L6"
+     "strk": "L7"
     }
    ]
   }
