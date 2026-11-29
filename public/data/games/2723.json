@@ -1250,14 +1250,17 @@
   "start": "2026-11-28T17:30:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U14S8",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198945
+  }
  },
  {
   "id": 2375615,
@@ -1265,14 +1268,17 @@
   "start": "2026-11-28T17:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 12,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U14S14",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-11-28/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3198946
+  }
  },
  {
   "id": 2375651,
