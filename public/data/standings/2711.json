@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-11-29T01:13:51.561Z",
+ "updatedAt": "2026-11-29T16:08:53.894Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W11"
     },
     {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97030",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 12,
+     "w": 9,
+     "l": 3,
+     "t": 0,
+     "pts": 18,
+     "gf": 77,
+     "ga": 20,
+     "diff": 57,
+     "l10": "7-3",
+     "strk": "W5"
+    },
+    {
      "team": "London Jr Knights White",
      "teamId": "odb-97031",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
@@ -34,21 +49,6 @@
      "diff": 23,
      "l10": "6-3-1",
      "strk": "L3"
-    },
-    {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97030",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 11,
-     "w": 8,
-     "l": 3,
-     "t": 0,
-     "pts": 16,
-     "gf": 69,
-     "ga": 19,
-     "diff": 50,
-     "l10": "7-3",
-     "strk": "W4"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -159,16 +159,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97033",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 10,
+     "gp": 11,
      "w": 2,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 4,
-     "gf": 19,
-     "ga": 39,
-     "diff": -20,
+     "gf": 20,
+     "ga": 47,
+     "diff": -27,
      "l10": "2-8",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers Blue",

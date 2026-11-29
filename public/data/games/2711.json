@@ -1283,14 +1283,17 @@
   "start": "2026-11-29T10:00:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U10S34",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-11-29/10:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3200234
+  }
  },
  {
   "id": 2376175,
