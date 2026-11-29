@@ -408,20 +408,20 @@
   "logo": "logos/d5124fd4f472.png"
  },
  {
-  "id": "2713:elgin-middlesex-canucks",
-  "name": "Elgin-Middlesex Canucks",
-  "divisionId": 2713,
-  "division": "U11 AAA",
-  "association": "Elgin-Middlesex Canucks",
-  "logo": "logos/2573db2f4749.png"
- },
- {
   "id": "2713:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2713,
   "division": "U11 AAA",
   "association": "Windsor AAA Zone",
   "logo": "logos/1d06ddd6cd32.png"
+ },
+ {
+  "id": "2713:elgin-middlesex-canucks",
+  "name": "Elgin-Middlesex Canucks",
+  "divisionId": 2713,
+  "division": "U11 AAA",
+  "association": "Elgin-Middlesex Canucks",
+  "logo": "logos/2573db2f4749.png"
  },
  {
   "id": "2713:london-jr-knights",
