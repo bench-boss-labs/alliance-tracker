@@ -1028,14 +1028,17 @@
   "start": "2026-11-28T18:45:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "RIM Park (Pillers)",
   "code": "U12P17",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3199465
+  }
  },
  {
   "id": 2374237,
