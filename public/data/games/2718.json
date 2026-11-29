@@ -1802,14 +1802,17 @@
   "start": "2026-11-29T11:30:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U12BR84",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-11-29/11:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3200552
+  }
  },
  {
   "id": 2377977,

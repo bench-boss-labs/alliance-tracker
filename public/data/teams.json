@@ -960,20 +960,20 @@
   "logo": "logos/973902eb1015.png"
  },
  {
-  "id": "2718:cambridge-hawks",
-  "name": "Cambridge Hawks",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Cambridge Minor Hockey",
-  "logo": "logos/e0787358df89.png"
- },
- {
   "id": "2718:stratford-warriors",
   "name": "Stratford Warriors",
   "divisionId": 2718,
   "division": "U12 BB",
   "association": "Stratford Minor Hockey",
   "logo": "logos/51ff29ef905f.png"
+ },
+ {
+  "id": "2718:cambridge-hawks",
+  "name": "Cambridge Hawks",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Cambridge Minor Hockey",
+  "logo": "logos/e0787358df89.png"
  },
  {
   "id": "2719:huron-perth-lakers",

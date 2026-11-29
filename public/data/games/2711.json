@@ -1319,14 +1319,17 @@
   "start": "2026-11-29T12:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Clearwater (Blue)",
   "code": "U10S27",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3200236
+  }
  },
  {
   "id": 2376125,

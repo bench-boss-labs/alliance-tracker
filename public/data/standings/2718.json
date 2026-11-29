@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-11-29T01:44:49.688Z",
+ "updatedAt": "2026-11-29T18:09:04.467Z",
  "regular": [
   {
    "name": "",
@@ -216,34 +216,34 @@
      "strk": "T1"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97219",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 12,
-     "w": 2,
-     "l": 9,
-     "t": 1,
-     "pts": 5,
-     "gf": 20,
-     "ga": 58,
-     "diff": -38,
-     "l10": "2-7-1",
-     "strk": "T1"
-    },
-    {
      "team": "Stratford Warriors",
      "teamId": "odb-97217",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 12,
-     "w": 1,
+     "gp": 13,
+     "w": 2,
      "l": 10,
      "t": 1,
-     "pts": 3,
-     "gf": 20,
-     "ga": 59,
-     "diff": -39,
-     "l10": "1-8-1",
-     "strk": "W1"
+     "pts": 5,
+     "gf": 26,
+     "ga": 62,
+     "diff": -36,
+     "l10": "2-7-1",
+     "strk": "W2"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97219",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 13,
+     "w": 2,
+     "l": 10,
+     "t": 1,
+     "pts": 5,
+     "gf": 23,
+     "ga": 64,
+     "diff": -41,
+     "l10": "2-7-1",
+     "strk": "L1"
     }
    ]
   }
