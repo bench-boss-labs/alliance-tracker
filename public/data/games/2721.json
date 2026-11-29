@@ -1409,14 +1409,17 @@
   "start": "2026-11-29T15:45:00-05:00",
   "away": "West London Hawks",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Stronach (B)",
   "code": "U13BR49",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3201857
+  }
  },
  {
   "id": 2378068,

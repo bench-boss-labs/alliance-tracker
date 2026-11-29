@@ -1133,14 +1133,17 @@
   "start": "2026-11-29T15:45:00-05:00",
   "away": "Stratford Warriors",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U11S18",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-11-29/15:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3201624
+  }
  },
  {
   "id": 2468907,

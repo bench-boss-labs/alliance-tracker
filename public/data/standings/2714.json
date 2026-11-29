@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-11-29T19:36:08.394Z",
+ "updatedAt": "2026-11-29T21:57:51.126Z",
  "regular": [
   {
    "name": "",
@@ -51,6 +51,21 @@
      "strk": "W7"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97047",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 11,
+     "w": 7,
+     "l": 3,
+     "t": 1,
+     "pts": 15,
+     "gf": 32,
+     "ga": 24,
+     "diff": 8,
+     "l10": "6-3-1",
+     "strk": "W1"
+    },
+    {
      "team": "London Jr Knights White",
      "teamId": "odb-97044",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
@@ -63,21 +78,6 @@
      "ga": 26,
      "diff": 9,
      "l10": "5-4-1",
-     "strk": "T1"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97047",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 10,
-     "w": 6,
-     "l": 3,
-     "t": 1,
-     "pts": 13,
-     "gf": 31,
-     "ga": 24,
-     "diff": 7,
-     "l10": "6-3-1",
      "strk": "T1"
     },
     {
@@ -174,16 +174,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97046",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 10,
+     "gp": 11,
      "w": 1,
-     "l": 9,
+     "l": 10,
      "t": 0,
      "pts": 2,
      "gf": 20,
-     "ga": 53,
-     "diff": -33,
+     "ga": 54,
+     "diff": -34,
      "l10": "1-9",
-     "strk": "W1"
+     "strk": "L1"
     }
    ]
   }
