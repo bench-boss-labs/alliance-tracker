@@ -1289,14 +1289,17 @@
   "start": "2026-11-28T17:50:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Nichols (C)",
   "code": "U12S27",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3199482
+  }
  },
  {
   "id": 2375409,
