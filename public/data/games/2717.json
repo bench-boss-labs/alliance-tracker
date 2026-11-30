@@ -1372,5 +1372,35 @@
    "season": 15448,
    "game": 3201724
   }
+ },
+ {
+  "id": 2469356,
+  "divisionId": 2717,
+  "start": "2026-12-06T12:15:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rotary Complex (Rink B)",
+  "code": "U12B30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469334,
+  "divisionId": 2717,
+  "start": "2027-02-20T17:15:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Black)",
+  "code": "U12B13",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
  }
 ]

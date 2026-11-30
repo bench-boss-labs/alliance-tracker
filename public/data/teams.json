@@ -696,20 +696,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2716:windsor-jr-spitfires",
-  "name": "Windsor Jr Spitfires",
-  "divisionId": 2716,
-  "division": "U12 AAA",
-  "association": "Windsor AAA Zone",
-  "logo": "logos/1d06ddd6cd32.png"
- },
- {
   "id": "2716:huron-perth-lakers",
   "name": "Huron-Perth Lakers",
   "divisionId": 2716,
   "division": "U12 AAA",
   "association": "Huron-Perth Lakers",
   "logo": "logos/e85b73e63ae2.png"
+ },
+ {
+  "id": "2716:windsor-jr-spitfires",
+  "name": "Windsor Jr Spitfires",
+  "divisionId": 2716,
+  "division": "U12 AAA",
+  "association": "Windsor AAA Zone",
+  "logo": "logos/1d06ddd6cd32.png"
  },
  {
   "id": "2716:sarnia-lambton-jr-sting",
@@ -848,20 +848,20 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
-  "id": "2718:woodstock-jr-navy-vets",
-  "name": "Woodstock Jr Navy Vets",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Woodstock Minor Hockey",
-  "logo": "logos/6c3aa7a1db2c.png"
- },
- {
   "id": "2718:waterloo-wolves",
   "name": "Waterloo Wolves",
   "divisionId": 2718,
   "division": "U12 BB",
   "association": "Waterloo Minor Hockey",
   "logo": "logos/1953df906ca9.png"
+ },
+ {
+  "id": "2718:woodstock-jr-navy-vets",
+  "name": "Woodstock Jr Navy Vets",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Woodstock Minor Hockey",
+  "logo": "logos/6c3aa7a1db2c.png"
  },
  {
   "id": "2718:burlington-bulldogs-gold",
@@ -1896,20 +1896,20 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
-  "id": "2727:burlington-bulldogs-blue",
-  "name": "Burlington Bulldogs Blue",
-  "divisionId": 2727,
-  "division": "U15 BB",
-  "association": "Burlington Lions Optimist Minor Hockey",
-  "logo": "logos/49dba036a6a8.png"
- },
- {
   "id": "2727:london-bandits",
   "name": "London Bandits",
   "divisionId": 2727,
   "division": "U15 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/973902eb1015.png"
+ },
+ {
+  "id": "2727:burlington-bulldogs-blue",
+  "name": "Burlington Bulldogs Blue",
+  "divisionId": 2727,
+  "division": "U15 BB",
+  "association": "Burlington Lions Optimist Minor Hockey",
+  "logo": "logos/49dba036a6a8.png"
  },
  {
   "id": "2727:lambeth-lancers",

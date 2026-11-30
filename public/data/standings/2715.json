@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-11-29T22:08:31.724Z",
+ "updatedAt": "2026-11-30T09:38:41.749Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97192",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
-     "w": 11,
+     "gp": 13,
+     "w": 12,
      "l": 0,
      "t": 1,
-     "pts": 23,
-     "gf": 53,
-     "ga": 17,
-     "diff": 36,
+     "pts": 25,
+     "gf": 62,
+     "ga": 19,
+     "diff": 43,
      "l10": "9-0-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -174,16 +174,16 @@
      "team": "West London Hawks",
      "teamId": "odb-97197",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 5,
-     "gf": 21,
-     "ga": 42,
-     "diff": -21,
+     "gf": 23,
+     "ga": 51,
+     "diff": -28,
      "l10": "2-7-1",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",

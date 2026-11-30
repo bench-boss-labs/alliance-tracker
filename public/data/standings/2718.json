@@ -1,10 +1,25 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-11-29T23:54:57.940Z",
+ "updatedAt": "2026-11-30T09:39:59.416Z",
  "regular": [
   {
    "name": "",
    "rows": [
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97210",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 13,
+     "w": 12,
+     "l": 0,
+     "t": 1,
+     "pts": 25,
+     "gf": 83,
+     "ga": 18,
+     "diff": 65,
+     "l10": "9-0-1",
+     "strk": "W1"
+    },
     {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98138",
@@ -19,21 +34,6 @@
      "diff": 43,
      "l10": "8-0-2",
      "strk": "W1"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97210",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 12,
-     "w": 11,
-     "l": 0,
-     "t": 1,
-     "pts": 23,
-     "gf": 75,
-     "ga": 17,
-     "diff": 58,
-     "l10": "9-0-1",
-     "strk": "T1"
     },
     {
      "team": "Burlington Bulldogs Gold",
@@ -69,16 +69,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97208",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
+     "gp": 13,
      "w": 8,
-     "l": 1,
+     "l": 2,
      "t": 3,
      "pts": 19,
-     "gf": 47,
-     "ga": 20,
-     "diff": 27,
-     "l10": "7-1-2",
-     "strk": "W2"
+     "gf": 48,
+     "ga": 28,
+     "diff": 20,
+     "l10": "6-2-2",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",

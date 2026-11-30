@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-11-29T23:13:51.210Z",
+ "updatedAt": "2026-11-30T09:40:25.278Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96969",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 16,
-     "w": 9,
+     "gp": 17,
+     "w": 10,
      "l": 5,
      "t": 2,
-     "pts": 20,
-     "gf": 65,
-     "ga": 47,
-     "diff": 18,
+     "pts": 22,
+     "gf": 71,
+     "ga": 49,
+     "diff": 22,
      "l10": "5-3-2",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96971",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "pts": 3,
-     "gf": 21,
-     "ga": 77,
-     "diff": -56,
+     "gf": 23,
+     "ga": 83,
+     "diff": -60,
      "l10": "1-8-1",
-     "strk": "L3"
+     "strk": "L4"
     }
    ]
   }

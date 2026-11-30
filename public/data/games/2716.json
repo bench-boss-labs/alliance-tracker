@@ -1347,6 +1347,21 @@
   "gamesheet": null
  },
  {
+  "id": 2374288,
+  "divisionId": 2716,
+  "start": "2026-12-13T15:15:00-05:00",
+  "away": "Huron-Perth Lakers",
+  "home": "London Jr Knights",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U12P116",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2374345,
   "divisionId": 2716,
   "start": "2026-12-13T15:30:00-05:00",
@@ -1357,21 +1372,6 @@
   "status": "scheduled",
   "venue": "RIM Park (Lions)",
   "code": "U12P24",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2374288,
-  "divisionId": 2716,
-  "start": "2026-12-13T16:45:00-05:00",
-  "away": "Huron-Perth Lakers",
-  "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Western Fair (Chik-fil-a)",
-  "code": "U12P116",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

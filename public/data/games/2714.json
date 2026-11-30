@@ -1176,6 +1176,36 @@
   "gamesheet": null
  },
  {
+  "id": 2468864,
+  "divisionId": 2714,
+  "start": "2026-12-05T18:20:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U11C27",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468928,
+  "divisionId": 2714,
+  "start": "2026-12-06T11:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Allman",
+  "code": "U11B24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468825,
   "divisionId": 2714,
   "start": "2026-12-06T14:15:00-05:00",
@@ -1206,6 +1236,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468924,
+  "divisionId": 2714,
+  "start": "2027-01-17T12:30:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "St. Thomas Jr Stars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Joe Thornton CC (STMHA)",
+  "code": "U11B16",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468824,
   "divisionId": 2714,
   "start": "2027-02-07T15:45:00-05:00",
@@ -1216,6 +1261,21 @@
   "status": "scheduled",
   "venue": "Civic Centre",
   "code": "U11C8",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468929,
+  "divisionId": 2714,
+  "start": "2027-02-21T11:30:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Allman",
+  "code": "U11B17",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

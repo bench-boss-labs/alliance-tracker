@@ -1363,5 +1363,35 @@
    "season": 15448,
    "game": 3202998
   }
+ },
+ {
+  "id": 2469031,
+  "divisionId": 2726,
+  "start": "2026-12-05T16:00:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U15B30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469064,
+  "divisionId": 2726,
+  "start": "2026-12-06T16:15:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#3)",
+  "code": "U15C9",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
  }
 ]
