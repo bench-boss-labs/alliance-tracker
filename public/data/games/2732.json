@@ -1151,14 +1151,17 @@
   "start": "2026-11-29T20:15:00-05:00",
   "away": "Brantford 99ers",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U18S137",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-11-29/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3202993
+  }
  },
  {
   "id": 2376001,
