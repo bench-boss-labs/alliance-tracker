@@ -1226,14 +1226,17 @@
   "start": "2026-11-29T19:30:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Western Fair (Major Appliances)",
   "code": "U18P32",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-11-29/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3202965
+  }
  },
  {
   "id": 2373286,
