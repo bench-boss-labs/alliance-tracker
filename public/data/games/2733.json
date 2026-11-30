@@ -1706,14 +1706,17 @@
   "start": "2026-11-29T17:45:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Waterloo Wolves Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR254",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3202987
+  }
  },
  {
   "id": 2379295,

@@ -1910,14 +1910,17 @@
   "start": "2026-11-29T18:00:00-05:00",
   "away": "Stratford Warriors",
   "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Bostwick (A)",
   "code": "U14BR59",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-11-29/18:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3202958
+  }
  },
  {
   "id": 2378133,
