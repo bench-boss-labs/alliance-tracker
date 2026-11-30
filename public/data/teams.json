@@ -2152,6 +2152,14 @@
   "logo": "logos/ae847321ae88.png"
  },
  {
+  "id": "2730:st-thomas-jr-stars",
+  "name": "St. Thomas Jr Stars",
+  "divisionId": 2730,
+  "division": "U16 BB",
+  "association": null,
+  "logo": "logos/612db499a971.png"
+ },
+ {
   "id": "2730:kitchener-jr-rangers-red",
   "name": "Kitchener Jr Rangers Red",
   "divisionId": 2730,
@@ -2166,14 +2174,6 @@
   "division": "U16 BB",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
- },
- {
-  "id": "2730:st-thomas-jr-stars",
-  "name": "St. Thomas Jr Stars",
-  "divisionId": 2730,
-  "division": "U16 BB",
-  "association": null,
-  "logo": "logos/612db499a971.png"
  },
  {
   "id": "2730:burlington-bulldogs-gold",
