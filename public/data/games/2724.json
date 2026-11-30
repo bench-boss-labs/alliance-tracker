@@ -1874,14 +1874,17 @@
   "start": "2026-11-29T17:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U14BR62",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-11-29/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3202956
+  }
  },
  {
   "id": 2378175,
@@ -1889,14 +1892,17 @@
   "start": "2026-11-29T17:45:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U14BR39",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-11-29/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3202957
+  }
  },
  {
   "id": 2378200,

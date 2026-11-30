@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-11-29T23:25:19.162Z",
+ "updatedAt": "2026-11-30T00:15:17.214Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "W2"
     },
     {
+     "team": "London Jr Knights",
+     "teamId": "odb-97000",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 15,
+     "w": 7,
+     "l": 7,
+     "t": 1,
+     "pts": 15,
+     "gf": 37,
+     "ga": 30,
+     "diff": 7,
+     "l10": "6-3-1",
+     "strk": "W1"
+    },
+    {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96999",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
@@ -93,21 +108,6 @@
      "ga": 41,
      "diff": 2,
      "l10": "3-5-2",
-     "strk": "L1"
-    },
-    {
-     "team": "London Jr Knights",
-     "teamId": "odb-97000",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 14,
-     "w": 6,
-     "l": 7,
-     "t": 1,
-     "pts": 13,
-     "gf": 32,
-     "ga": 29,
-     "diff": 3,
-     "l10": "6-3-1",
      "strk": "L1"
     },
     {
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96994",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 15,
+     "gp": 16,
      "w": 3,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "pts": 7,
-     "gf": 23,
-     "ga": 80,
-     "diff": -57,
-     "l10": "2-7-1",
-     "strk": "L3"
+     "gf": 24,
+     "ga": 85,
+     "diff": -61,
+     "l10": "2-8",
+     "strk": "L4"
     },
     {
      "team": "Waterloo Wolves",
