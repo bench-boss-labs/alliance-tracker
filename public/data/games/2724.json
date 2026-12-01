@@ -1931,9 +1931,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U14BR9",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-01/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1948,7 +1948,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U14BR94",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-10-18/11:15",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-02/18:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1991,9 +1991,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Central",
+  "venue": "Central (Central)",
   "code": "U14BR114",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2026-12-05/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2008,7 +2008,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#2)",
   "code": "U14BR104",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4549/2026-12-05/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2023,7 +2023,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U14BR78",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-05/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2036,9 +2036,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U14BR48",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-06/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2068,7 +2068,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U14BR91",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-06/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2081,9 +2081,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U14BR3",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-06/18:30",
   "type": "regular",
   "gamesheet": null
  }

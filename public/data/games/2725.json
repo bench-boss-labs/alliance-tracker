@@ -1522,7 +1522,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U15P120",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-05/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1535,9 +1535,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Blenheim",
+  "venue": "Blenheim (Blenheim)",
   "code": "U15P145",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-06/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1552,7 +1552,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U15P67",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-09/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1567,7 +1567,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U15P15",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-12/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1582,7 +1582,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P117",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-12/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1597,7 +1597,7 @@
   "status": "scheduled",
   "venue": "Nature Fresh RC (Highbury Canco)",
   "code": "U15P19",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4524/2026-12-12/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1612,7 +1612,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U15P41",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-13/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1625,9 +1625,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U15P34",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-13/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1642,7 +1642,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15P138",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-13/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1657,7 +1657,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U15P58",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-16/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1687,7 +1687,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P110",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-19/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1717,7 +1717,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U15P112",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-19/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1732,7 +1732,7 @@
   "status": "scheduled",
   "venue": "Nature Fresh RC (Unico)",
   "code": "U15P122",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4525/2026-12-19/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1745,9 +1745,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Blenheim",
+  "venue": "Blenheim (Blenheim)",
   "code": "U15P90",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-20/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1762,7 +1762,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U15P148",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-20/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1777,7 +1777,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15P157",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-20/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1790,9 +1790,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U15P127",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-20/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1807,7 +1807,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P50",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-22/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1822,7 +1822,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U15P23",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-23/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1837,7 +1837,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U15P79",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-27/15:00",
   "type": "regular",
   "gamesheet": null
  },

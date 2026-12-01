@@ -1945,7 +1945,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16BR4",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-01/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1973,7 +1973,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Lambeth",
+  "venue": "Lambeth (Lambeth)",
   "code": "U16BR120",
   "liveBarn": null,
   "type": "regular",
@@ -1990,7 +1990,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U16BR65",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-05/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2005,7 +2005,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U16BR103",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2026-12-05/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2020,7 +2020,7 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U16BR79",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-05/20:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2035,7 +2035,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U16BR69",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-06/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2050,7 +2050,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16BR19",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-06/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2065,7 +2065,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16BR14",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-06/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2080,7 +2080,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U16BR100",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-06/18:00",
   "type": "regular",
   "gamesheet": null
  }

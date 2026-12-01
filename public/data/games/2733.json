@@ -1745,9 +1745,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U18BR186",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-02/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1777,7 +1777,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U18BR19",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-04/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1792,7 +1792,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U18BR43",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-05/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1807,7 +1807,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR25",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-05/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1822,7 +1822,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U18BR100",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-05/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1837,7 +1837,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U18BR166",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-05/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1867,7 +1867,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18BR163",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-06/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1897,7 +1897,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U18BR125",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-06/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1912,7 +1912,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U18BR29",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-06/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1925,9 +1925,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U18BR83",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-06/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1942,7 +1942,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U18BR142",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-08/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1957,7 +1957,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U18BR32",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-11/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1972,7 +1972,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U18BR93",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2026-12-11/20:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1987,7 +1987,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U18BR191",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-11/20:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2002,7 +2002,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR224",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-12/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2015,9 +2015,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U18BR236",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-12/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2030,7 +2030,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Lambeth",
+  "venue": "Lambeth (Lambeth)",
   "code": "U18BR226",
   "liveBarn": null,
   "type": "regular",
@@ -2062,7 +2062,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18BR82",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-13/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2077,7 +2077,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U18BR270",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-13/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2092,7 +2092,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U18BR97",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-13/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2105,9 +2105,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U18BR134",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-13/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2137,7 +2137,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U18BR73",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-18/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2167,7 +2167,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18BR63",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-18/20:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2182,7 +2182,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U18BR175",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-18/20:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2197,7 +2197,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR237",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-19/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2212,7 +2212,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U18BR46",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-19/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2227,7 +2227,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18BR210",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-19/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2242,7 +2242,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U18BR268",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-20/14:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2255,9 +2255,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Rec Complex",
+  "venue": "Rec Complex (Rec Complex)",
   "code": "U18BR110",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-12-20/14:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2270,9 +2270,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U18BR260",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-20/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2302,7 +2302,7 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U18BR48",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-12-20/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2315,7 +2315,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U18BR103",
   "liveBarn": null,
   "type": "regular",
@@ -2332,7 +2332,7 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U18BR184",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-12-21/20:00",
   "type": "regular",
   "gamesheet": null
  },

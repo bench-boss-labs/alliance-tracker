@@ -1087,7 +1087,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P136",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-04/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1102,7 +1102,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U12P72",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-05/15:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1132,7 +1132,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P109",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-05/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1147,7 +1147,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P10",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-06/10:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1162,7 +1162,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P71",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-06/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1177,7 +1177,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P87",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-06/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1192,7 +1192,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12P94",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-09/18:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1207,7 +1207,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P37",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-09/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1222,7 +1222,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U12P111",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-11/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1237,7 +1237,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P138",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-11/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1252,7 +1252,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P124",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-12/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1267,7 +1267,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P153",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-12/13:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1282,7 +1282,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U12P30",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-12/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1312,7 +1312,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P65",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-12/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1327,7 +1327,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-13/12:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1357,7 +1357,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12P116",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-13/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1387,7 +1387,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P53",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-15/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1400,9 +1400,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "PERC",
+  "venue": "PERC (PERC)",
   "code": "U12P146",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2026-12-17/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1417,7 +1417,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U12P143",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-18/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1432,7 +1432,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U12P89",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-19/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1447,7 +1447,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P46",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-20/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1477,7 +1477,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U12P145",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-23/18:45",
   "type": "regular",
   "gamesheet": null
  },

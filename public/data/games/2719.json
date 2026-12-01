@@ -1492,7 +1492,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U13P62",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-03/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1507,7 +1507,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U13P145",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-05/14:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1522,7 +1522,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U13P160",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-06/11:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1537,7 +1537,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U13P113",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-06/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1550,7 +1550,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Zurich",
+  "venue": "Zurich (Zurich)",
   "code": "U13P50",
   "liveBarn": null,
   "type": "regular",
@@ -1567,7 +1567,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U13P89",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2026-12-11/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1597,7 +1597,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U13P3",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-12/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1612,7 +1612,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U13P135",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-12/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1625,7 +1625,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U13P115",
   "liveBarn": null,
   "type": "regular",
@@ -1657,7 +1657,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U13P72",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-13/11:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1687,7 +1687,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U13P39",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-13/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1700,9 +1700,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U13P87",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-13/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1715,9 +1715,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U13P5",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-15/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1730,7 +1730,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Zurich",
+  "venue": "Zurich (Zurich)",
   "code": "U13P9",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2026-11-26/19:00",
   "type": "regular",
@@ -1762,7 +1762,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U13P101",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2026-12-18/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1777,7 +1777,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U13P30",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-18/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1790,9 +1790,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Memorial",
+  "venue": "Memorial (Memorial)",
   "code": "U13P137",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4507/2026-12-19/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1807,7 +1807,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U13P33",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-19/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1822,7 +1822,7 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U13P172",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-19/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1837,7 +1837,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U13P151",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-19/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1852,7 +1852,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Prac)",
   "code": "U13P74",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2026-12-19/18:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1867,7 +1867,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U13P31",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-20/10:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1895,9 +1895,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U13P79",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-20/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1912,7 +1912,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U13P140",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-20/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1927,7 +1927,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U13P168",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-23/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1942,7 +1942,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U13P70",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-27/13:30",
   "type": "regular",
   "gamesheet": null
  },

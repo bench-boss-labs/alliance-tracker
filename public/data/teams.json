@@ -552,6 +552,38 @@
   "logo": "logos/51ff29ef905f.png"
  },
  {
+  "id": "2714:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:south-huron-sabres",
+  "name": "South Huron Sabres",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2715:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2715,
@@ -1176,6 +1208,22 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
+  "id": "2720:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2721:stratford-warriors",
   "name": "Stratford Warriors",
   "divisionId": 2721,
@@ -1486,6 +1534,30 @@
   "division": "U14 AA-A",
   "association": "Burlington Raiders Hockey Club",
   "logo": "logos/8845e5146a9b.png"
+ },
+ {
+  "id": "2723:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
  },
  {
   "id": "2724:stratford-warriors",
@@ -1814,6 +1886,38 @@
   "division": "U15 AA-A",
   "association": "Burlington Raiders Hockey Club",
   "logo": "logos/8845e5146a9b.png"
+ },
+ {
+  "id": "2726:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
  },
  {
   "id": "2727:sarnia-jr-sting",
@@ -2328,20 +2432,20 @@
   "logo": "logos/51ff29ef905f.png"
  },
  {
-  "id": "2732:kitchener-jr-rangers",
-  "name": "Kitchener Jr Rangers",
-  "divisionId": 2732,
-  "division": "U18 AA-A",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
- },
- {
   "id": "2732:waterloo-wolves",
   "name": "Waterloo Wolves",
   "divisionId": 2732,
   "division": "U18 AA-A",
   "association": "Waterloo Minor Hockey",
   "logo": "logos/1953df906ca9.png"
+ },
+ {
+  "id": "2732:kitchener-jr-rangers",
+  "name": "Kitchener Jr Rangers",
+  "divisionId": 2732,
+  "division": "U18 AA-A",
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
  },
  {
   "id": "2732:woodstock-jr-navy-vets",

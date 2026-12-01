@@ -1532,7 +1532,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Lambeth",
+  "venue": "Lambeth (Lambeth)",
   "code": "U15BR1",
   "liveBarn": null,
   "type": "regular",
@@ -1549,7 +1549,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U15BR43",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-05/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1564,7 +1564,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U15BR44",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-05/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1579,7 +1579,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U15BR64",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-05/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1594,7 +1594,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U15BR65",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-06/16:15",
   "type": "regular",
   "gamesheet": null
  }

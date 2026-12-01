@@ -1450,7 +1450,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U13BR70",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-05/14:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1463,9 +1463,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U13BR25",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-05/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1480,7 +1480,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U13BR59",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-05/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1510,7 +1510,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U13BR34",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-06/11:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1525,7 +1525,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U13BR76",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-06/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1540,7 +1540,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U13BR19",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-06/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1555,7 +1555,7 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U13BR18",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-06/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1570,7 +1570,7 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U13BR52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-12-06/17:15",
   "type": "regular",
   "gamesheet": null
  }

@@ -1519,7 +1519,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U11BR62",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-05/11:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1534,7 +1534,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U11BR51",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-05/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1549,7 +1549,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U11BR88",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-05/13:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1564,7 +1564,7 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U11BR89",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-06/14:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1579,7 +1579,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U11BR30",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-06/14:30",
   "type": "regular",
   "gamesheet": null
  }
