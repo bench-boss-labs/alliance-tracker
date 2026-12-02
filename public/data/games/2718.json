@@ -1910,14 +1910,17 @@
   "start": "2026-12-01T19:30:00-05:00",
   "away": "London Bandits",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Carling (B)",
   "code": "U12BR43",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5028/2026-12-01/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3208663
+  }
  },
  {
   "id": 2377920,
