@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-11-30T02:09:37.549Z",
+ "updatedAt": "2026-12-02T02:16:58.652Z",
  "regular": [
   {
    "name": "",
@@ -34,6 +34,21 @@
      "diff": 32,
      "l10": "7-0-3",
      "strk": "W4"
+    },
+    {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-98141",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 14,
+     "w": 9,
+     "l": 3,
+     "t": 2,
+     "pts": 20,
+     "gf": 53,
+     "ga": 37,
+     "diff": 16,
+     "l10": "6-3-1",
+     "strk": "W2"
     },
     {
      "team": "Waterloo Wolves",
@@ -79,21 +94,6 @@
      "diff": 18,
      "l10": "6-3-1",
      "strk": "W3"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-98141",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 13,
-     "w": 8,
-     "l": 3,
-     "t": 2,
-     "pts": 18,
-     "gf": 44,
-     "ga": 35,
-     "diff": 9,
-     "l10": "6-3-1",
-     "strk": "W1"
     },
     {
      "team": "Brantford 99ers",
@@ -234,16 +234,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97279",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 13,
+     "gp": 14,
      "w": 0,
-     "l": 11,
+     "l": 12,
      "t": 2,
      "pts": 2,
-     "gf": 19,
-     "ga": 82,
-     "diff": -63,
-     "l10": "0-8-2",
-     "strk": "T1"
+     "gf": 21,
+     "ga": 91,
+     "diff": -70,
+     "l10": "0-9-1",
+     "strk": "L1"
     }
    ]
   }
