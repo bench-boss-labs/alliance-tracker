@@ -1940,14 +1940,17 @@
   "start": "2026-12-01T19:30:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Appleby (2)",
   "code": "U16BR4",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-01/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3208653
+  }
  },
  {
   "id": 2378981,
