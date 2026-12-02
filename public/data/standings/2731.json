@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-02T03:09:49.771Z",
+ "updatedAt": "2026-12-02T10:48:26.914Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 19,
+     "gp": 20,
      "w": 17,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 34,
      "gf": 105,
-     "ga": 31,
-     "diff": 74,
-     "l10": "9-1-0",
-     "strk": "W3"
+     "ga": 34,
+     "diff": 71,
+     "l10": "8-2-0",
+     "strk": "L1"
     },
     {
      "team": "London Jr Knights",
@@ -54,16 +54,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97024",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
-     "w": 9,
+     "gp": 15,
+     "w": 10,
      "l": 5,
      "t": 0,
-     "pts": 18,
-     "gf": 57,
+     "pts": 20,
+     "gf": 60,
      "ga": 38,
-     "diff": 19,
-     "l10": "6-4-0",
-     "strk": "W1"
+     "diff": 22,
+     "l10": "7-3-0",
+     "strk": "W2"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",

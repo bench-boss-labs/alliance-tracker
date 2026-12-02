@@ -192,6 +192,46 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2711:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2711:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2711:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2711:ayr-flames",
+  "name": "Ayr Flames",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2711:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
+  "divisionId": 2711,
+  "division": "U10 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2712:burlington-bulldogs-blue",
   "name": "Burlington Bulldogs Blue",
   "divisionId": 2712,
@@ -264,14 +304,6 @@
   "logo": "logos/41275c8a7241.png"
  },
  {
-  "id": "2712:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2712,
-  "division": "U10 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
- },
- {
   "id": "2712:west-london-hawks",
   "name": "West London Hawks",
   "divisionId": 2712,
@@ -286,6 +318,14 @@
   "division": "U10 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/ae847321ae88.png"
+ },
+ {
+  "id": "2712:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2712,
+  "division": "U10 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2712:london-bandits",
@@ -560,6 +600,22 @@
   "logo": null
  },
  {
+  "id": "2714:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:glha-jr-mustangs-grey",
+  "name": "GLHA Jr Mustangs Grey",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2714:south-oxford-storm",
   "name": "South Oxford Storm",
   "divisionId": 2714,
@@ -576,8 +632,40 @@
   "logo": null
  },
  {
+  "id": "2714:ayr-flames",
+  "name": "Ayr Flames",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2714:south-huron-sabres",
   "name": "South Huron Sabres",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
   "divisionId": 2714,
   "division": "U11 AA-A",
   "association": null,
@@ -880,6 +968,62 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2717:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:ayr-flames",
+  "name": "Ayr Flames",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:south-huron-sabres",
+  "name": "South Huron Sabres",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:glha-jr-mustangs-grey",
+  "name": "GLHA Jr Mustangs Grey",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:elgin-thames-73s",
+  "name": "Elgin-Thames 73s",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:south-oxford-storm",
+  "name": "South Oxford Storm",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2718:waterloo-wolves",
   "name": "Waterloo Wolves",
   "divisionId": 2718,
@@ -976,20 +1120,20 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
-  "id": "2718:north-london-nationals",
-  "name": "North London Nationals",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/41275c8a7241.png"
- },
- {
   "id": "2718:london-bandits",
   "name": "London Bandits",
   "divisionId": 2718,
   "division": "U12 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/973902eb1015.png"
+ },
+ {
+  "id": "2718:north-london-nationals",
+  "name": "North London Nationals",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/41275c8a7241.png"
  },
  {
   "id": "2718:stratford-warriors",
@@ -1208,6 +1352,14 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
+  "id": "2720:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2720:delhi-norwich-59ers",
   "name": "Delhi-Norwich 59ers",
   "divisionId": 2720,
@@ -1218,6 +1370,30 @@
  {
   "id": "2720:south-oxford-storm",
   "name": "South Oxford Storm",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:elgin-thames-73s",
+  "name": "Elgin-Thames 73s",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:brant-battalion",
+  "name": "Brant Battalion",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
@@ -1560,6 +1736,14 @@
   "logo": null
  },
  {
+  "id": "2723:new-hamburg-huskies",
+  "name": "New Hamburg Huskies",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2724:stratford-warriors",
   "name": "Stratford Warriors",
   "divisionId": 2724,
@@ -1576,20 +1760,20 @@
   "logo": "logos/612db499a971.png"
  },
  {
-  "id": "2724:london-bandits",
-  "name": "London Bandits",
-  "divisionId": 2724,
-  "division": "U14 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/973902eb1015.png"
- },
- {
   "id": "2724:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2724,
   "division": "U14 BB",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
+ },
+ {
+  "id": "2724:london-bandits",
+  "name": "London Bandits",
+  "divisionId": 2724,
+  "division": "U14 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/973902eb1015.png"
  },
  {
   "id": "2724:sarnia-jr-sting",
@@ -1888,6 +2072,14 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2726:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2726:delhi-norwich-59ers",
   "name": "Delhi-Norwich 59ers",
   "divisionId": 2726,
@@ -1904,6 +2096,14 @@
   "logo": null
  },
  {
+  "id": "2726:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2726:new-hamburg-huskies",
   "name": "New Hamburg Huskies",
   "divisionId": 2726,
@@ -1912,8 +2112,24 @@
   "logo": null
  },
  {
-  "id": "2726:brant-battalion",
-  "name": "Brant Battalion",
+  "id": "2726:glha-jr-mustangs-grey",
+  "name": "GLHA Jr Mustangs Grey",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
   "divisionId": 2726,
   "division": "U15 AA-A",
   "association": null,
