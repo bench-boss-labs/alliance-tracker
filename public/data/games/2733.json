@@ -1938,21 +1938,6 @@
   "gamesheet": null
  },
  {
-  "id": 2379064,
-  "divisionId": 2733,
-  "start": "2026-12-08T19:00:00-05:00",
-  "away": "Burlington Bulldogs White",
-  "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Appleby (2)",
-  "code": "U18BR142",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-08/19:00",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2379080,
   "divisionId": 2733,
   "start": "2026-12-08T19:00:00-05:00",
@@ -2703,21 +2688,6 @@
   "gamesheet": null
  },
  {
-  "id": 2379257,
-  "divisionId": 2733,
-  "start": "2027-01-17T17:45:00-05:00",
-  "away": "Burlington Bulldogs White",
-  "home": "Waterloo Wolves Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "RIM Park (Optimists)",
-  "code": "U18BR137",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2379074,
   "divisionId": 2733,
   "start": "2027-01-22T20:00:00-05:00",
@@ -2728,6 +2698,21 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U18BR203",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2379308,
+  "divisionId": 2733,
+  "start": "2027-01-22T20:00:00-05:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "West London Hawks Gold",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U18BR148",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2883,16 +2868,16 @@
   "gamesheet": null
  },
  {
-  "id": 2379308,
+  "id": 2379257,
   "divisionId": 2733,
-  "start": "2027-01-30T16:30:00-05:00",
-  "away": "Kitchener Jr Rangers",
-  "home": "West London Hawks Gold",
+  "start": "2027-01-30T17:30:00-05:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Waterloo Wolves Gold",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U18BR148",
+  "venue": "RIM Park (Pillers)",
+  "code": "U18BR137",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3764,6 +3749,21 @@
   "venue": "Bostwick (B)",
   "code": "U18BR170",
   "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2379064,
+  "divisionId": 2733,
+  "start": "2027-03-12T20:00:00-05:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Burlington Bulldogs Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (3)",
+  "code": "U18BR142",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-08/19:00",
   "type": "regular",
   "gamesheet": null
  },

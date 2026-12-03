@@ -592,6 +592,14 @@
   "logo": "logos/51ff29ef905f.png"
  },
  {
+  "id": "2714:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2714:brant-battalion",
   "name": "Brant Battalion",
   "divisionId": 2714,
@@ -624,6 +632,14 @@
   "logo": null
  },
  {
+  "id": "2714:elgin-thames-73s",
+  "name": "Elgin-Thames 73s",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2714:new-hamburg-huskies",
   "name": "New Hamburg Huskies",
   "divisionId": 2714,
@@ -640,16 +656,8 @@
   "logo": null
  },
  {
-  "id": "2714:ausable-valley-coyotes",
-  "name": "Ausable Valley Coyotes",
-  "divisionId": 2714,
-  "division": "U11 AA-A",
-  "association": null,
-  "logo": null
- },
- {
-  "id": "2714:south-huron-sabres",
-  "name": "South Huron Sabres",
+  "id": "2714:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
   "divisionId": 2714,
   "division": "U11 AA-A",
   "association": null,
@@ -664,8 +672,16 @@
   "logo": null
  },
  {
-  "id": "2714:delhi-norwich-59ers",
-  "name": "Delhi-Norwich 59ers",
+  "id": "2714:south-huron-sabres",
+  "name": "South Huron Sabres",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2714:st-marys-rock",
+  "name": "St. Marys Rock",
   "divisionId": 2714,
   "division": "U11 AA-A",
   "association": null,
@@ -968,6 +984,22 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2717:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:st-marys-rock",
+  "name": "St. Marys Rock",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2717:new-hamburg-huskies",
   "name": "New Hamburg Huskies",
   "divisionId": 2717,
@@ -992,6 +1024,22 @@
   "logo": null
  },
  {
+  "id": "2717:brant-battalion",
+  "name": "Brant Battalion",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2717:glha-jr-mustangs-grey",
   "name": "GLHA Jr Mustangs Grey",
   "divisionId": 2717,
@@ -1010,6 +1058,14 @@
  {
   "id": "2717:south-oxford-storm",
   "name": "South Oxford Storm",
+  "divisionId": 2717,
+  "division": "U12 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2717:delhi-norwich-59ers",
+  "name": "Delhi-Norwich 59ers",
   "divisionId": 2717,
   "division": "U12 AA-A",
   "association": null,
@@ -1368,8 +1424,24 @@
   "logo": null
  },
  {
+  "id": "2720:glha-jr-mustangs-grey",
+  "name": "GLHA Jr Mustangs Grey",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2720:south-oxford-storm",
   "name": "South Oxford Storm",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:st-marys-rock",
+  "name": "St. Marys Rock",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
@@ -1394,6 +1466,30 @@
  {
   "id": "2720:brant-battalion",
   "name": "Brant Battalion",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:south-huron-sabres",
+  "name": "South Huron Sabres",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2720:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
@@ -1722,6 +1818,22 @@
  {
   "id": "2723:delhi-norwich-59ers",
   "name": "Delhi-Norwich 59ers",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:st-marys-rock",
+  "name": "St. Marys Rock",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
   "divisionId": 2723,
   "division": "U14 AA-A",
   "association": null,
@@ -2114,6 +2226,14 @@
  {
   "id": "2726:glha-jr-mustangs-grey",
   "name": "GLHA Jr Mustangs Grey",
+  "divisionId": 2726,
+  "division": "U15 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2726:elgin-thames-73s",
+  "name": "Elgin-Thames 73s",
   "divisionId": 2726,
   "division": "U15 AA-A",
   "association": null,
