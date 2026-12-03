@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-03T02:17:33.046Z",
+ "updatedAt": "2026-12-03T03:15:25.070Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97123",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
+     "gp": 15,
      "w": 11,
      "l": 3,
-     "t": 0,
-     "pts": 22,
-     "gf": 73,
-     "ga": 33,
+     "t": 1,
+     "pts": 23,
+     "gf": 75,
+     "ga": 35,
      "diff": 40,
-     "l10": "7-3",
-     "strk": "L1"
+     "l10": "6-3-1",
+     "strk": "T1"
     },
     {
      "team": "West London Hawks Gold",
@@ -111,19 +111,19 @@
      "strk": "W1"
     },
     {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97131",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 12,
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97122",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 13,
      "w": 4,
-     "l": 5,
+     "l": 6,
      "t": 3,
      "pts": 11,
-     "gf": 32,
-     "ga": 45,
-     "diff": -13,
-     "l10": "4-4-2",
-     "strk": "W1"
+     "gf": 44,
+     "ga": 41,
+     "diff": 3,
+     "l10": "3-4-3",
+     "strk": "T3"
     },
     {
      "team": "Waterloo Wolves Gold",
@@ -141,19 +141,19 @@
      "strk": "L1"
     },
     {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97122",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97131",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
      "gp": 12,
      "w": 4,
-     "l": 6,
-     "t": 2,
-     "pts": 10,
-     "gf": 42,
-     "ga": 39,
-     "diff": 3,
-     "l10": "3-5-2",
-     "strk": "T2"
+     "l": 5,
+     "t": 3,
+     "pts": 11,
+     "gf": 32,
+     "ga": 45,
+     "diff": -13,
+     "l10": "4-4-2",
+     "strk": "W1"
     },
     {
      "team": "Burlington Raiders",

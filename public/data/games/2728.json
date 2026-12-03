@@ -1301,14 +1301,17 @@
   "start": "2026-12-02T20:00:00-05:00",
   "away": "Cambridge Jr RedHawks",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U16P28",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-02/20:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3210761
+  }
  },
  {
   "id": 2375169,

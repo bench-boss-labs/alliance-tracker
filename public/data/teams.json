@@ -2776,12 +2776,12 @@
   "logo": "logos/2237c5fc46ea.png"
  },
  {
-  "id": "2733:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
+  "id": "2733:burlington-bulldogs-blue",
+  "name": "Burlington Bulldogs Blue",
   "divisionId": 2733,
   "division": "U18 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
+  "association": "Burlington Lions Optimist Minor Hockey",
+  "logo": "logos/49dba036a6a8.png"
  },
  {
   "id": "2733:waterloo-wolves-gold",
@@ -2792,12 +2792,12 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2733:burlington-bulldogs-blue",
-  "name": "Burlington Bulldogs Blue",
+  "id": "2733:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
   "divisionId": 2733,
   "division": "U18 BB",
-  "association": "Burlington Lions Optimist Minor Hockey",
-  "logo": "logos/49dba036a6a8.png"
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2733:burlington-raiders",
