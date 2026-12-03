@@ -1742,14 +1742,17 @@
   "start": "2026-12-02T19:00:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U18BR186",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-02/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3210719
+  }
  },
  {
   "id": 2379112,
