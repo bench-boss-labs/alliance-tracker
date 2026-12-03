@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-01T10:51:59.114Z",
+ "updatedAt": "2026-12-03T02:17:33.046Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "T1"
     },
     {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97132",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 13,
+     "w": 6,
+     "l": 5,
+     "t": 2,
+     "pts": 14,
+     "gf": 43,
+     "ga": 33,
+     "diff": 10,
+     "l10": "5-3-2",
+     "strk": "W2"
+    },
+    {
      "team": "West London Hawks Black",
      "teamId": "odb-97129",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -93,21 +108,6 @@
      "ga": 33,
      "diff": 8,
      "l10": "4-4-2",
-     "strk": "W1"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97132",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 12,
-     "w": 5,
-     "l": 5,
-     "t": 2,
-     "pts": 12,
-     "gf": 42,
-     "ga": 33,
-     "diff": 9,
-     "l10": "5-3-2",
      "strk": "W1"
     },
     {
@@ -204,16 +204,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97125",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 11,
+     "gp": 12,
      "w": 2,
-     "l": 7,
+     "l": 8,
      "t": 2,
      "pts": 6,
      "gf": 30,
-     "ga": 46,
-     "diff": -16,
+     "ga": 47,
+     "diff": -17,
      "l10": "2-6-2",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "North London Nationals",
