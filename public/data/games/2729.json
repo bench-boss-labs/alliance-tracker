@@ -1412,14 +1412,17 @@
   "start": "2026-12-02T20:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S83",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-02/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3210780
+  }
  },
  {
   "id": 2375759,
