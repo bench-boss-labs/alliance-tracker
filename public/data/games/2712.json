@@ -2058,21 +2058,6 @@
   "gamesheet": null
  },
  {
-  "id": 2379510,
-  "divisionId": 2712,
-  "start": "2026-12-13T17:30:00-05:00",
-  "away": "Burlington Bulldogs White",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Green)",
-  "code": "U10BE89",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-13/17:30",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2408467,
   "divisionId": 2712,
   "start": "2026-12-13T17:30:00-05:00",
@@ -2084,6 +2069,21 @@
   "venue": "Bostwick (B)",
   "code": "U10BRS-162",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-13/17:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2379510,
+  "divisionId": 2712,
+  "start": "2026-12-13T17:45:00-05:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Green)",
+  "code": "U10BE89",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-13/17:45",
   "type": "regular",
   "gamesheet": null
  },
