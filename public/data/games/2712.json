@@ -1688,14 +1688,17 @@
   "start": "2026-12-03T18:00:00-05:00",
   "away": "London Bandits",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U10BW21",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-03/18:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3211706
+  }
  },
  {
   "id": 2408524,

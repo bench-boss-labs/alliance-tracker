@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-02T10:41:10.671Z",
+ "updatedAt": "2026-12-04T00:11:01.337Z",
  "regular": [
   {
    "name": "East Division",
@@ -164,16 +164,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97178",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 12,
-     "w": 6,
+     "gp": 13,
+     "w": 7,
      "l": 3,
      "t": 3,
-     "pts": 15,
-     "gf": 43,
-     "ga": 39,
-     "diff": 4,
-     "l10": "6-2-2",
-     "strk": "W1"
+     "pts": 17,
+     "gf": 51,
+     "ga": 42,
+     "diff": 9,
+     "l10": "7-2-1",
+     "strk": "W2"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -194,16 +194,16 @@
      "team": "London Bandits",
      "teamId": "odb-97182",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
-     "l": 10,
+     "l": 11,
      "t": 0,
      "pts": 4,
-     "gf": 33,
-     "ga": 79,
-     "diff": -46,
+     "gf": 36,
+     "ga": 87,
+     "diff": -51,
      "l10": "1-9",
-     "strk": "L8"
+     "strk": "L9"
     }
    ]
   }
