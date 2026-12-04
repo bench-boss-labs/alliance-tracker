@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-02T10:48:26.914Z",
+ "updatedAt": "2026-12-04T03:40:44.866Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 20,
-     "w": 17,
+     "gp": 21,
+     "w": 18,
      "l": 3,
      "t": 0,
-     "pts": 34,
-     "gf": 105,
+     "pts": 36,
+     "gf": 110,
      "ga": 34,
-     "diff": 71,
+     "diff": 76,
      "l10": "8-2-0",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "London Jr Knights",
@@ -84,16 +84,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97018",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
+     "gp": 18,
      "w": 8,
-     "l": 9,
+     "l": 10,
      "t": 0,
      "pts": 16,
      "gf": 66,
-     "ga": 75,
-     "diff": -9,
+     "ga": 80,
+     "diff": -14,
      "l10": "5-5-0",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Windsor Jr Spitfires",
