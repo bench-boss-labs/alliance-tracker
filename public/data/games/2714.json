@@ -1542,6 +1542,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469955,
+  "divisionId": 2714,
+  "start": "2026-12-19T15:15:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "GLHA Jr Mustangs Purple",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U11A-IL11",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-12-19/15:15",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468866,
   "divisionId": 2714,
   "start": "2026-12-19T16:00:00-05:00",
@@ -1568,21 +1583,6 @@
   "venue": "Activa (Tom Graham)",
   "code": "U11C17",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-19/16:15",
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469955,
-  "divisionId": 2714,
-  "start": "2026-12-19T16:40:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "GLHA Jr Mustangs Purple",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Nichols (B)",
-  "code": "U11A-IL11",
-  "liveBarn": null,
   "type": "regular",
   "gamesheet": null
  },
