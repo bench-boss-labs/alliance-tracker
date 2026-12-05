@@ -1373,14 +1373,17 @@
   "start": "2026-12-05T13:45:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16P113",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-05/13:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3213675
+  }
  },
  {
   "id": 2375172,
