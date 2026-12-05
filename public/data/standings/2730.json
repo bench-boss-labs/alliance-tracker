@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-05T04:41:23.437Z",
+ "updatedAt": "2026-12-05T23:36:57.098Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "W4"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97275",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 15,
+     "w": 10,
+     "l": 4,
+     "t": 1,
+     "pts": 21,
+     "gf": 42,
+     "ga": 24,
+     "diff": 18,
+     "l10": "7-2-1",
+     "strk": "W4"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-98141",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -49,21 +64,6 @@
      "diff": 16,
      "l10": "6-3-1",
      "strk": "W2"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97275",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
-     "w": 9,
-     "l": 4,
-     "t": 1,
-     "pts": 19,
-     "gf": 38,
-     "ga": 23,
-     "diff": 15,
-     "l10": "6-3-1",
-     "strk": "W3"
     },
     {
      "team": "Oakridge Aeros",
@@ -234,16 +234,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97279",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 14,
+     "gp": 15,
      "w": 0,
-     "l": 12,
+     "l": 13,
      "t": 2,
      "pts": 2,
-     "gf": 21,
-     "ga": 91,
-     "diff": -70,
+     "gf": 22,
+     "ga": 95,
+     "diff": -73,
      "l10": "0-9-1",
-     "strk": "L1"
+     "strk": "L2"
     }
    ]
   }
