@@ -1187,14 +1187,17 @@
   "start": "2026-12-05T16:15:00-05:00",
   "away": "London Jr Knights White",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U11C15",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-05/16:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3218839
+  }
  },
  {
   "id": 2468912,
