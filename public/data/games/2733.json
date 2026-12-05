@@ -1778,14 +1778,17 @@
   "start": "2026-12-04T20:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U18BR19",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-04/20:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3212390
+  }
  },
  {
   "id": 2379307,

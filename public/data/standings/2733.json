@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-03T03:15:25.070Z",
+ "updatedAt": "2026-12-05T03:19:21.528Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97124",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
+     "gp": 13,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 1,
      "pts": 17,
-     "gf": 52,
-     "ga": 21,
-     "diff": 31,
-     "l10": "6-3-1",
-     "strk": "T1"
+     "gf": 53,
+     "ga": 26,
+     "diff": 27,
+     "l10": "5-4-1",
+     "strk": "L1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -114,31 +114,16 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97122",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 13,
-     "w": 4,
+     "gp": 14,
+     "w": 5,
      "l": 6,
      "t": 3,
-     "pts": 11,
-     "gf": 44,
-     "ga": 41,
-     "diff": 3,
-     "l10": "3-4-3",
-     "strk": "T3"
-    },
-    {
-     "team": "Waterloo Wolves Gold",
-     "teamId": "odb-97130",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
-     "w": 4,
-     "l": 6,
-     "t": 3,
-     "pts": 11,
-     "gf": 29,
-     "ga": 39,
-     "diff": -10,
-     "l10": "2-5-3",
-     "strk": "L1"
+     "pts": 13,
+     "gf": 49,
+     "ga": 42,
+     "diff": 7,
+     "l10": "4-3-3",
+     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -154,6 +139,21 @@
      "diff": -13,
      "l10": "4-4-2",
      "strk": "W1"
+    },
+    {
+     "team": "Waterloo Wolves Gold",
+     "teamId": "odb-97130",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 13,
+     "w": 4,
+     "l": 6,
+     "t": 3,
+     "pts": 11,
+     "gf": 29,
+     "ga": 39,
+     "diff": -10,
+     "l10": "2-5-3",
+     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",
