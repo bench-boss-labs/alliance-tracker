@@ -1151,14 +1151,17 @@
   "start": "2026-12-05T11:45:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U11A59",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3213008
+  }
  },
  {
   "id": 2468935,
@@ -1166,14 +1169,17 @@
   "start": "2026-12-05T13:00:00-05:00",
   "away": "Stratford Warriors",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U11A58",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-05/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3223379
+  }
  },
  {
   "id": 2468858,
@@ -1386,6 +1392,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469899,
+  "divisionId": 2714,
+  "start": "2026-12-13T12:00:00-05:00",
+  "away": "Ausable Valley Coyotes",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U11A13",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469906,
   "divisionId": 2714,
   "start": "2026-12-13T12:30:00-05:00",
@@ -1403,7 +1424,7 @@
  {
   "id": 2469617,
   "divisionId": 2714,
-  "start": "2026-12-13T13:00:00-05:00",
+  "start": "2026-12-13T14:15:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "South Oxford Storm",
   "awayScore": null,
@@ -1411,7 +1432,7 @@
   "status": "scheduled",
   "venue": "Tillsonburg (Memorial)",
   "code": "U11A-IL-14",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5360/2026-12-13/13:00",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5360/2026-12-13/14:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1553,13 +1574,13 @@
  {
   "id": 2469955,
   "divisionId": 2714,
-  "start": "2026-12-19T17:15:00-05:00",
+  "start": "2026-12-19T16:40:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "GLHA Jr Mustangs Purple",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Medway (Medway)",
+  "venue": "Nichols (B)",
   "code": "U11A-IL11",
   "liveBarn": null,
   "type": "regular",

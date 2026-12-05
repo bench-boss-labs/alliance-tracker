@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-11-30T00:13:47.188Z",
+ "updatedAt": "2026-12-05T20:18:10.653Z",
  "regular": [
   {
    "name": "",
@@ -99,16 +99,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-96988",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 14,
-     "w": 5,
+     "gp": 15,
+     "w": 6,
      "l": 7,
      "t": 2,
-     "pts": 12,
-     "gf": 39,
-     "ga": 49,
-     "diff": -10,
-     "l10": "2-7-1",
-     "strk": "L1"
+     "pts": 14,
+     "gf": 46,
+     "ga": 52,
+     "diff": -6,
+     "l10": "3-6-1",
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96983",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 2,
-     "gf": 11,
-     "ga": 93,
-     "diff": -82,
+     "gf": 14,
+     "ga": 100,
+     "diff": -86,
      "l10": "1-9",
-     "strk": "L7"
+     "strk": "L8"
     }
    ]
   }

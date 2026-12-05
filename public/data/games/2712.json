@@ -1757,14 +1757,17 @@
   "start": "2026-12-05T11:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U10BE44",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-05/11:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213118
+  }
  },
  {
   "id": 2408526,
@@ -1772,14 +1775,17 @@
   "start": "2026-12-05T12:00:00-05:00",
   "away": "West London Hawks",
   "home": "South Kent Lightning",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U10BRS-33",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-05/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3213045
+  }
  },
  {
   "id": 2408453,
@@ -2294,13 +2300,13 @@
  {
   "id": 2408491,
   "divisionId": 2712,
-  "start": "2026-12-20T14:30:00-05:00",
+  "start": "2026-12-20T14:00:00-05:00",
   "away": "Mooretown Jr. Flags",
   "home": "North London Nationals",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Stronach (B)",
+  "venue": "Stronach (A)",
   "code": "U10BRS-138",
   "liveBarn": null,
   "type": "regular",

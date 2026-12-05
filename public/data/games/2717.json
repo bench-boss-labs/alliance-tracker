@@ -1379,14 +1379,17 @@
   "start": "2026-12-05T13:00:00-05:00",
   "away": "Burlington Raiders",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 15,
+  "status": "final",
   "venue": "Galt Arena (Galt Arena)",
   "code": "U12A37",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-05/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3218808
+  }
  },
  {
   "id": 2469301,

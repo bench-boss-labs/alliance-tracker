@@ -1373,14 +1373,17 @@
   "start": "2026-12-05T11:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U10A56",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3216747
+  }
  },
  {
   "id": 2468949,
@@ -1393,6 +1396,21 @@
   "status": "scheduled",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U10C20",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468998,
+  "divisionId": 2711,
+  "start": "2026-12-05T19:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "cancelled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C33",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1668,6 +1686,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468986,
+  "divisionId": 2711,
+  "start": "2026-12-19T13:05:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U10C27",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469941,
   "divisionId": 2711,
   "start": "2026-12-19T13:30:00-05:00",
@@ -1693,21 +1726,6 @@
   "status": "scheduled",
   "venue": "Nichols (C)",
   "code": "U10C14",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2468986,
-  "divisionId": 2711,
-  "start": "2026-12-19T19:00:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Tri-Township (Tri-Township)",
-  "code": "U10C27",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

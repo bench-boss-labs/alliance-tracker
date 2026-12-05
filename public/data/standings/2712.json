@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-05T01:38:29.736Z",
+ "updatedAt": "2026-12-05T20:14:10.651Z",
  "regular": [
   {
    "name": "East Division",
@@ -21,6 +21,21 @@
      "strk": "W3"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97181",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 13,
+     "w": 8,
+     "l": 3,
+     "t": 2,
+     "pts": 18,
+     "gf": 48,
+     "ga": 30,
+     "diff": 18,
+     "l10": "7-1-2",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Raiders",
      "teamId": "odb-97187",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
@@ -34,21 +49,6 @@
      "diff": 25,
      "l10": "6-1-3",
      "strk": "W4"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97181",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 12,
-     "w": 7,
-     "l": 3,
-     "t": 2,
-     "pts": 16,
-     "gf": 42,
-     "ga": 29,
-     "diff": 13,
-     "l10": "7-1-2",
-     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -114,22 +114,37 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98280",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 11,
+     "gp": 12,
      "w": 0,
-     "l": 9,
+     "l": 10,
      "t": 2,
      "pts": 2,
-     "gf": 14,
-     "ga": 45,
-     "diff": -31,
+     "gf": 15,
+     "ga": 51,
+     "diff": -36,
      "l10": "0-8-2",
-     "strk": "L2"
+     "strk": "L3"
     }
    ]
   },
   {
    "name": "West Division",
    "rows": [
+    {
+     "team": "West London Hawks",
+     "teamId": "odb-97180",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
+     "gp": 14,
+     "w": 8,
+     "l": 3,
+     "t": 3,
+     "pts": 19,
+     "gf": 36,
+     "ga": 38,
+     "diff": -2,
+     "l10": "6-1-3",
+     "strk": "W1"
+    },
     {
      "team": "North London Nationals",
      "teamId": "odb-97177",
@@ -144,21 +159,6 @@
      "diff": 38,
      "l10": "9-1",
      "strk": "W5"
-    },
-    {
-     "team": "West London Hawks",
-     "teamId": "odb-97180",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 13,
-     "w": 7,
-     "l": 3,
-     "t": 3,
-     "pts": 17,
-     "gf": 33,
-     "ga": 37,
-     "diff": -4,
-     "l10": "5-2-3",
-     "strk": "T1"
     },
     {
      "team": "Oakridge Aeros",
