@@ -1964,14 +1964,17 @@
   "start": "2026-12-04T20:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Stronach (A)",
   "code": "U14BR63",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3212365
+  }
  },
  {
   "id": 2378135,

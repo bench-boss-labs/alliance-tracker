@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-03T00:57:35.460Z",
+ "updatedAt": "2026-12-05T02:48:27.451Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97243",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 13,
-     "w": 7,
+     "gp": 14,
+     "w": 8,
      "l": 4,
      "t": 2,
-     "pts": 16,
-     "gf": 62,
-     "ga": 31,
-     "diff": 31,
+     "pts": 18,
+     "gf": 68,
+     "ga": 33,
+     "diff": 35,
      "l10": "5-4-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -144,16 +144,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97242",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 2,
      "pts": 12,
-     "gf": 30,
-     "ga": 27,
-     "diff": 3,
-     "l10": "4-4-2",
-     "strk": "W1"
+     "gf": 32,
+     "ga": 33,
+     "diff": -1,
+     "l10": "3-5-2",
+     "strk": "L1"
     },
     {
      "team": "West London Hawks",

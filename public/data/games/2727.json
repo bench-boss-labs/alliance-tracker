@@ -1529,14 +1529,17 @@
   "start": "2026-12-04T20:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Lambeth Lancers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Lambeth (Lambeth)",
   "code": "U15BR1",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3212366
+  }
  },
  {
   "id": 2378850,

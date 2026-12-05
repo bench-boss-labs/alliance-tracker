@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-11-30T09:43:52.453Z",
+ "updatedAt": "2026-12-05T02:48:56.982Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97258",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 12,
-     "w": 10,
+     "gp": 13,
+     "w": 11,
      "l": 1,
      "t": 1,
-     "pts": 21,
-     "gf": 76,
-     "ga": 24,
-     "diff": 52,
+     "pts": 23,
+     "gf": 84,
+     "ga": 25,
+     "diff": 59,
      "l10": "8-1-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "West London Hawks",
@@ -189,16 +189,16 @@
      "team": "Lambeth Lancers",
      "teamId": "odb-97267",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 9,
+     "l": 10,
      "t": 2,
      "pts": 4,
-     "gf": 27,
-     "ga": 57,
-     "diff": -30,
+     "gf": 28,
+     "ga": 65,
+     "diff": -37,
      "l10": "1-7-2",
-     "strk": "T2"
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
