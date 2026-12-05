@@ -1445,14 +1445,17 @@
   "start": "2026-12-05T14:30:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U13BR70",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-05/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213810
+  }
  },
  {
   "id": 2378067,

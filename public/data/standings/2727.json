@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-05T02:48:56.982Z",
+ "updatedAt": "2026-12-05T20:35:58.817Z",
  "regular": [
   {
    "name": "",
@@ -114,31 +114,31 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97260",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 10,
+     "gp": 11,
      "w": 5,
      "l": 5,
-     "t": 0,
-     "pts": 10,
-     "gf": 30,
-     "ga": 32,
+     "t": 1,
+     "pts": 11,
+     "gf": 33,
+     "ga": 35,
      "diff": -2,
-     "l10": "5-5",
-     "strk": "W1"
+     "l10": "4-5-1",
+     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97252",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
+     "gp": 13,
      "w": 5,
      "l": 7,
-     "t": 0,
-     "pts": 10,
-     "gf": 37,
-     "ga": 46,
+     "t": 1,
+     "pts": 11,
+     "gf": 40,
+     "ga": 49,
      "diff": -9,
-     "l10": "5-5",
-     "strk": "L2"
+     "l10": "4-5-1",
+     "strk": "T1"
     },
     {
      "team": "Woodstock Jr Navy Vets",

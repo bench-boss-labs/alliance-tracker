@@ -1547,14 +1547,17 @@
   "start": "2026-12-05T13:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U15BR43",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-05/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213655
+  }
  },
  {
   "id": 2378918,
