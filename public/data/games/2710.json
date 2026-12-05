@@ -1052,14 +1052,17 @@
   "start": "2026-12-04T19:00:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 11,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U10P80",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-04/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3212360
+  }
  },
  {
   "id": 2373968,

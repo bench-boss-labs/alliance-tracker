@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-05T01:28:15.255Z",
+ "updatedAt": "2026-12-05T01:38:29.736Z",
  "regular": [
   {
    "name": "East Division",
@@ -194,16 +194,16 @@
      "team": "London Bandits",
      "teamId": "odb-97182",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 13,
+     "gp": 14,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 0,
      "pts": 4,
-     "gf": 36,
-     "ga": 87,
-     "diff": -51,
-     "l10": "1-9",
-     "strk": "L9"
+     "gf": 39,
+     "ga": 93,
+     "diff": -54,
+     "l10": "0-10",
+     "strk": "L10"
     }
    ]
   }
