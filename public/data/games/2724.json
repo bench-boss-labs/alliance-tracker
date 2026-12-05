@@ -2000,14 +2000,17 @@
   "start": "2026-12-05T13:30:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Central (Central)",
   "code": "U14BR114",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2026-12-05/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213653
+  }
  },
  {
   "id": 2378109,

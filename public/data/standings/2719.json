@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-04T03:10:39.019Z",
+ "updatedAt": "2026-12-05T20:25:21.392Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96977",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 14,
-     "w": 9,
+     "gp": 15,
+     "w": 10,
      "l": 3,
      "t": 2,
-     "pts": 20,
-     "gf": 70,
+     "pts": 22,
+     "gf": 72,
      "ga": 38,
-     "diff": 32,
+     "diff": 34,
      "l10": "7-2-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96975",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 13,
+     "gp": 14,
      "w": 7,
-     "l": 2,
+     "l": 3,
      "t": 4,
      "pts": 18,
      "gf": 41,
-     "ga": 24,
-     "diff": 17,
-     "l10": "5-2-3",
-     "strk": "W3"
+     "ga": 26,
+     "diff": 15,
+     "l10": "5-3-2",
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers",

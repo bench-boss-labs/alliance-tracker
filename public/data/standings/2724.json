@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-05T20:18:40.674Z",
+ "updatedAt": "2026-12-05T20:26:51.482Z",
  "regular": [
   {
    "name": "",
@@ -189,16 +189,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97248",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 13,
-     "w": 3,
+     "gp": 14,
+     "w": 4,
      "l": 9,
      "t": 1,
-     "pts": 7,
-     "gf": 20,
-     "ga": 48,
-     "diff": -28,
+     "pts": 9,
+     "gf": 25,
+     "ga": 49,
+     "diff": -24,
      "l10": "2-7-1",
-     "strk": "L3"
+     "strk": "W1"
     },
     {
      "team": "Burlington Raiders",
@@ -219,16 +219,16 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97245",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 2,
-     "gf": 20,
-     "ga": 93,
-     "diff": -73,
+     "gf": 21,
+     "ga": 98,
+     "diff": -77,
      "l10": "1-9",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Burlington Bulldogs White",

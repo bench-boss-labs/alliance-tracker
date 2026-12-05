@@ -1456,6 +1456,14 @@
   "logo": null
  },
  {
+  "id": "2720:ausable-valley-coyotes",
+  "name": "Ausable Valley Coyotes",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2720:new-hamburg-huskies",
   "name": "New Hamburg Huskies",
   "divisionId": 2720,
@@ -1482,14 +1490,6 @@
  {
   "id": "2720:brant-battalion",
   "name": "Brant Battalion",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": null,
-  "logo": null
- },
- {
-  "id": "2720:ausable-valley-coyotes",
-  "name": "Ausable Valley Coyotes",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,

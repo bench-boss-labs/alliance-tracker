@@ -1632,6 +1632,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470018,
+  "divisionId": 2720,
+  "start": "2026-12-13T17:45:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "GLHA Jr Mustangs Grey",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Medway (Medway)",
+  "code": "U13A-IL7",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470027,
   "divisionId": 2720,
   "start": "2026-12-16T19:10:00-05:00",
@@ -1692,6 +1707,36 @@
   "gamesheet": null
  },
  {
+  "id": 2469406,
+  "divisionId": 2720,
+  "start": "2026-12-19T14:20:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U13C29",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2470016,
+  "divisionId": 2720,
+  "start": "2026-12-19T15:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Ausable Valley Coyotes",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Komoka CW&RC (2 - Coors)",
+  "code": "U13A-IL2",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2946/2026-12-19/15:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469843,
   "divisionId": 2720,
   "start": "2026-12-19T17:45:00-05:00",
@@ -1703,21 +1748,6 @@
   "venue": "Activa (Tom Graham)",
   "code": "U13A32",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-19/17:45",
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469406,
-  "divisionId": 2720,
-  "start": "2026-12-19T19:00:00-05:00",
-  "away": "Kitchener Jr Rangers Red",
-  "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Tri-Township (Tri-Township)",
-  "code": "U13C29",
-  "liveBarn": null,
   "type": "regular",
   "gamesheet": null
  },
