@@ -1742,14 +1742,17 @@
   "start": "2026-12-05T10:15:00-05:00",
   "away": "Burlington Bulldogs White",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U10BE97",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213117
+  }
  },
  {
   "id": 2379416,
@@ -1793,14 +1796,17 @@
   "start": "2026-12-05T14:30:00-05:00",
   "away": "Dresden Jr. Kings",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U10BRS-120",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-05/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213598
+  }
  },
  {
   "id": 2379490,
