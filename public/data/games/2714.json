@@ -1205,14 +1205,17 @@
   "start": "2026-12-05T17:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U11A60",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-05/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3214060
+  }
  },
  {
   "id": 2468864,

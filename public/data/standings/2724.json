@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-05T20:26:51.482Z",
+ "updatedAt": "2026-12-05T23:56:35.379Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "T1"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97240",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 14,
+     "w": 8,
+     "l": 5,
+     "t": 1,
+     "pts": 17,
+     "gf": 53,
+     "ga": 47,
+     "diff": 6,
+     "l10": "5-4-1",
+     "strk": "W2"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98139",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -109,21 +124,6 @@
      "diff": 4,
      "l10": "3-4-3",
      "strk": "T1"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97240",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
-     "w": 7,
-     "l": 5,
-     "t": 1,
-     "pts": 15,
-     "gf": 48,
-     "ga": 44,
-     "diff": 4,
-     "l10": "5-4-1",
-     "strk": "W1"
     },
     {
      "team": "Lambeth Lancers",
@@ -174,16 +174,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97236",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 10,
-     "gf": 29,
-     "ga": 63,
-     "diff": -34,
+     "gf": 32,
+     "ga": 68,
+     "diff": -36,
      "l10": "3-7",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Oakridge Aeros",
