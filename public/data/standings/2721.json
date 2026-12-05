@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-05T21:55:27.797Z",
+ "updatedAt": "2026-12-05T23:25:44.139Z",
  "regular": [
   {
    "name": "",
@@ -111,6 +111,21 @@
      "strk": "T1"
     },
     {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97227",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 12,
+     "w": 6,
+     "l": 5,
+     "t": 1,
+     "pts": 13,
+     "gf": 34,
+     "ga": 40,
+     "diff": -6,
+     "l10": "4-5-1",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97230",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -124,21 +139,6 @@
      "diff": 0,
      "l10": "4-4-2",
      "strk": "T1"
-    },
-    {
-     "team": "Oakridge Aeros",
-     "teamId": "odb-97227",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 11,
-     "w": 5,
-     "l": 5,
-     "t": 1,
-     "pts": 11,
-     "gf": 30,
-     "ga": 39,
-     "diff": -9,
-     "l10": "4-5-1",
-     "strk": "L1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -204,16 +204,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97226",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 12,
+     "gp": 13,
      "w": 0,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 0,
-     "gf": 11,
-     "ga": 54,
-     "diff": -43,
+     "gf": 12,
+     "ga": 58,
+     "diff": -46,
      "l10": "0-10",
-     "strk": "L12"
+     "strk": "L13"
     }
    ]
   }

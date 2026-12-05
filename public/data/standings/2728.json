@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-05T22:56:37.729Z",
+ "updatedAt": "2026-12-05T23:26:44.059Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97015",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 17,
-     "w": 8,
+     "gp": 18,
+     "w": 9,
      "l": 8,
      "t": 1,
-     "pts": 17,
-     "gf": 60,
+     "pts": 19,
+     "gf": 62,
      "ga": 60,
-     "diff": 0,
-     "l10": "6-3-1",
-     "strk": "W1"
+     "diff": 2,
+     "l10": "7-2-1",
+     "strk": "W2"
     },
     {
      "team": "Chatham-Kent Cyclones",
@@ -84,16 +84,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97005",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
+     "gp": 15,
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 3,
      "pts": 13,
      "gf": 38,
-     "ga": 45,
-     "diff": -7,
+     "ga": 47,
+     "diff": -9,
      "l10": "3-5-2",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Huron-Perth Lakers",

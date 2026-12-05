@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-05T21:14:52.737Z",
+ "updatedAt": "2026-12-05T23:25:14.613Z",
  "regular": [
   {
    "name": "",
@@ -318,6 +318,36 @@
      "strk": "W1"
     },
     {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97072",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 7,
+     "ga": 4,
+     "diff": 3,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97064",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 4,
+     "ga": 7,
+     "diff": -3,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97288",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
@@ -331,21 +361,6 @@
      "diff": -2,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97064",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -366,21 +381,6 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97069",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97072",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
      "gp": 0,
      "w": 0,
      "l": 0,

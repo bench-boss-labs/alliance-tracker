@@ -1403,14 +1403,17 @@
   "start": "2026-12-05T16:45:00-05:00",
   "away": "Brantford 99ers",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U13C46",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3216787
+  }
  },
  {
   "id": 2469850,

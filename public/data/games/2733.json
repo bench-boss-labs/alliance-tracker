@@ -2001,21 +2001,6 @@
   "gamesheet": null
  },
  {
-  "id": 2379057,
-  "divisionId": 2733,
-  "start": "2026-12-12T18:30:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#4)",
-  "code": "U18BR224",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-12/18:30",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2379193,
   "divisionId": 2733,
   "start": "2026-12-12T19:00:00-05:00",
@@ -2042,6 +2027,21 @@
   "venue": "Lambeth (Lambeth)",
   "code": "U18BR226",
   "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2379057,
+  "divisionId": 2733,
+  "start": "2026-12-12T19:45:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#4)",
+  "code": "U18BR224",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-12/19:45",
   "type": "regular",
   "gamesheet": null
  },
