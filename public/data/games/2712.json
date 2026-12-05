@@ -1829,14 +1829,17 @@
   "start": "2026-12-05T16:00:00-05:00",
   "away": "Petrolia Oilers",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Medway (Medway)",
   "code": "U10BRS-148",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213600
+  }
  },
  {
   "id": 2379441,
