@@ -1355,14 +1355,17 @@
   "start": "2026-12-04T20:30:00-05:00",
   "away": "London Jr Knights",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U16P152",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-04/20:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3212322
+  }
  },
  {
   "id": 2375288,

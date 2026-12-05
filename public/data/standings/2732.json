@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-04T03:41:14.779Z",
+ "updatedAt": "2026-12-05T03:39:13.583Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "L2"
     },
     {
+     "team": "London Jr Knights White",
+     "teamId": "odb-97120",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 14,
+     "w": 5,
+     "l": 7,
+     "t": 2,
+     "pts": 12,
+     "gf": 34,
+     "ga": 50,
+     "diff": -16,
+     "l10": "3-5-2",
+     "strk": "W1"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97119",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -94,21 +109,6 @@
      "diff": -14,
      "l10": "2-3-5",
      "strk": "T1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97112",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 12,
-     "w": 4,
-     "l": 6,
-     "t": 2,
-     "pts": 10,
-     "gf": 27,
-     "ga": 34,
-     "diff": -7,
-     "l10": "2-6-2",
-     "strk": "L1"
     },
     {
      "team": "Mt. Brydges Cougars",
@@ -126,19 +126,19 @@
      "strk": "L2"
     },
     {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97120",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "team": "Brantford 99ers",
+     "teamId": "odb-97112",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
      "gp": 13,
      "w": 4,
      "l": 7,
      "t": 2,
      "pts": 10,
-     "gf": 32,
-     "ga": 49,
-     "diff": -17,
-     "l10": "3-5-2",
-     "strk": "T1"
+     "gf": 28,
+     "ga": 36,
+     "diff": -8,
+     "l10": "2-6-2",
+     "strk": "L2"
     },
     {
      "team": "St. Thomas Jr Stars",
