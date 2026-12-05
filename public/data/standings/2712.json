@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-04T00:11:01.337Z",
+ "updatedAt": "2026-12-05T01:28:15.255Z",
  "regular": [
   {
    "name": "East Division",
@@ -179,16 +179,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97179",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 13,
-     "w": 5,
+     "gp": 14,
+     "w": 6,
      "l": 5,
      "t": 3,
-     "pts": 13,
-     "gf": 38,
-     "ga": 34,
-     "diff": 4,
-     "l10": "4-4-2",
-     "strk": "T1"
+     "pts": 15,
+     "gf": 44,
+     "ga": 35,
+     "diff": 9,
+     "l10": "5-3-2",
+     "strk": "W1"
     },
     {
      "team": "London Bandits",

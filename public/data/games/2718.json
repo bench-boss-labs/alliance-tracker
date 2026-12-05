@@ -1943,14 +1943,17 @@
   "start": "2026-12-04T19:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Bostwick (A)",
   "code": "U12BR62",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2026-12-04/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3212403
+  }
  },
  {
   "id": 2377911,

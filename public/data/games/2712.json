@@ -1706,14 +1706,17 @@
   "start": "2026-12-04T18:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "South Kent Lightning",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U10BRS-32",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-04/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3212387
+  }
  },
  {
   "id": 2408508,

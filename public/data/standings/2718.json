@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-02T10:43:28.177Z",
+ "updatedAt": "2026-12-05T01:29:05.042Z",
  "regular": [
   {
    "name": "",
@@ -66,6 +66,21 @@
      "strk": "W2"
     },
     {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97214",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 14,
+     "w": 9,
+     "l": 3,
+     "t": 2,
+     "pts": 20,
+     "gf": 61,
+     "ga": 27,
+     "diff": 34,
+     "l10": "5-3-2",
+     "strk": "W1"
+    },
+    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97208",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -78,21 +93,6 @@
      "ga": 28,
      "diff": 20,
      "l10": "6-2-2",
-     "strk": "L1"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97214",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 13,
-     "w": 8,
-     "l": 3,
-     "t": 2,
-     "pts": 18,
-     "gf": 55,
-     "ga": 26,
-     "diff": 29,
-     "l10": "5-3-2",
      "strk": "L1"
     },
     {
@@ -159,16 +159,16 @@
      "team": "West London Hawks",
      "teamId": "odb-97215",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 13,
+     "gp": 14,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 2,
      "pts": 8,
-     "gf": 28,
-     "ga": 60,
-     "diff": -32,
+     "gf": 29,
+     "ga": 66,
+     "diff": -37,
      "l10": "2-6-2",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Burlington Raiders",
