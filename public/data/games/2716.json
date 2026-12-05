@@ -1100,14 +1100,17 @@
   "start": "2026-12-05T15:45:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U12P72",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-05/15:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3213712
+  }
  },
  {
   "id": 2374289,
@@ -1115,14 +1118,17 @@
   "start": "2026-12-05T16:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U12P29",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3213713
+  }
  },
  {
   "id": 2374360,
