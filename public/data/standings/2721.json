@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-11-29T23:44:17.813Z",
+ "updatedAt": "2026-12-05T21:55:27.797Z",
  "regular": [
   {
    "name": "",
@@ -174,31 +174,31 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97235",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 11,
-     "w": 2,
+     "gp": 12,
+     "w": 3,
      "l": 9,
      "t": 0,
-     "pts": 4,
-     "gf": 25,
-     "ga": 43,
-     "diff": -18,
-     "l10": "2-8",
-     "strk": "W1"
+     "pts": 6,
+     "gf": 29,
+     "ga": 46,
+     "diff": -17,
+     "l10": "3-7",
+     "strk": "W2"
     },
     {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97221",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 12,
+     "gp": 13,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "pts": 3,
-     "gf": 20,
-     "ga": 57,
-     "diff": -37,
+     "gf": 23,
+     "ga": 61,
+     "diff": -38,
      "l10": "1-8-1",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "North London Nationals",

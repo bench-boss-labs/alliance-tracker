@@ -1391,14 +1391,17 @@
   "start": "2026-12-05T15:00:00-05:00",
   "away": "London Jr Knights",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Memorial (Memorial)",
   "code": "U16P87",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4507/2026-12-05/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3213676
+  }
  },
  {
   "id": 2375154,
