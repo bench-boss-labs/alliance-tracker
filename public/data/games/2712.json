@@ -1814,14 +1814,17 @@
   "start": "2026-12-05T16:00:00-05:00",
   "away": "Burlington Raiders",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U10BE112",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-05/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213599
+  }
  },
  {
   "id": 2408511,

@@ -240,20 +240,20 @@
   "logo": "logos/49dba036a6a8.png"
  },
  {
-  "id": "2712:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2712,
-  "division": "U10 BB",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
- },
- {
   "id": "2712:burlington-raiders",
   "name": "Burlington Raiders",
   "divisionId": 2712,
   "division": "U10 BB",
   "association": "Burlington Raiders Hockey Club",
   "logo": "logos/8845e5146a9b.png"
+ },
+ {
+  "id": "2712:brantford-99ers",
+  "name": "Brantford 99ers",
+  "divisionId": 2712,
+  "division": "U10 BB",
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2712:kitchener-jr-rangers",
