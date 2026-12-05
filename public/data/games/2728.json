@@ -1337,14 +1337,17 @@
   "start": "2026-12-04T20:00:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Cambridge Jr RedHawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sports Park (1)",
   "code": "U16P65",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3212321
+  }
  },
  {
   "id": 2375201,
