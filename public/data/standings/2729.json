@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-03T02:55:12.710Z",
+ "updatedAt": "2026-12-05T23:46:33.582Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W5"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97102",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 15,
+     "w": 11,
+     "l": 3,
+     "t": 1,
+     "pts": 23,
+     "gf": 68,
+     "ga": 43,
+     "diff": 25,
+     "l10": "8-2",
+     "strk": "W1"
+    },
+    {
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97291",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
@@ -33,21 +48,6 @@
      "ga": 28,
      "diff": 23,
      "l10": "5-2-3",
-     "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97102",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
-     "w": 10,
-     "l": 3,
-     "t": 1,
-     "pts": 21,
-     "gf": 58,
-     "ga": 39,
-     "diff": 19,
-     "l10": "7-2-1",
      "strk": "L1"
     },
     {
@@ -69,16 +69,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97107",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 13,
+     "gp": 14,
      "w": 7,
-     "l": 5,
+     "l": 6,
      "t": 1,
      "pts": 15,
-     "gf": 50,
-     "ga": 48,
-     "diff": 2,
-     "l10": "6-3-1",
-     "strk": "W3"
+     "gf": 54,
+     "ga": 58,
+     "diff": -4,
+     "l10": "5-4-1",
+     "strk": "L1"
     },
     {
      "team": "St. Thomas Jr Stars",
