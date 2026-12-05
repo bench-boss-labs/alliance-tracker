@@ -1857,6 +1857,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469336,
+  "divisionId": 2717,
+  "start": "2026-12-27T15:30:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U12A41",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-27/15:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469875,
   "divisionId": 2717,
   "start": "2027-01-02T12:00:00-05:00",
@@ -2092,21 +2107,6 @@
   "status": "scheduled",
   "venue": "Nichols (C)",
   "code": "U12A12",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469336,
-  "divisionId": 2717,
-  "start": "2027-01-09T18:00:00-05:00",
-  "away": "Stratford Warriors",
-  "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mr Lube + Tires (Red)",
-  "code": "U12A41",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
