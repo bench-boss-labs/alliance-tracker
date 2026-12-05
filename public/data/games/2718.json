@@ -1928,14 +1928,17 @@
   "start": "2026-12-04T18:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U12BR118",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-04/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3212402
+  }
  },
  {
   "id": 2378000,

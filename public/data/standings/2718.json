@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-05T01:29:05.042Z",
+ "updatedAt": "2026-12-05T02:38:21.001Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97210",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
-     "w": 12,
+     "gp": 14,
+     "w": 13,
      "l": 0,
      "t": 1,
-     "pts": 25,
-     "gf": 83,
-     "ga": 18,
-     "diff": 65,
+     "pts": 27,
+     "gf": 88,
+     "ga": 21,
+     "diff": 67,
      "l10": "9-0-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -99,16 +99,16 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97207",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 13,
+     "gp": 14,
      "w": 8,
-     "l": 4,
+     "l": 5,
      "t": 1,
      "pts": 17,
-     "gf": 60,
-     "ga": 45,
-     "diff": 15,
+     "gf": 63,
+     "ga": 50,
+     "diff": 13,
      "l10": "7-2-1",
-     "strk": "W4"
+     "strk": "L1"
     },
     {
      "team": "Oakridge Aeros",
