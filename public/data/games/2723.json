@@ -1431,21 +1431,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469804,
-  "divisionId": 2723,
-  "start": "2026-12-06T16:15:00-05:00",
-  "away": "Kitchener Jr Rangers Blue",
-  "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Western Fair (Chik-fil-a)",
-  "code": "U14A11",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-06/16:15",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469812,
   "divisionId": 2723,
   "start": "2026-12-06T17:00:00-05:00",
@@ -1472,6 +1457,21 @@
   "venue": "Activa (Tom Graham)",
   "code": "U14C39",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-06/17:45",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469707,
+  "divisionId": 2723,
+  "start": "2026-12-10T20:15:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U14C48",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-10/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1686,6 +1686,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469713,
+  "divisionId": 2723,
+  "start": "2026-12-19T19:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U14C49",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469799,
   "divisionId": 2723,
   "start": "2026-12-19T19:15:00-05:00",
@@ -1697,6 +1712,21 @@
   "venue": "Activa (Tom Graham)",
   "code": "U14A31",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-19/19:15",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469818,
+  "divisionId": 2723,
+  "start": "2026-12-20T14:30:00-05:00",
+  "away": "Brant Battalion",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U14A15",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-20/14:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1727,21 +1757,6 @@
   "venue": "Activa (Tom Graham)",
   "code": "U14C52",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-20/16:45",
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469818,
-  "divisionId": 2723,
-  "start": "2026-12-20T17:30:00-05:00",
-  "away": "Brant Battalion",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Preston Aud (1)",
-  "code": "U14A15",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-20/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1926,6 +1941,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469718,
+  "divisionId": 2723,
+  "start": "2027-01-09T19:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U14C30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469821,
   "divisionId": 2723,
   "start": "2027-01-09T19:15:00-05:00",
@@ -2061,6 +2091,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469814,
+  "divisionId": 2723,
+  "start": "2027-01-17T17:00:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (PJD)",
+  "code": "U14A34",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469704,
   "divisionId": 2723,
   "start": "2027-01-17T17:45:00-05:00",
@@ -2146,6 +2191,21 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U14C1",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469808,
+  "divisionId": 2723,
+  "start": "2027-01-24T16:00:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Waterloo Wolves",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "RIM Park (Lions)",
+  "code": "U14A6",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2311,6 +2371,21 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U14A17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469716,
+  "divisionId": 2723,
+  "start": "2027-01-31T19:00:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U14C26",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2571,6 +2646,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469801,
+  "divisionId": 2723,
+  "start": "2027-02-14T14:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sportsworld (Spectator)",
+  "code": "U14A7",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469791,
   "divisionId": 2723,
   "start": "2027-02-20T13:30:00-05:00",
@@ -2612,6 +2702,21 @@
   "venue": "RIM Park (Lions)",
   "code": "U14A3",
   "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469804,
+  "divisionId": 2723,
+  "start": "2027-02-21T16:15:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U14A11",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-06/16:15",
   "type": "regular",
   "gamesheet": null
  }

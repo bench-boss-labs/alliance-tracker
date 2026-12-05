@@ -40,20 +40,20 @@
   "logo": "logos/e0787358df89.png"
  },
  {
-  "id": "2710:sarnia-lambton-jr-sting",
-  "name": "Sarnia-Lambton Jr Sting",
-  "divisionId": 2710,
-  "division": "U10 AAA",
-  "association": "Lambton Jr Sting",
-  "logo": "logos/bcc449715362.png"
- },
- {
   "id": "2710:sun-county-panthers",
   "name": "Sun County Panthers",
   "divisionId": 2710,
   "division": "U10 AAA",
   "association": "Sun County Panthers",
   "logo": "logos/8998f15cb7f8.png"
+ },
+ {
+  "id": "2710:sarnia-lambton-jr-sting",
+  "name": "Sarnia-Lambton Jr Sting",
+  "divisionId": 2710,
+  "division": "U10 AAA",
+  "association": "Lambton Jr Sting",
+  "logo": "logos/bcc449715362.png"
  },
  {
   "id": "2710:elgin-middlesex-canucks",
@@ -592,6 +592,14 @@
   "logo": "logos/51ff29ef905f.png"
  },
  {
+  "id": "2714:st-marys-rock",
+  "name": "St. Marys Rock",
+  "divisionId": 2714,
+  "division": "U11 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2714:ausable-valley-coyotes",
   "name": "Ausable Valley Coyotes",
   "divisionId": 2714,
@@ -674,14 +682,6 @@
  {
   "id": "2714:south-huron-sabres",
   "name": "South Huron Sabres",
-  "divisionId": 2714,
-  "division": "U11 AA-A",
-  "association": null,
-  "logo": null
- },
- {
-  "id": "2714:st-marys-rock",
-  "name": "St. Marys Rock",
   "divisionId": 2714,
   "division": "U11 AA-A",
   "association": null,
@@ -1472,6 +1472,14 @@
   "logo": null
  },
  {
+  "id": "2720:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2720:brant-battalion",
   "name": "Brant Battalion",
   "divisionId": 2720,
@@ -1482,14 +1490,6 @@
  {
   "id": "2720:ausable-valley-coyotes",
   "name": "Ausable Valley Coyotes",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": null,
-  "logo": null
- },
- {
-  "id": "2720:glha-jr-mustangs-purple",
-  "name": "GLHA Jr Mustangs Purple",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,

@@ -1503,6 +1503,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468943,
+  "divisionId": 2711,
+  "start": "2026-12-12T14:50:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U10C12",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469931,
   "divisionId": 2711,
   "start": "2026-12-12T18:00:00-05:00",
@@ -1520,7 +1535,7 @@
  {
   "id": 2469463,
   "divisionId": 2711,
-  "start": "2026-12-13T10:00:00-05:00",
+  "start": "2026-12-13T11:30:00-05:00",
   "away": "Burlington Raiders",
   "home": "Stratford Warriors",
   "awayScore": null,
@@ -1528,7 +1543,7 @@
   "status": "scheduled",
   "venue": "Allman (Allman)",
   "code": "U10A59",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-13/10:00",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-13/11:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1683,6 +1698,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468986,
+  "divisionId": 2711,
+  "start": "2026-12-19T19:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U10C27",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469945,
   "divisionId": 2711,
   "start": "2026-12-20T10:00:00-05:00",
@@ -1818,6 +1848,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468951,
+  "divisionId": 2711,
+  "start": "2027-01-03T11:00:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U10C23",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469936,
   "divisionId": 2711,
   "start": "2027-01-03T14:15:00-05:00",
@@ -1843,6 +1888,21 @@
   "status": "scheduled",
   "venue": "AMC (West)",
   "code": "U10C51",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469923,
+  "divisionId": 2711,
+  "start": "2027-01-03T14:30:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U10A26",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1893,6 +1953,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468937,
+  "divisionId": 2711,
+  "start": "2027-01-09T14:30:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U10C2",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469946,
   "divisionId": 2711,
   "start": "2027-01-09T16:45:00-05:00",
@@ -1933,6 +2008,21 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U10C44",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468942,
+  "divisionId": 2711,
+  "start": "2027-01-10T16:45:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U10C11",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2113,6 +2203,36 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U10C5",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469465,
+  "divisionId": 2711,
+  "start": "2027-01-30T15:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "The Aud (Cardillo)",
+  "code": "U10A37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468953,
+  "divisionId": 2711,
+  "start": "2027-01-30T19:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U10C26",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2448,6 +2568,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469008,
+  "divisionId": 2711,
+  "start": "2027-02-21T13:15:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U10A53",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468991,
   "divisionId": 2711,
   "start": "2027-02-21T14:30:00-05:00",
@@ -2488,6 +2623,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U10C58",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468981,
+  "divisionId": 2711,
+  "start": "2027-02-21T18:15:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U10C10",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2703,6 +2853,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469929,
+  "divisionId": 2711,
+  "start": "2027-03-07T13:15:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U10A7",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469007,
   "divisionId": 2711,
   "start": "2027-03-07T14:00:00-05:00",
@@ -2773,6 +2938,21 @@
   "status": "scheduled",
   "venue": "Tri-Township",
   "code": "U10C25",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468936,
+  "divisionId": 2711,
+  "start": "2027-03-13T14:50:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U10C1",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2893,6 +3073,21 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U10C42",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469026,
+  "divisionId": 2711,
+  "start": "2027-03-21T13:00:00-04:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U10A47",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

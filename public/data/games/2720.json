@@ -1572,6 +1572,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469436,
+  "divisionId": 2720,
+  "start": "2026-12-12T17:30:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U13C23",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469369,
   "divisionId": 2720,
   "start": "2026-12-12T17:45:00-05:00",
@@ -1692,6 +1707,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469406,
+  "divisionId": 2720,
+  "start": "2026-12-19T19:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U13C29",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470024,
   "divisionId": 2720,
   "start": "2026-12-20T13:10:00-05:00",
@@ -1718,6 +1748,21 @@
   "venue": "Reeves CC (Red)",
   "code": "U13A60",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-20/15:00",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469434,
+  "divisionId": 2720,
+  "start": "2026-12-20T15:15:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13C16",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-20/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1792,6 +1837,36 @@
   "status": "scheduled",
   "venue": "South Huron (South Huron)",
   "code": "U13A-IL14",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469859,
+  "divisionId": 2720,
+  "start": "2027-01-02T15:45:00-05:00",
+  "away": "GLHA Jr Mustangs Purple",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U13A8",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469418,
+  "divisionId": 2720,
+  "start": "2027-01-02T15:45:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rotary Complex (Rink B)",
+  "code": "U13C48",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1919,7 +1994,7 @@
  {
   "id": 2469440,
   "divisionId": 2720,
-  "start": "2027-01-09T15:30:00-05:00",
+  "start": "2027-01-09T15:45:00-05:00",
   "away": "Stratford Warriors",
   "home": "Mt. Brydges Cougars",
   "awayScore": null,
@@ -1972,6 +2047,21 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U13A45",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469395,
+  "divisionId": 2720,
+  "start": "2027-01-10T15:15:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13C13",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2047,6 +2137,21 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U13A26",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469424,
+  "divisionId": 2720,
+  "start": "2027-01-22T19:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Waterloo Wolves",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "RIM Park (Lions)",
+  "code": "U13C57",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2187,6 +2292,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469858,
+  "divisionId": 2720,
+  "start": "2027-01-28T19:00:00-05:00",
+  "away": "GLHA Jr Mustangs Grey",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Green)",
+  "code": "U13A11",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469441,
   "divisionId": 2720,
   "start": "2027-01-29T19:30:00-05:00",
@@ -2302,6 +2422,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U13A21",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469398,
+  "divisionId": 2720,
+  "start": "2027-01-31T16:15:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13C18",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2487,6 +2622,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469371,
+  "divisionId": 2720,
+  "start": "2027-02-13T17:45:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13A47",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469447,
   "divisionId": 2720,
   "start": "2027-02-13T18:00:00-05:00",
@@ -2502,6 +2652,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469397,
+  "divisionId": 2720,
+  "start": "2027-02-14T12:45:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13C17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469421,
   "divisionId": 2720,
   "start": "2027-02-20T16:45:00-05:00",
@@ -2512,6 +2677,21 @@
   "status": "scheduled",
   "venue": "Rotary Complex (Rink B)",
   "code": "U13C52",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469368,
+  "divisionId": 2720,
+  "start": "2027-02-20T17:45:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13A44",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2542,6 +2722,21 @@
   "status": "scheduled",
   "venue": "RIM Park (Optimists)",
   "code": "U13C62",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469384,
+  "divisionId": 2720,
+  "start": "2027-02-21T15:00:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U13A58",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2712,6 +2907,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469448,
+  "divisionId": 2720,
+  "start": "2027-03-05T19:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Waterloo Wolves",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "RIM Park (Lions)",
+  "code": "U13C58",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469413,
   "divisionId": 2720,
   "start": "2027-03-05T19:30:00-05:00",
@@ -2757,6 +2967,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469829,
+  "divisionId": 2720,
+  "start": "2027-03-06T17:45:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U13A24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469372,
   "divisionId": 2720,
   "start": "2027-03-06T19:00:00-05:00",
@@ -2767,6 +2992,21 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U13A66",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469438,
+  "divisionId": 2720,
+  "start": "2027-03-06T19:00:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U13C30",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2992,6 +3232,21 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U13A51",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469358,
+  "divisionId": 2720,
+  "start": "2027-03-21T12:00:00-04:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sports Park (1)",
+  "code": "U13A38",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
