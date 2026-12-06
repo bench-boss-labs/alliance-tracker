@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-06T02:10:24.606Z",
+ "updatedAt": "2026-12-06T02:39:51.416Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97109",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
-     "w": 13,
+     "gp": 16,
+     "w": 14,
      "l": 1,
      "t": 1,
-     "pts": 27,
-     "gf": 77,
+     "pts": 29,
+     "gf": 82,
      "ga": 20,
-     "diff": 57,
+     "diff": 62,
      "l10": "8-1-1",
-     "strk": "W5"
+     "strk": "W6"
     },
     {
      "team": "Brantford 99ers",
@@ -144,16 +144,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97106",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 2,
      "pts": 6,
      "gf": 41,
-     "ga": 74,
-     "diff": -33,
-     "l10": "1-7-2",
-     "strk": "L1"
+     "ga": 79,
+     "diff": -38,
+     "l10": "1-8-1",
+     "strk": "L2"
     },
     {
      "team": "Woodstock Jr Navy Vets",

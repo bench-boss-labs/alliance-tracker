@@ -1484,14 +1484,17 @@
   "start": "2026-12-05T19:50:00-05:00",
   "away": "Waterloo Wolves",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Nichols (C)",
   "code": "U16S155",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3214490
+  }
  },
  {
   "id": 2375800,
