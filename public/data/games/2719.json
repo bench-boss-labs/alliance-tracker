@@ -1541,14 +1541,17 @@
   "start": "2026-12-06T17:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Essex (Shaheen)",
   "code": "U13P113",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-06/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216082
+  }
  },
  {
   "id": 2374553,

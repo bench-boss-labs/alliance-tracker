@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-06T23:33:49.635Z",
+ "updatedAt": "2026-12-06T23:44:44.488Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "W2"
     },
     {
+     "team": "Burlington Bulldogs Gold",
+     "teamId": "odb-97434",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 15,
+     "w": 8,
+     "l": 4,
+     "t": 3,
+     "pts": 19,
+     "gf": 51,
+     "ga": 36,
+     "diff": 15,
+     "l10": "8-1-1",
+     "strk": "W5"
+    },
+    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97276",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
@@ -109,21 +124,6 @@
      "diff": 18,
      "l10": "6-3-1",
      "strk": "W3"
-    },
-    {
-     "team": "Burlington Bulldogs Gold",
-     "teamId": "odb-97434",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
-     "w": 7,
-     "l": 4,
-     "t": 3,
-     "pts": 17,
-     "gf": 45,
-     "ga": 36,
-     "diff": 9,
-     "l10": "7-2-1",
-     "strk": "W4"
     },
     {
      "team": "Cambridge Hawks",
@@ -159,16 +159,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97271",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
+     "gp": 15,
      "w": 5,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "pts": 11,
      "gf": 24,
-     "ga": 42,
-     "diff": -18,
+     "ga": 48,
+     "diff": -24,
      "l10": "2-7-1",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Lambeth Lancers",

@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-06T22:46:54.112Z",
+ "updatedAt": "2026-12-06T23:42:24.044Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "T1"
     },
     {
+     "team": "West London Hawks",
+     "teamId": "odb-97229",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
+     "gp": 13,
+     "w": 10,
+     "l": 3,
+     "t": 0,
+     "pts": 20,
+     "gf": 51,
+     "ga": 28,
+     "diff": 23,
+     "l10": "9-1",
+     "strk": "W5"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97228",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -49,21 +64,6 @@
      "diff": 31,
      "l10": "7-2-1",
      "strk": "T1"
-    },
-    {
-     "team": "West London Hawks",
-     "teamId": "odb-97229",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 12,
-     "w": 9,
-     "l": 3,
-     "t": 0,
-     "pts": 18,
-     "gf": 45,
-     "ga": 28,
-     "diff": 17,
-     "l10": "9-1",
-     "strk": "W4"
     },
     {
      "team": "Burlington Raiders",
@@ -114,16 +114,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97227",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 12,
+     "gp": 13,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 1,
      "pts": 13,
      "gf": 34,
-     "ga": 40,
-     "diff": -6,
-     "l10": "4-5-1",
-     "strk": "W1"
+     "ga": 46,
+     "diff": -12,
+     "l10": "3-6-1",
+     "strk": "L1"
     },
     {
      "team": "Burlington Bulldogs Blue",

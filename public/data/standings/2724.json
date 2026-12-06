@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-06T22:37:41.419Z",
+ "updatedAt": "2026-12-06T23:43:24.205Z",
  "regular": [
   {
    "name": "",
@@ -126,34 +126,19 @@
      "strk": "L2"
     },
     {
-     "team": "Lambeth Lancers",
-     "teamId": "odb-97249",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 15,
-     "w": 5,
-     "l": 8,
-     "t": 2,
-     "pts": 12,
-     "gf": 44,
-     "ga": 66,
-     "diff": -22,
-     "l10": "5-4-1",
-     "strk": "W2"
-    },
-    {
      "team": "North London Nationals",
      "teamId": "odb-97242",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 14,
-     "w": 5,
+     "gp": 15,
+     "w": 6,
      "l": 7,
      "t": 2,
-     "pts": 12,
-     "gf": 32,
+     "pts": 14,
+     "gf": 39,
      "ga": 33,
-     "diff": -1,
-     "l10": "3-5-2",
-     "strk": "L1"
+     "diff": 6,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "West London Hawks",
@@ -169,6 +154,21 @@
      "diff": -13,
      "l10": "5-4-1",
      "strk": "W1"
+    },
+    {
+     "team": "Lambeth Lancers",
+     "teamId": "odb-97249",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
+     "gp": 15,
+     "w": 5,
+     "l": 8,
+     "t": 2,
+     "pts": 12,
+     "gf": 44,
+     "ga": 66,
+     "diff": -22,
+     "l10": "5-4-1",
+     "strk": "W2"
     },
     {
      "team": "Brantford 99ers",
@@ -234,16 +234,16 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97433",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
+     "gp": 15,
      "w": 0,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 0,
      "gf": 20,
-     "ga": 107,
-     "diff": -87,
+     "ga": 114,
+     "diff": -94,
      "l10": "0-10",
-     "strk": "L14"
+     "strk": "L15"
     }
    ]
   }

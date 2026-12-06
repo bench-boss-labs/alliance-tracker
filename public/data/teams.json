@@ -1512,20 +1512,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2721:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2721,
-  "division": "U13 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
- },
- {
   "id": "2721:west-london-hawks",
   "name": "West London Hawks",
   "divisionId": 2721,
   "division": "U13 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/2237c5fc46ea.png"
+ },
+ {
+  "id": "2721:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2721,
+  "division": "U13 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2721:burlington-raiders",
@@ -1944,14 +1944,6 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
-  "id": "2724:lambeth-lancers",
-  "name": "Lambeth Lancers",
-  "divisionId": 2724,
-  "division": "U14 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/97ff93a72d6e.png"
- },
- {
   "id": "2724:north-london-nationals",
   "name": "North London Nationals",
   "divisionId": 2724,
@@ -1966,6 +1958,14 @@
   "division": "U14 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/2237c5fc46ea.png"
+ },
+ {
+  "id": "2724:lambeth-lancers",
+  "name": "Lambeth Lancers",
+  "divisionId": 2724,
+  "division": "U14 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/97ff93a72d6e.png"
  },
  {
   "id": "2724:brantford-99ers",
@@ -2640,6 +2640,14 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
+  "id": "2730:burlington-bulldogs-gold",
+  "name": "Burlington Bulldogs Gold",
+  "divisionId": 2730,
+  "division": "U16 BB",
+  "association": "Burlington Lions Optimist Minor Hockey",
+  "logo": "logos/49dba036a6a8.png"
+ },
+ {
   "id": "2730:oakridge-aeros",
   "name": "Oakridge Aeros",
   "divisionId": 2730,
@@ -2654,14 +2662,6 @@
   "division": "U16 BB",
   "association": null,
   "logo": "logos/612db499a971.png"
- },
- {
-  "id": "2730:burlington-bulldogs-gold",
-  "name": "Burlington Bulldogs Gold",
-  "divisionId": 2730,
-  "division": "U16 BB",
-  "association": "Burlington Lions Optimist Minor Hockey",
-  "logo": "logos/49dba036a6a8.png"
  },
  {
   "id": "2730:cambridge-hawks",

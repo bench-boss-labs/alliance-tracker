@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-06T19:16:49.763Z",
+ "updatedAt": "2026-12-06T23:41:54.180Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96977",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 15,
-     "w": 10,
+     "gp": 16,
+     "w": 11,
      "l": 3,
      "t": 2,
-     "pts": 22,
-     "gf": 72,
-     "ga": 38,
-     "diff": 34,
+     "pts": 24,
+     "gf": 78,
+     "ga": 41,
+     "diff": 37,
      "l10": "7-2-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Brantford 99ers",
@@ -129,16 +129,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96972",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 2,
      "pts": 6,
-     "gf": 24,
-     "ga": 66,
-     "diff": -42,
+     "gf": 27,
+     "ga": 72,
+     "diff": -45,
      "l10": "2-7-1",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Cambridge Hawks",
