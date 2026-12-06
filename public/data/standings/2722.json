@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-06T01:44:02.678Z",
+ "updatedAt": "2026-12-06T21:37:16.695Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96987",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 15,
-     "w": 8,
+     "gp": 16,
+     "w": 9,
      "l": 7,
      "t": 0,
-     "pts": 16,
-     "gf": 47,
+     "pts": 18,
+     "gf": 55,
      "ga": 38,
-     "diff": 9,
-     "l10": "4-6",
-     "strk": "W1"
+     "diff": 17,
+     "l10": "5-5",
+     "strk": "W2"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96983",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 2,
      "gf": 14,
-     "ga": 100,
-     "diff": -86,
+     "ga": 108,
+     "diff": -94,
      "l10": "1-9",
-     "strk": "L8"
+     "strk": "L9"
     }
    ]
   }

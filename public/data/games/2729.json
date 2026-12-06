@@ -1520,14 +1520,17 @@
   "start": "2026-12-06T15:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U16S135",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-06/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3216247
+  }
  },
  {
   "id": 2375792,

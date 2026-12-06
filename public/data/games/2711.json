@@ -1463,14 +1463,17 @@
   "start": "2026-12-06T15:30:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Galt Arena (Galt Arena)",
   "code": "U10A58",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-06/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3219018
+  }
  },
  {
   "id": 2468976,

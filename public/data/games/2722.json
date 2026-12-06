@@ -1625,14 +1625,17 @@
   "start": "2026-12-06T15:00:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Memorial (Memorial)",
   "code": "U14P58",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4507/2026-12-06/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216346
+  }
  },
  {
   "id": 2374815,
