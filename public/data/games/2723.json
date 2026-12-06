@@ -1528,7 +1528,7 @@
   "home": "GLHA Jr Mustangs Grey",
   "awayScore": null,
   "homeScore": null,
-  "status": "cancelled",
+  "status": "scheduled",
   "venue": "Nichols (B)",
   "code": "U14A-IL2",
   "liveBarn": null,
@@ -1671,6 +1671,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469713,
+  "divisionId": 2723,
+  "start": "2026-12-19T15:35:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U14C49",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469792,
   "divisionId": 2723,
   "start": "2026-12-19T17:15:00-05:00",
@@ -1682,21 +1697,6 @@
   "venue": "Mr Lube + Tires (Red)",
   "code": "U14A24",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-19/17:15",
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469713,
-  "divisionId": 2723,
-  "start": "2026-12-19T19:00:00-05:00",
-  "away": "Kitchener Jr Rangers Red",
-  "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Tri-Township (Tri-Township)",
-  "code": "U14C49",
-  "liveBarn": null,
   "type": "regular",
   "gamesheet": null
  },
