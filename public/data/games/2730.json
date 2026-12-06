@@ -2030,14 +2030,17 @@
   "start": "2026-12-05T20:45:00-05:00",
   "away": "North London Nationals",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U16BR79",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-05/20:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3214505
+  }
  },
  {
   "id": 2378930,

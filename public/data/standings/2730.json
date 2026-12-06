@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-06T00:58:51.293Z",
+ "updatedAt": "2026-12-06T03:30:02.778Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97273",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 13,
-     "w": 9,
+     "gp": 14,
+     "w": 10,
      "l": 0,
      "t": 4,
-     "pts": 22,
-     "gf": 56,
+     "pts": 24,
+     "gf": 62,
      "ga": 24,
-     "diff": 32,
+     "diff": 38,
      "l10": "7-0-3",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "Waterloo Wolves",
@@ -159,16 +159,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97271",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 7,
+     "l": 8,
      "t": 1,
      "pts": 11,
      "gf": 24,
-     "ga": 36,
-     "diff": -12,
+     "ga": 42,
+     "diff": -18,
      "l10": "2-7-1",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Lambeth Lancers",
