@@ -2616,6 +2616,14 @@
   "logo": "logos/41275c8a7241.png"
  },
  {
+  "id": "2730:brantford-99ers",
+  "name": "Brantford 99ers",
+  "divisionId": 2730,
+  "division": "U16 BB",
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
+ },
+ {
   "id": "2730:waterloo-wolves",
   "name": "Waterloo Wolves",
   "divisionId": 2730,
@@ -2646,14 +2654,6 @@
   "division": "U16 BB",
   "association": null,
   "logo": "logos/612db499a971.png"
- },
- {
-  "id": "2730:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2730,
-  "division": "U16 BB",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2730:burlington-bulldogs-gold",

@@ -2048,14 +2048,17 @@
   "start": "2026-12-06T15:30:00-05:00",
   "away": "Lambeth Lancers",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U16BR69",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-06/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216144
+  }
  },
  {
   "id": 2378944,

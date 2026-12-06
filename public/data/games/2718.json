@@ -2108,13 +2108,16 @@
   "start": "2026-12-06T16:30:00-05:00",
   "away": "Burlington Bulldogs Gold",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U12BR80",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-12-06/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3215923
+  }
  }
 ]

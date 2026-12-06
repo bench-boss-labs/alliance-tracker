@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-06T03:30:02.778Z",
+ "updatedAt": "2026-12-06T22:38:41.238Z",
  "regular": [
   {
    "name": "",
@@ -34,6 +34,21 @@
      "diff": 38,
      "l10": "7-0-3",
      "strk": "W5"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97268",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 15,
+     "w": 10,
+     "l": 4,
+     "t": 1,
+     "pts": 21,
+     "gf": 64,
+     "ga": 30,
+     "diff": 34,
+     "l10": "6-3-1",
+     "strk": "W3"
     },
     {
      "team": "Waterloo Wolves",
@@ -94,21 +109,6 @@
      "diff": 18,
      "l10": "6-3-1",
      "strk": "W3"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97268",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
-     "w": 9,
-     "l": 4,
-     "t": 1,
-     "pts": 19,
-     "gf": 59,
-     "ga": 29,
-     "diff": 30,
-     "l10": "6-3-1",
-     "strk": "W2"
     },
     {
      "team": "Burlington Bulldogs Gold",
@@ -174,16 +174,16 @@
      "team": "Lambeth Lancers",
      "teamId": "odb-97283",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 14,
+     "gp": 15,
      "w": 4,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 9,
-     "gf": 24,
-     "ga": 40,
-     "diff": -16,
+     "gf": 25,
+     "ga": 45,
+     "diff": -20,
      "l10": "2-7-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
