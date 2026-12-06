@@ -2460,21 +2460,6 @@
   "gamesheet": null
  },
  {
-  "id": 2408497,
-  "divisionId": 2712,
-  "start": "2027-01-03T16:00:00-05:00",
-  "away": "Mooretown Jr. Flags",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (A)",
-  "code": "U10BRS-141",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2379520,
   "divisionId": 2712,
   "start": "2027-01-03T16:30:00-05:00",
@@ -2485,6 +2470,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U10BE43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2408497,
+  "divisionId": 2712,
+  "start": "2027-01-03T16:45:00-05:00",
+  "away": "Mooretown Jr. Flags",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U10BRS-141",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

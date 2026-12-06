@@ -1956,21 +1956,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469900,
-  "divisionId": 2714,
-  "start": "2027-01-10T13:15:00-05:00",
-  "away": "GLHA Jr Mustangs Grey",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Clearwater (Blue)",
-  "code": "U11A27",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2468876,
   "divisionId": 2714,
   "start": "2027-01-10T15:45:00-05:00",
@@ -1981,6 +1966,21 @@
   "status": "scheduled",
   "venue": "AMC (West)",
   "code": "U11C51",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469900,
+  "divisionId": 2714,
+  "start": "2027-01-10T16:00:00-05:00",
+  "away": "GLHA Jr Mustangs Grey",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U11A27",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2761,6 +2761,21 @@
   "status": "scheduled",
   "venue": "Sports Park (2)",
   "code": "U11A37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468919,
+  "divisionId": 2714,
+  "start": "2027-03-06T12:15:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Red)",
+  "code": "U11A46",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

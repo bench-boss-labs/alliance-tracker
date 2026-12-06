@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-05T03:39:13.583Z",
+ "updatedAt": "2026-12-06T17:12:26.264Z",
  "regular": [
   {
    "name": "",
@@ -9,31 +9,31 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97115",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 15,
+     "gp": 16,
      "w": 13,
-     "l": 0,
+     "l": 1,
      "t": 2,
      "pts": 28,
-     "gf": 78,
-     "ga": 27,
-     "diff": 51,
-     "l10": "9-0-1",
-     "strk": "W9"
+     "gf": 80,
+     "ga": 31,
+     "diff": 49,
+     "l10": "9-1",
+     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",
      "teamId": "odb-97116",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 13,
-     "w": 8,
+     "gp": 14,
+     "w": 9,
      "l": 5,
      "t": 0,
-     "pts": 16,
-     "gf": 52,
-     "ga": 33,
-     "diff": 19,
+     "pts": 18,
+     "gf": 56,
+     "ga": 35,
+     "diff": 21,
      "l10": "7-3",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "Woodstock Jr Navy Vets",

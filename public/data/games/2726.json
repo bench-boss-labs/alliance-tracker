@@ -1956,6 +1956,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469115,
+  "divisionId": 2726,
+  "start": "2027-01-16T15:00:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U15C43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469987,
   "divisionId": 2726,
   "start": "2027-01-16T15:45:00-05:00",
@@ -2496,6 +2511,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469087,
+  "divisionId": 2726,
+  "start": "2027-02-20T17:00:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U15C44",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469059,
   "divisionId": 2726,
   "start": "2027-02-20T17:45:00-05:00",
@@ -2791,6 +2821,21 @@
   "status": "scheduled",
   "venue": "Allman",
   "code": "U15A39",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469093,
+  "divisionId": 2726,
+  "start": "2027-03-07T16:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U15C52",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

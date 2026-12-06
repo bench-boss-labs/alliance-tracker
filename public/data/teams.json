@@ -832,20 +832,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2716:huron-perth-lakers",
-  "name": "Huron-Perth Lakers",
-  "divisionId": 2716,
-  "division": "U12 AAA",
-  "association": "Huron-Perth Lakers",
-  "logo": "logos/e85b73e63ae2.png"
- },
- {
   "id": "2716:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2716,
   "division": "U12 AAA",
   "association": "Windsor AAA Zone",
   "logo": "logos/1d06ddd6cd32.png"
+ },
+ {
+  "id": "2716:huron-perth-lakers",
+  "name": "Huron-Perth Lakers",
+  "divisionId": 2716,
+  "division": "U12 AAA",
+  "association": "Huron-Perth Lakers",
+  "logo": "logos/e85b73e63ae2.png"
  },
  {
   "id": "2716:sarnia-lambton-jr-sting",
@@ -1866,6 +1866,14 @@
  {
   "id": "2723:new-hamburg-huskies",
   "name": "New Hamburg Huskies",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
   "divisionId": 2723,
   "division": "U14 AA-A",
   "association": null,

@@ -1404,21 +1404,6 @@
   }
  },
  {
-  "id": 2468998,
-  "divisionId": 2711,
-  "start": "2026-12-05T19:00:00-05:00",
-  "away": "Mt. Brydges Cougars",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "cancelled",
-  "venue": "Clearwater (Blue)",
-  "code": "U10C33",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2468950,
   "divisionId": 2711,
   "start": "2026-12-06T12:00:00-05:00",
@@ -1719,6 +1704,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468938,
+  "divisionId": 2711,
+  "start": "2026-12-19T14:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U10C4",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468945,
   "divisionId": 2711,
   "start": "2026-12-19T16:20:00-05:00",
@@ -1944,6 +1944,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468998,
+  "divisionId": 2711,
+  "start": "2027-01-09T12:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C33",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468959,
   "divisionId": 2711,
   "start": "2027-01-09T12:00:00-05:00",
@@ -2124,6 +2139,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468978,
+  "divisionId": 2711,
+  "start": "2027-01-23T14:30:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U10C3",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468977,
   "divisionId": 2711,
   "start": "2027-01-23T15:00:00-05:00",
@@ -2149,6 +2179,21 @@
   "status": "scheduled",
   "venue": "Grand River",
   "code": "U10A32",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468944,
+  "divisionId": 2711,
+  "start": "2027-01-23T16:20:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U10C13",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2284,6 +2329,21 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U10C39",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468997,
+  "divisionId": 2711,
+  "start": "2027-01-31T12:00:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C30",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2679,6 +2739,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468954,
+  "divisionId": 2711,
+  "start": "2027-02-27T13:15:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C28",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468971,
   "divisionId": 2711,
   "start": "2027-02-27T14:00:00-05:00",
@@ -2824,6 +2899,21 @@
   "status": "scheduled",
   "venue": "Grand River",
   "code": "U10A36",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468956,
+  "divisionId": 2711,
+  "start": "2027-03-06T14:30:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C32",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3024,6 +3114,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468996,
+  "divisionId": 2711,
+  "start": "2027-03-14T12:00:00-04:00",
+  "away": "London Jr Knights Green",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C29",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469005,
   "divisionId": 2711,
   "start": "2027-03-14T17:15:00-04:00",
@@ -3034,6 +3139,21 @@
   "status": "scheduled",
   "venue": "Civic Centre",
   "code": "U10A51",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468955,
+  "divisionId": 2711,
+  "start": "2027-03-20T12:00:00-04:00",
+  "away": "London Jr Knights White",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10C31",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

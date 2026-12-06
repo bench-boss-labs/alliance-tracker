@@ -1830,6 +1830,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469401,
+  "divisionId": 2720,
+  "start": "2026-12-20T16:45:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U13C22",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-20/16:45",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470049,
   "divisionId": 2720,
   "start": "2026-12-20T17:10:00-05:00",
@@ -1980,6 +1995,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469857,
+  "divisionId": 2720,
+  "start": "2027-01-03T15:00:00-05:00",
+  "away": "Ausable Valley Coyotes",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U13A17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469838,
   "divisionId": 2720,
   "start": "2027-01-03T16:00:00-05:00",
@@ -1995,6 +2025,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469854,
+  "divisionId": 2720,
+  "start": "2027-01-03T16:00:00-05:00",
+  "away": "South Huron Sabres",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U13A30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469389,
   "divisionId": 2720,
   "start": "2027-01-03T18:30:00-05:00",
@@ -2005,6 +2050,21 @@
   "status": "scheduled",
   "venue": "Civic Centre",
   "code": "U13C4",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469846,
+  "divisionId": 2720,
+  "start": "2027-01-08T20:00:00-05:00",
+  "away": "GLHA Jr Mustangs Grey",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U13A35",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2115,16 +2175,16 @@
   "gamesheet": null
  },
  {
-  "id": 2469381,
+  "id": 2469847,
   "divisionId": 2720,
-  "start": "2027-01-10T16:00:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Sarnia Jr. Sting",
+  "start": "2027-01-13T18:45:00-05:00",
+  "away": "GLHA Jr Mustangs Purple",
+  "home": "London Jr Knights White",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Clearwater (Blue)",
-  "code": "U13A56",
+  "venue": "Western Fair (Chik-fil-a)",
+  "code": "U13A28",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3055,6 +3115,21 @@
   "status": "scheduled",
   "venue": "Tri-Township",
   "code": "U13C30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469381,
+  "divisionId": 2720,
+  "start": "2027-03-07T16:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U13A56",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
