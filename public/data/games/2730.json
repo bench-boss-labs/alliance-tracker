@@ -2012,14 +2012,17 @@
   "start": "2026-12-05T17:45:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Gretzky Center (#3)",
   "code": "U16BR103",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2026-12-05/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3214070
+  }
  },
  {
   "id": 2378976,

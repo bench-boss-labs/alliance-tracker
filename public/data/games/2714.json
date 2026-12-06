@@ -1223,14 +1223,17 @@
   "start": "2026-12-05T18:20:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Nichols (C)",
   "code": "U11C27",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3216754
+  }
  },
  {
   "id": 2468930,
