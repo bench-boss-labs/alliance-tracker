@@ -1796,14 +1796,17 @@
   "start": "2026-12-05T17:30:00-05:00",
   "away": "Cambridge Hawks",
   "home": "West London Hawks Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Bostwick (B)",
   "code": "U18BR43",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-05/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3214481
+  }
  },
  {
   "id": 2379055,
