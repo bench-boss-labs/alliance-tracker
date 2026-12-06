@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-06T19:44:50.031Z",
+ "updatedAt": "2026-12-06T23:20:24.641Z",
  "regular": [
   {
    "name": "",
@@ -238,19 +238,34 @@
      "strk": "W1"
     },
     {
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97303",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97036",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
      "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 2,
-     "ga": 5,
+     "t": 1,
+     "pts": 1,
+     "gf": 4,
+     "ga": 7,
      "diff": -3,
-     "l10": "0-1",
-     "strk": "L1"
+     "l10": "0-1-1",
+     "strk": "T1"
     },
     {
      "team": "Burlington Raiders",
@@ -281,21 +296,6 @@
      "diff": -3,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Blue",
-     "teamId": "odb-97303",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   },
