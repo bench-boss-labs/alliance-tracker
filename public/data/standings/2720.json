@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-06T00:25:49.565Z",
+ "updatedAt": "2026-12-06T01:43:13.165Z",
  "regular": [
   {
    "name": "",
@@ -333,6 +333,36 @@
      "strk": "W1"
     },
     {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97068",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97069",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97064",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -361,36 +391,6 @@
      "diff": -2,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-97068",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97069",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     },
     {
      "team": "Waterloo Wolves",
