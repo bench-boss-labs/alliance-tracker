@@ -1439,14 +1439,17 @@
   "start": "2026-12-05T17:45:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U13A62",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-05/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3218927
+  }
  },
  {
   "id": 2469400,
