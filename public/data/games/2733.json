@@ -1814,14 +1814,17 @@
   "start": "2026-12-05T18:30:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR25",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-05/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3214482
+  }
  },
  {
   "id": 2379104,
