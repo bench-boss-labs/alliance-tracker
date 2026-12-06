@@ -1445,14 +1445,17 @@
   "start": "2026-12-06T13:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U16P96",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-06/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216175
+  }
  },
  {
   "id": 2375213,

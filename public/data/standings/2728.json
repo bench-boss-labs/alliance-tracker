@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-05T23:26:44.059Z",
+ "updatedAt": "2026-12-06T20:07:29.250Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,31 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97015",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 18,
+     "gp": 19,
      "w": 9,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "pts": 19,
-     "gf": 62,
-     "ga": 60,
-     "diff": 2,
-     "l10": "7-2-1",
-     "strk": "W2"
+     "gf": 63,
+     "ga": 65,
+     "diff": -2,
+     "l10": "6-3-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97005",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 16,
+     "w": 6,
+     "l": 7,
+     "t": 3,
+     "pts": 15,
+     "gf": 43,
+     "ga": 48,
+     "diff": -5,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "Chatham-Kent Cyclones",
@@ -78,21 +93,6 @@
      "ga": 40,
      "diff": 6,
      "l10": "4-4-2",
-     "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97005",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
-     "w": 5,
-     "l": 7,
-     "t": 3,
-     "pts": 13,
-     "gf": 38,
-     "ga": 47,
-     "diff": -9,
-     "l10": "3-5-2",
      "strk": "L1"
     },
     {
