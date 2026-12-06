@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-06T20:56:39.483Z",
+ "updatedAt": "2026-12-06T22:26:27.647Z",
  "regular": [
   {
    "name": "",
@@ -51,6 +51,21 @@
      "strk": "W2"
     },
     {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97208",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 15,
+     "w": 10,
+     "l": 2,
+     "t": 3,
+     "pts": 23,
+     "gf": 64,
+     "ga": 28,
+     "diff": 36,
+     "l10": "6-2-2",
+     "strk": "W2"
+    },
+    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97220",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -64,21 +79,6 @@
      "diff": 24,
      "l10": "6-3-1",
      "strk": "W2"
-    },
-    {
-     "team": "Kitchener Jr Rangers",
-     "teamId": "odb-97208",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
-     "w": 9,
-     "l": 2,
-     "t": 3,
-     "pts": 21,
-     "gf": 58,
-     "ga": 28,
-     "diff": 30,
-     "l10": "6-2-2",
-     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -156,19 +156,19 @@
      "strk": "W1"
     },
     {
-     "team": "West London Hawks",
-     "teamId": "odb-97215",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 14,
+     "team": "Stratford Warriors",
+     "teamId": "odb-97217",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 15,
      "w": 3,
-     "l": 9,
+     "l": 10,
      "t": 2,
      "pts": 8,
-     "gf": 29,
+     "gf": 31,
      "ga": 66,
-     "diff": -37,
-     "l10": "2-6-2",
-     "strk": "L4"
+     "diff": -35,
+     "l10": "3-6-1",
+     "strk": "W1"
     },
     {
      "team": "Burlington Raiders",
@@ -182,6 +182,21 @@
      "gf": 23,
      "ga": 64,
      "diff": -41,
+     "l10": "1-7-2",
+     "strk": "L5"
+    },
+    {
+     "team": "West London Hawks",
+     "teamId": "odb-97215",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
+     "gp": 15,
+     "w": 3,
+     "l": 10,
+     "t": 2,
+     "pts": 8,
+     "gf": 30,
+     "ga": 68,
+     "diff": -38,
      "l10": "1-7-2",
      "strk": "L5"
     },
@@ -216,34 +231,19 @@
      "strk": "L6"
     },
     {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97217",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 14,
-     "w": 2,
-     "l": 10,
-     "t": 2,
-     "pts": 6,
-     "gf": 29,
-     "ga": 65,
-     "diff": -36,
-     "l10": "2-6-2",
-     "strk": "T1"
-    },
-    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97219",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
+     "gp": 15,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "pts": 5,
      "gf": 26,
-     "ga": 70,
-     "diff": -44,
-     "l10": "2-7-1",
-     "strk": "L2"
+     "ga": 76,
+     "diff": -50,
+     "l10": "1-8-1",
+     "strk": "L3"
     }
    ]
   }

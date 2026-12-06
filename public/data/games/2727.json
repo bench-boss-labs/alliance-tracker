@@ -1601,13 +1601,16 @@
   "start": "2026-12-06T16:15:00-05:00",
   "away": "Burlington Raiders",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U15BR65",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-06/16:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3215903
+  }
  }
 ]

@@ -1104,20 +1104,20 @@
   "logo": "logos/49dba036a6a8.png"
  },
  {
-  "id": "2718:st-thomas-jr-stars",
-  "name": "St. Thomas Jr Stars",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": null,
-  "logo": "logos/612db499a971.png"
- },
- {
   "id": "2718:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2718,
   "division": "U12 BB",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
+ },
+ {
+  "id": "2718:st-thomas-jr-stars",
+  "name": "St. Thomas Jr Stars",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": null,
+  "logo": "logos/612db499a971.png"
  },
  {
   "id": "2718:sarnia-jr-sting",
@@ -1160,12 +1160,12 @@
   "logo": "logos/49dba036a6a8.png"
  },
  {
-  "id": "2718:west-london-hawks",
-  "name": "West London Hawks",
+  "id": "2718:stratford-warriors",
+  "name": "Stratford Warriors",
   "divisionId": 2718,
   "division": "U12 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/2237c5fc46ea.png"
+  "association": "Stratford Minor Hockey",
+  "logo": "logos/51ff29ef905f.png"
  },
  {
   "id": "2718:burlington-raiders",
@@ -1174,6 +1174,14 @@
   "division": "U12 BB",
   "association": "Burlington Raiders Hockey Club",
   "logo": "logos/8845e5146a9b.png"
+ },
+ {
+  "id": "2718:west-london-hawks",
+  "name": "West London Hawks",
+  "divisionId": 2718,
+  "division": "U12 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/2237c5fc46ea.png"
  },
  {
   "id": "2718:london-bandits",
@@ -1190,14 +1198,6 @@
   "division": "U12 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/41275c8a7241.png"
- },
- {
-  "id": "2718:stratford-warriors",
-  "name": "Stratford Warriors",
-  "divisionId": 2718,
-  "division": "U12 BB",
-  "association": "Stratford Minor Hockey",
-  "logo": "logos/51ff29ef905f.png"
  },
  {
   "id": "2718:cambridge-hawks",
