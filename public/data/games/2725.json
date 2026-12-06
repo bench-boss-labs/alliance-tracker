@@ -1517,14 +1517,17 @@
   "start": "2026-12-05T19:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U15P120",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-05/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3214449
+  }
  },
  {
   "id": 2374882,

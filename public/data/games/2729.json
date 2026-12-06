@@ -1448,14 +1448,17 @@
   "start": "2026-12-05T17:15:00-05:00",
   "away": "Stratford Warriors",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U16S58",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-05/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3214488
+  }
  },
  {
   "id": 2375771,
