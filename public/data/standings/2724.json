@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-06T19:17:49.876Z",
+ "updatedAt": "2026-12-06T22:07:34.621Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97238",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
-     "w": 11,
+     "gp": 15,
+     "w": 12,
      "l": 1,
      "t": 2,
-     "pts": 24,
-     "gf": 88,
-     "ga": 15,
-     "diff": 73,
+     "pts": 26,
+     "gf": 92,
+     "ga": 16,
+     "diff": 76,
      "l10": "8-1-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "London Bandits",
@@ -84,16 +84,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97240",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
+     "gp": 15,
      "w": 8,
-     "l": 5,
+     "l": 6,
      "t": 1,
      "pts": 17,
-     "gf": 53,
-     "ga": 47,
-     "diff": 6,
-     "l10": "5-4-1",
-     "strk": "W2"
+     "gf": 54,
+     "ga": 51,
+     "diff": 3,
+     "l10": "4-5-1",
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",

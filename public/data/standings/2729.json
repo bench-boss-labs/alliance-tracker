@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-06T21:38:46.743Z",
+ "updatedAt": "2026-12-06T22:08:44.587Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97107",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 14,
-     "w": 7,
+     "gp": 15,
+     "w": 8,
      "l": 6,
      "t": 1,
-     "pts": 15,
-     "gf": 54,
-     "ga": 58,
-     "diff": -4,
-     "l10": "5-4-1",
-     "strk": "L1"
+     "pts": 17,
+     "gf": 59,
+     "ga": 60,
+     "diff": -1,
+     "l10": "6-3-1",
+     "strk": "W1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -114,16 +114,16 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97104",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 5,
+     "l": 6,
      "t": 3,
      "pts": 13,
-     "gf": 39,
-     "ga": 41,
-     "diff": -2,
-     "l10": "4-3-3",
-     "strk": "L2"
+     "gf": 41,
+     "ga": 46,
+     "diff": -5,
+     "l10": "4-4-2",
+     "strk": "L3"
     },
     {
      "team": "Stratford Warriors",

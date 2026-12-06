@@ -1569,6 +1569,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469081,
+  "divisionId": 2726,
+  "start": "2026-12-12T19:20:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U15C34",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469983,
   "divisionId": 2726,
   "start": "2026-12-13T15:00:00-05:00",
