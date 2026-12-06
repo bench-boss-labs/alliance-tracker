@@ -1964,14 +1964,17 @@
   "start": "2026-12-05T12:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Burlington Bulldogs Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Central (Central)",
   "code": "U12BR75",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2026-12-05/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3213131
+  }
  },
  {
   "id": 2377893,
@@ -2051,14 +2054,17 @@
   "start": "2026-12-06T14:45:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U12BR58",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2026-12-06/14:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3215920
+  }
  },
  {
   "id": 2377930,

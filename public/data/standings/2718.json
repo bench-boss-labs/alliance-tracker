@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-06T00:45:56.612Z",
+ "updatedAt": "2026-12-06T20:56:39.483Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97432",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 13,
-     "w": 10,
+     "gp": 14,
+     "w": 11,
      "l": 1,
      "t": 2,
-     "pts": 22,
-     "gf": 76,
-     "ga": 24,
-     "diff": 52,
+     "pts": 24,
+     "gf": 80,
+     "ga": 27,
+     "diff": 53,
      "l10": "8-1-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -84,16 +84,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97214",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 14,
+     "gp": 15,
      "w": 9,
-     "l": 3,
+     "l": 4,
      "t": 2,
      "pts": 20,
-     "gf": 61,
-     "ga": 27,
-     "diff": 34,
-     "l10": "5-3-2",
-     "strk": "W1"
+     "gf": 64,
+     "ga": 31,
+     "diff": 33,
+     "l10": "4-4-2",
+     "strk": "L1"
     },
     {
      "team": "Burlington Bulldogs White",
@@ -144,16 +144,16 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97218",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
-     "w": 3,
+     "gp": 15,
+     "w": 4,
      "l": 8,
      "t": 3,
-     "pts": 9,
-     "gf": 56,
+     "pts": 11,
+     "gf": 57,
      "ga": 62,
-     "diff": -6,
-     "l10": "2-5-3",
-     "strk": "T1"
+     "diff": -5,
+     "l10": "3-4-3",
+     "strk": "W1"
     },
     {
      "team": "West London Hawks",
@@ -174,16 +174,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97216",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 14,
+     "gp": 15,
      "w": 2,
-     "l": 8,
+     "l": 9,
      "t": 4,
      "pts": 8,
      "gf": 23,
-     "ga": 63,
-     "diff": -40,
-     "l10": "1-6-3",
-     "strk": "L4"
+     "ga": 64,
+     "diff": -41,
+     "l10": "1-7-2",
+     "strk": "L5"
     },
     {
      "team": "London Bandits",
