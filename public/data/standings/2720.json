@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-06T01:43:13.165Z",
+ "updatedAt": "2026-12-06T21:26:53.116Z",
  "regular": [
   {
    "name": "",
@@ -208,17 +208,17 @@
    "name": "Bristol",
    "rows": [
     {
-     "team": "Burlington Raiders",
-     "teamId": "odb-97075",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97074",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
      "gp": 1,
      "w": 1,
      "l": 0,
      "t": 0,
      "pts": 2,
-     "gf": 3,
+     "gf": 1,
      "ga": 0,
-     "diff": 3,
+     "diff": 1,
      "l10": "1-0",
      "strk": "W1"
     },
@@ -236,6 +236,21 @@
      "diff": 4,
      "l10": "1-0",
      "strk": "W1"
+    },
+    {
+     "team": "Burlington Raiders",
+     "teamId": "odb-97075",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
+     "gf": 3,
+     "ga": 1,
+     "diff": 2,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -266,21 +281,6 @@
      "diff": -1,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97074",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     },
     {
      "team": "Cambridge Hawks",
