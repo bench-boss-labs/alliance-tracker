@@ -1868,14 +1868,17 @@
   "start": "2026-12-06T14:00:00-05:00",
   "away": "Waterloo Wolves White",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Stronach (A)",
   "code": "U18BR1",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216216
+  }
  },
  {
   "id": 2379127,

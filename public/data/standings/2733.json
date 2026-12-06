@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-06T02:11:14.566Z",
+ "updatedAt": "2026-12-06T20:37:25.115Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves White",
      "teamId": "odb-97133",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
-     "w": 12,
+     "gp": 16,
+     "w": 13,
      "l": 1,
      "t": 2,
-     "pts": 26,
-     "gf": 58,
-     "ga": 25,
-     "diff": 33,
+     "pts": 28,
+     "gf": 61,
+     "ga": 26,
+     "diff": 35,
      "l10": "8-0-2",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "West London Hawks Gold",
@@ -219,16 +219,16 @@
      "team": "North London Nationals",
      "teamId": "odb-98277",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 5,
-     "gf": 22,
-     "ga": 47,
-     "diff": -25,
+     "gf": 23,
+     "ga": 50,
+     "diff": -27,
      "l10": "2-7-1",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Stratford Warriors",

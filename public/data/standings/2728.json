@@ -1,10 +1,25 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-06T20:07:29.250Z",
+ "updatedAt": "2026-12-06T20:36:55.188Z",
  "regular": [
   {
    "name": "",
    "rows": [
+    {
+     "team": "Elgin-Middlesex Canucks",
+     "teamId": "odb-97008",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
+     "gp": 15,
+     "w": 13,
+     "l": 1,
+     "t": 1,
+     "pts": 27,
+     "gf": 87,
+     "ga": 26,
+     "diff": 61,
+     "l10": "9-1",
+     "strk": "W4"
+    },
     {
      "team": "Waterloo Wolves",
      "teamId": "odb-97014",
@@ -19,21 +34,6 @@
      "diff": 61,
      "l10": "10-0",
      "strk": "W13"
-    },
-    {
-     "team": "Elgin-Middlesex Canucks",
-     "teamId": "odb-97008",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 14,
-     "w": 12,
-     "l": 1,
-     "t": 1,
-     "pts": 25,
-     "gf": 81,
-     "ga": 24,
-     "diff": 57,
-     "l10": "9-1",
-     "strk": "W3"
     },
     {
      "team": "London Jr Knights",
@@ -129,16 +129,16 @@
      "team": "Cambridge Jr RedHawks",
      "teamId": "odb-97006",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 4,
-     "gf": 30,
-     "ga": 93,
-     "diff": -63,
+     "gf": 32,
+     "ga": 99,
+     "diff": -67,
      "l10": "1-9",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
