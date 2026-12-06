@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-05T22:54:56.619Z",
+ "updatedAt": "2026-12-06T00:45:56.612Z",
  "regular": [
   {
    "name": "",
@@ -144,16 +144,16 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97218",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 13,
+     "gp": 14,
      "w": 3,
      "l": 8,
-     "t": 2,
-     "pts": 8,
-     "gf": 53,
-     "ga": 59,
+     "t": 3,
+     "pts": 9,
+     "gf": 56,
+     "ga": 62,
      "diff": -6,
-     "l10": "2-6-2",
-     "strk": "L1"
+     "l10": "2-5-3",
+     "strk": "T1"
     },
     {
      "team": "West London Hawks",
@@ -219,16 +219,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97217",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 13,
+     "gp": 14,
      "w": 2,
      "l": 10,
-     "t": 1,
-     "pts": 5,
-     "gf": 26,
-     "ga": 62,
+     "t": 2,
+     "pts": 6,
+     "gf": 29,
+     "ga": 65,
      "diff": -36,
-     "l10": "2-7-1",
-     "strk": "W2"
+     "l10": "2-6-2",
+     "strk": "T1"
     },
     {
      "team": "Cambridge Hawks",
