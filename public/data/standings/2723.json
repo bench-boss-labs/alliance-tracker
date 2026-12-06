@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-06T20:26:03.816Z",
+ "updatedAt": "2026-12-06T21:56:50.999Z",
  "regular": [
   {
    "name": "",
@@ -306,31 +306,31 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97077",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
      "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 1,
+     "ga": 1,
      "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "l10": "0-0-1",
+     "strk": "T1"
     },
     {
      "team": "London Jr Knights Green",
      "teamId": "odb-97082",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
      "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 1,
+     "ga": 1,
      "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "l10": "0-0-1",
+     "strk": "T1"
     },
     {
      "team": "Mt. Brydges Cougars",
