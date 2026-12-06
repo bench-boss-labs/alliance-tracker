@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-06T00:26:59.198Z",
+ "updatedAt": "2026-12-06T19:17:49.876Z",
  "regular": [
   {
    "name": "",
@@ -96,6 +96,21 @@
      "strk": "W2"
     },
     {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97237",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 15,
+     "w": 6,
+     "l": 5,
+     "t": 4,
+     "pts": 16,
+     "gf": 56,
+     "ga": 52,
+     "diff": 4,
+     "l10": "2-4-4",
+     "strk": "T2"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98139",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -109,21 +124,6 @@
      "diff": 0,
      "l10": "5-4-1",
      "strk": "L2"
-    },
-    {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97237",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
-     "w": 6,
-     "l": 5,
-     "t": 3,
-     "pts": 15,
-     "gf": 55,
-     "ga": 51,
-     "diff": 4,
-     "l10": "3-4-3",
-     "strk": "T1"
     },
     {
      "team": "Lambeth Lancers",
@@ -204,16 +204,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97247",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 14,
+     "gp": 15,
      "w": 3,
      "l": 10,
-     "t": 1,
-     "pts": 7,
-     "gf": 24,
-     "ga": 58,
+     "t": 2,
+     "pts": 8,
+     "gf": 25,
+     "ga": 59,
      "diff": -34,
      "l10": "3-6-1",
-     "strk": "L4"
+     "strk": "T1"
     },
     {
      "team": "Burlington Bulldogs Blue",

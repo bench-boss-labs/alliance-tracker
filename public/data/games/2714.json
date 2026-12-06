@@ -1241,14 +1241,17 @@
   "start": "2026-12-06T11:30:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U11A53",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-06/11:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3223380
+  }
  },
  {
   "id": 2468825,

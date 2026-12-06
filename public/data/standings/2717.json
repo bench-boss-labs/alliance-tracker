@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-06T01:22:46.358Z",
+ "updatedAt": "2026-12-06T19:16:20.193Z",
  "regular": [
   {
    "name": "",
@@ -208,6 +208,21 @@
    "name": "Bristol",
    "rows": [
     {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97059",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 16,
+     "ga": 2,
+     "diff": 14,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97052",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -223,39 +238,24 @@
      "strk": "W1"
     },
     {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97059",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97063",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
      "gp": 1,
-     "w": 1,
-     "l": 0,
+     "w": 0,
+     "l": 1,
      "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 0,
-     "diff": 7,
-     "l10": "1-0",
-     "strk": "W1"
+     "pts": 0,
+     "gf": 2,
+     "ga": 9,
+     "diff": -7,
+     "l10": "0-1",
+     "strk": "L1"
     },
     {
      "team": "London Jr Knights White",
      "teamId": "odb-97057",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97063",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
      "gp": 0,
      "w": 0,
      "l": 0,

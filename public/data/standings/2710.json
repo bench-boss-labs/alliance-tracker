@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-05T08:59:37.550Z",
+ "updatedAt": "2026-12-06T19:14:20.280Z",
  "regular": [
   {
    "name": "East Division",
@@ -86,6 +86,21 @@
    "name": "West Division",
    "rows": [
     {
+     "team": "Sarnia-Lambton Jr Sting",
+     "teamId": "odb-96943",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
+     "gp": 12,
+     "w": 9,
+     "l": 2,
+     "t": 1,
+     "pts": 19,
+     "gf": 80,
+     "ga": 31,
+     "diff": 49,
+     "l10": "9-1",
+     "strk": "W1"
+    },
+    {
      "team": "Sun County Panthers",
      "teamId": "odb-97285",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
@@ -99,21 +114,6 @@
      "diff": 67,
      "l10": "9-1",
      "strk": "W6"
-    },
-    {
-     "team": "Sarnia-Lambton Jr Sting",
-     "teamId": "odb-96943",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 11,
-     "w": 8,
-     "l": 2,
-     "t": 1,
-     "pts": 17,
-     "gf": 71,
-     "ga": 28,
-     "diff": 43,
-     "l10": "8-2",
-     "strk": "L1"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -149,16 +149,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96939",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 11,
+     "gp": 12,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 6,
-     "gf": 29,
-     "ga": 89,
-     "diff": -60,
+     "gf": 32,
+     "ga": 98,
+     "diff": -66,
      "l10": "3-7",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Windsor Jr Spitfires",

@@ -1409,14 +1409,17 @@
   "start": "2026-12-06T12:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U10C22",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3222039
+  }
  },
  {
   "id": 2469013,

@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-06T02:09:14.562Z",
+ "updatedAt": "2026-12-06T19:17:19.743Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97228",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 12,
+     "gp": 13,
      "w": 9,
      "l": 3,
-     "t": 0,
-     "pts": 18,
-     "gf": 58,
-     "ga": 27,
+     "t": 1,
+     "pts": 19,
+     "gf": 61,
+     "ga": 30,
      "diff": 31,
-     "l10": "7-3",
-     "strk": "L1"
+     "l10": "7-2-1",
+     "strk": "T1"
     },
     {
      "team": "West London Hawks",
@@ -144,16 +144,16 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97232",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 12,
+     "gp": 13,
      "w": 3,
      "l": 8,
-     "t": 1,
-     "pts": 7,
-     "gf": 20,
-     "ga": 46,
+     "t": 2,
+     "pts": 8,
+     "gf": 23,
+     "ga": 49,
      "diff": -26,
-     "l10": "2-7-1",
-     "strk": "L3"
+     "l10": "2-6-2",
+     "strk": "T1"
     },
     {
      "team": "London Bandits",
