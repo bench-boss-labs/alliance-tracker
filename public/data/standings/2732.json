@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-06T17:12:26.264Z",
+ "updatedAt": "2026-12-06T23:14:29.694Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97115",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 16,
-     "w": 13,
+     "gp": 17,
+     "w": 14,
      "l": 1,
      "t": 2,
-     "pts": 28,
-     "gf": 80,
+     "pts": 30,
+     "gf": 83,
      "ga": 31,
-     "diff": 49,
+     "diff": 52,
      "l10": "9-1",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "Stratford Warriors",
@@ -129,16 +129,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97112",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 13,
+     "gp": 14,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 2,
      "pts": 10,
      "gf": 28,
-     "ga": 36,
-     "diff": -8,
+     "ga": 39,
+     "diff": -11,
      "l10": "2-6-2",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "St. Thomas Jr Stars",

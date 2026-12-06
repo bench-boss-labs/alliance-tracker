@@ -296,20 +296,20 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
-  "id": "2712:west-london-hawks",
-  "name": "West London Hawks",
-  "divisionId": 2712,
-  "division": "U10 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/2237c5fc46ea.png"
- },
- {
   "id": "2712:north-london-nationals",
   "name": "North London Nationals",
   "divisionId": 2712,
   "division": "U10 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/41275c8a7241.png"
+ },
+ {
+  "id": "2712:west-london-hawks",
+  "name": "West London Hawks",
+  "divisionId": 2712,
+  "division": "U10 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/2237c5fc46ea.png"
  },
  {
   "id": "2712:oakridge-aeros",

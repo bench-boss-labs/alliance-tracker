@@ -1901,14 +1901,17 @@
   "start": "2026-12-06T16:45:00-05:00",
   "away": "North London Nationals",
   "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Bostwick (B)",
   "code": "U10BW18",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-06/16:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216160
+  }
  },
  {
   "id": 2408488,
