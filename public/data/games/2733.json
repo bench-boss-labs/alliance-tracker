@@ -1886,14 +1886,17 @@
   "start": "2026-12-06T17:15:00-05:00",
   "away": "Brantford 99ers",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U18BR163",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-06/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216217
+  }
  },
  {
   "id": 2379258,
