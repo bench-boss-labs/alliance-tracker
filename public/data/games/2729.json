@@ -1574,14 +1574,17 @@
   "start": "2026-12-06T19:15:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16S116",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-06/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3216743
+  }
  },
  {
   "id": 2375807,
