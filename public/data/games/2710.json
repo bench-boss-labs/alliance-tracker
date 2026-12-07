@@ -1088,14 +1088,17 @@
   "start": "2026-12-06T12:45:00-05:00",
   "away": "London Jr Knights",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U10P3",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-06/12:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3215464
+  }
  },
  {
   "id": 2374016,
