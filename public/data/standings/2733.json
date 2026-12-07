@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-07T00:55:53.381Z",
+ "updatedAt": "2026-12-07T02:00:36.254Z",
  "regular": [
   {
    "name": "",
@@ -96,34 +96,34 @@
      "strk": "W3"
     },
     {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97132",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 13,
-     "w": 6,
-     "l": 5,
-     "t": 2,
-     "pts": 14,
-     "gf": 43,
-     "ga": 33,
-     "diff": 10,
-     "l10": "5-3-2",
-     "strk": "W2"
-    },
-    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97122",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
-     "w": 5,
+     "gp": 15,
+     "w": 6,
      "l": 6,
      "t": 3,
-     "pts": 13,
-     "gf": 49,
+     "pts": 15,
+     "gf": 53,
      "ga": 42,
-     "diff": 7,
-     "l10": "4-3-3",
-     "strk": "W1"
+     "diff": 11,
+     "l10": "5-2-3",
+     "strk": "W2"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97132",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 14,
+     "w": 6,
+     "l": 6,
+     "t": 2,
+     "pts": 14,
+     "gf": 43,
+     "ga": 37,
+     "diff": 6,
+     "l10": "4-4-2",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",
