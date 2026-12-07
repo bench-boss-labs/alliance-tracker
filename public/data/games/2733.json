@@ -1904,14 +1904,17 @@
   "start": "2026-12-06T17:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "Waterloo Wolves Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR80",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216735
+  }
  },
  {
   "id": 2379318,

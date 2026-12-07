@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-06T19:15:20.224Z",
+ "updatedAt": "2026-12-07T00:20:58.666Z",
  "regular": [
   {
    "name": "",
@@ -288,6 +288,21 @@
    "name": "Constellation",
    "rows": [
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97047",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 2,
+     "diff": 3,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97042",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -351,31 +366,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97038",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97047",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "gf": 2,
+     "ga": 5,
+     "diff": -3,
+     "l10": "0-1",
+     "strk": "L1"
     }
    ]
   }

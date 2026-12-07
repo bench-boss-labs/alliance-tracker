@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-06T23:54:00.139Z",
+ "updatedAt": "2026-12-07T00:24:08.233Z",
  "regular": [
   {
    "name": "",
@@ -144,31 +144,31 @@
      "team": "Waterloo Wolves Gold",
      "teamId": "odb-97130",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
+     "gp": 14,
      "w": 4,
-     "l": 6,
+     "l": 7,
      "t": 3,
      "pts": 11,
-     "gf": 29,
-     "ga": 39,
-     "diff": -10,
-     "l10": "2-5-3",
-     "strk": "L1"
+     "gf": 30,
+     "ga": 42,
+     "diff": -12,
+     "l10": "1-6-3",
+     "strk": "L2"
     },
     {
      "team": "Burlington Raiders",
      "teamId": "odb-98275",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 11,
-     "w": 2,
+     "gp": 12,
+     "w": 3,
      "l": 5,
      "t": 4,
-     "pts": 8,
-     "gf": 24,
-     "ga": 35,
-     "diff": -11,
+     "pts": 10,
+     "gf": 27,
+     "ga": 36,
+     "diff": -9,
      "l10": "2-5-3",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "Burlington Bulldogs White",

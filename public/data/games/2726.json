@@ -1442,14 +1442,17 @@
   "start": "2026-12-06T17:30:00-05:00",
   "away": "London Jr Knights White",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15C22",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-06/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3222048
+  }
  },
  {
   "id": 2469088,
