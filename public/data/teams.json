@@ -2520,20 +2520,20 @@
   "logo": "logos/d5124fd4f472.png"
  },
  {
-  "id": "2729:mt-brydges-cougars",
-  "name": "Mt. Brydges Cougars",
-  "divisionId": 2729,
-  "division": "U16 AA-A",
-  "association": null,
-  "logo": "logos/0f4ddfdee820.png"
- },
- {
   "id": "2729:london-jr-knights-green",
   "name": "London Jr Knights Green",
   "divisionId": 2729,
   "division": "U16 AA-A",
   "association": "London Jr Knights",
   "logo": "logos/08d490425be3.png"
+ },
+ {
+  "id": "2729:mt-brydges-cougars",
+  "name": "Mt. Brydges Cougars",
+  "divisionId": 2729,
+  "division": "U16 AA-A",
+  "association": null,
+  "logo": "logos/0f4ddfdee820.png"
  },
  {
   "id": "2729:sarnia-jr-sting",
@@ -2968,6 +2968,14 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2733:oakridge-aeros",
+  "name": "Oakridge Aeros",
+  "divisionId": 2733,
+  "division": "U18 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/ae847321ae88.png"
+ },
+ {
   "id": "2733:burlington-bulldogs-white",
   "name": "Burlington Bulldogs White",
   "divisionId": 2733,
@@ -2982,14 +2990,6 @@
   "division": "U18 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/97ff93a72d6e.png"
- },
- {
-  "id": "2733:oakridge-aeros",
-  "name": "Oakridge Aeros",
-  "divisionId": 2733,
-  "division": "U18 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/ae847321ae88.png"
  },
  {
   "id": "2733:north-london-nationals",

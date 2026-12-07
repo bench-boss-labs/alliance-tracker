@@ -1958,14 +1958,17 @@
   "start": "2026-12-06T20:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U18BR83",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-06/20:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216738
+  }
  },
  {
   "id": 2379080,

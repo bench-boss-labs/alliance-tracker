@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-07T02:00:36.254Z",
+ "updatedAt": "2026-12-07T03:01:03.368Z",
  "regular": [
   {
    "name": "",
@@ -129,16 +129,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97131",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
      "l": 5,
-     "t": 3,
-     "pts": 13,
-     "gf": 33,
-     "ga": 45,
+     "t": 4,
+     "pts": 14,
+     "gf": 37,
+     "ga": 49,
      "diff": -12,
      "l10": "4-4-2",
-     "strk": "W2"
+     "strk": "T1"
     },
     {
      "team": "Waterloo Wolves Gold",
@@ -171,6 +171,21 @@
      "strk": "W1"
     },
     {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97125",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 14,
+     "w": 2,
+     "l": 9,
+     "t": 3,
+     "pts": 7,
+     "gf": 35,
+     "ga": 54,
+     "diff": -19,
+     "l10": "2-6-2",
+     "strk": "T1"
+    },
+    {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97127",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -199,21 +214,6 @@
      "diff": -30,
      "l10": "0-5-5",
      "strk": "L1"
-    },
-    {
-     "team": "Oakridge Aeros",
-     "teamId": "odb-97125",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 13,
-     "w": 2,
-     "l": 9,
-     "t": 2,
-     "pts": 6,
-     "gf": 31,
-     "ga": 50,
-     "diff": -19,
-     "l10": "2-6-2",
-     "strk": "L2"
     },
     {
      "team": "North London Nationals",
