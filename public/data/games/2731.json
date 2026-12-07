@@ -1298,14 +1298,17 @@
   "start": "2026-12-06T19:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Western Fair (Major Appliances)",
   "code": "U18P110",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-06/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216746
+  }
  },
  {
   "id": 2373367,
