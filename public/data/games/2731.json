@@ -1370,7 +1370,7 @@
  {
   "id": 2373292,
   "divisionId": 2731,
-  "start": "2026-12-13T14:15:00-05:00",
+  "start": "2026-12-13T12:15:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Elgin-Middlesex Canucks",
   "awayScore": null,
@@ -1378,7 +1378,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U18P79",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-13/14:15",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-13/12:15",
   "type": "regular",
   "gamesheet": null
  },

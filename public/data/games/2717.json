@@ -1487,14 +1487,17 @@
   "start": "2026-12-06T18:45:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U12C62",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-06/18:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3222873
+  }
  },
  {
   "id": 2469872,
