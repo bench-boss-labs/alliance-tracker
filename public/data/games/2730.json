@@ -2084,14 +2084,17 @@
   "start": "2026-12-06T17:45:00-05:00",
   "away": "North London Nationals",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U16BR14",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-06/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216725
+  }
  },
  {
   "id": 2378951,

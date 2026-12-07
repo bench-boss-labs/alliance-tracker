@@ -2600,20 +2600,20 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
-  "id": "2730:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2730,
-  "division": "U16 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
- },
- {
   "id": "2730:north-london-nationals",
   "name": "North London Nationals",
   "divisionId": 2730,
   "division": "U16 BB",
   "association": "Greater London Hockey Association",
   "logo": "logos/41275c8a7241.png"
+ },
+ {
+  "id": "2730:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2730,
+  "division": "U16 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2730:brantford-99ers",
