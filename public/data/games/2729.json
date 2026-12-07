@@ -2775,6 +2775,21 @@
   "gamesheet": null
  },
  {
+  "id": 2375888,
+  "divisionId": 2729,
+  "start": "2027-02-06T16:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#4)",
+  "code": "U16S133",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2375877,
   "divisionId": 2729,
   "start": "2027-02-06T17:15:00-05:00",
@@ -2785,21 +2800,6 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16S104",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2375888,
-  "divisionId": 2729,
-  "start": "2027-02-06T17:30:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#4)",
-  "code": "U16S133",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

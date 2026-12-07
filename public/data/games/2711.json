@@ -1854,6 +1854,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468937,
+  "divisionId": 2711,
+  "start": "2027-01-02T16:20:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "London Jr Knights Green",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (C)",
+  "code": "U10C2",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469921,
   "divisionId": 2711,
   "start": "2027-01-02T17:30:00-05:00",
@@ -2004,21 +2019,6 @@
   "gamesheet": null
  },
  {
-  "id": 2468937,
-  "divisionId": 2711,
-  "start": "2027-01-09T14:30:00-05:00",
-  "away": "Mt. Brydges Cougars",
-  "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Nichols (A)",
-  "code": "U10C2",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469946,
   "divisionId": 2711,
   "start": "2027-01-09T16:45:00-05:00",
@@ -2154,6 +2154,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468944,
+  "divisionId": 2711,
+  "start": "2027-01-23T13:00:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "London Jr Knights White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U10C13",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468978,
   "divisionId": 2711,
   "start": "2027-01-23T14:30:00-05:00",
@@ -2194,21 +2209,6 @@
   "status": "scheduled",
   "venue": "Grand River",
   "code": "U10A32",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2468944,
-  "divisionId": 2711,
-  "start": "2027-01-23T16:20:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Nichols (C)",
-  "code": "U10C13",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

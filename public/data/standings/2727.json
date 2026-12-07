@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-06T22:28:07.791Z",
+ "updatedAt": "2026-12-07T21:56:24.669Z",
  "regular": [
   {
    "name": "",
@@ -218,5 +218,226 @@
    ]
   }
  ],
- "playoffs": null
+ "playoffs": [
+  {
+   "name": "Tier 2 - B",
+   "rows": [
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97259",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Burlington Raiders",
+     "teamId": "odb-97260",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97261",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97252",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Lambeth Lancers",
+     "teamId": "odb-97267",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "London Bandits",
+     "teamId": "odb-97255",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97263",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    }
+   ]
+  },
+  {
+   "name": "Tier 1 - BB",
+   "rows": [
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97250",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "North London Nationals",
+     "teamId": "odb-97256",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97266",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97258",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97262",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97254",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "West London Hawks",
+     "teamId": "odb-97257",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    }
+   ]
+  }
+ ]
 }

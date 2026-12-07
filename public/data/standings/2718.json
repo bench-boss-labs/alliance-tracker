@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-06T22:36:21.400Z",
+ "updatedAt": "2026-12-07T21:52:52.301Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97210",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
-     "w": 13,
+     "gp": 15,
+     "w": 14,
      "l": 0,
      "t": 1,
-     "pts": 27,
-     "gf": 88,
+     "pts": 29,
+     "gf": 91,
      "ga": 21,
-     "diff": 67,
+     "diff": 70,
      "l10": "9-0-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -39,16 +39,16 @@
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97432",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
+     "gp": 15,
      "w": 11,
-     "l": 1,
+     "l": 2,
      "t": 2,
      "pts": 24,
      "gf": 80,
-     "ga": 27,
-     "diff": 53,
-     "l10": "8-1-1",
-     "strk": "W2"
+     "ga": 30,
+     "diff": 50,
+     "l10": "7-2-1",
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers",

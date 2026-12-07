@@ -1680,6 +1680,21 @@
   "gamesheet": null
  },
  {
+  "id": 2374291,
+  "divisionId": 2716,
+  "start": "2027-01-09T14:30:00-05:00",
+  "away": "Sun County Panthers",
+  "home": "London Jr Knights",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U12P130",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2374261,
   "divisionId": 2716,
   "start": "2027-01-09T15:30:00-05:00",
@@ -1690,21 +1705,6 @@
   "status": "scheduled",
   "venue": "PERC",
   "code": "U12P97",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2374291,
-  "divisionId": 2716,
-  "start": "2027-01-09T17:30:00-05:00",
-  "away": "Sun County Panthers",
-  "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Nichols (A)",
-  "code": "U12P130",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

@@ -1425,6 +1425,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468874,
+  "divisionId": 2714,
+  "start": "2026-12-13T12:00:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U11C47",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469906,
   "divisionId": 2714,
   "start": "2026-12-13T12:30:00-05:00",
@@ -2085,6 +2100,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469904,
+  "divisionId": 2714,
+  "start": "2027-01-21T19:15:00-05:00",
+  "away": "Strathroy Jr. Rockets",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Red)",
+  "code": "U11A6",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469890,
   "divisionId": 2714,
   "start": "2027-01-22T18:45:00-05:00",
@@ -2250,6 +2280,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469902,
+  "divisionId": 2714,
+  "start": "2027-01-31T13:15:00-05:00",
+  "away": "South Huron Sabres",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U11A30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468822,
   "divisionId": 2714,
   "start": "2027-01-31T14:15:00-05:00",
@@ -2306,21 +2351,6 @@
   "venue": "Reeves CC (Red)",
   "code": "U11A19",
   "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2468928,
-  "divisionId": 2714,
-  "start": "2027-02-06T18:15:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Rotary Complex (Rink B)",
-  "code": "U11A61",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-06/11:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -3101,6 +3131,21 @@
   "venue": "Nichols (A)",
   "code": "U11C24",
   "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468928,
+  "divisionId": 2714,
+  "start": "2027-03-20T18:00:00-04:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rotary Complex (Rink A)",
+  "code": "U11A61",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-06/11:30",
   "type": "regular",
   "gamesheet": null
  },
