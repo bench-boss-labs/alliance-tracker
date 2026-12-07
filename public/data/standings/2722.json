@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-06T23:12:19.694Z",
+ "updatedAt": "2026-12-07T00:54:23.306Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96989",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 18,
+     "gp": 19,
      "w": 12,
      "l": 6,
-     "t": 0,
-     "pts": 24,
-     "gf": 80,
-     "ga": 33,
+     "t": 1,
+     "pts": 25,
+     "gf": 83,
+     "ga": 36,
      "diff": 47,
-     "l10": "8-2",
-     "strk": "W1"
+     "l10": "7-2-1",
+     "strk": "T1"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
@@ -99,16 +99,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-96988",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 15,
+     "gp": 16,
      "w": 6,
      "l": 7,
-     "t": 2,
-     "pts": 14,
-     "gf": 46,
-     "ga": 52,
+     "t": 3,
+     "pts": 15,
+     "gf": 49,
+     "ga": 55,
      "diff": -6,
-     "l10": "3-6-1",
-     "strk": "W1"
+     "l10": "3-5-2",
+     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
