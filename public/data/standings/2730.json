@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-07T00:40:04.387Z",
+ "updatedAt": "2026-12-07T01:15:50.572Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "L1"
     },
     {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-98141",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 15,
+     "w": 10,
+     "l": 3,
+     "t": 2,
+     "pts": 22,
+     "gf": 56,
+     "ga": 37,
+     "diff": 19,
+     "l10": "6-3-1",
+     "strk": "W3"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97268",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -64,21 +79,6 @@
      "diff": 18,
      "l10": "7-2-1",
      "strk": "W4"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-98141",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
-     "w": 9,
-     "l": 3,
-     "t": 2,
-     "pts": 20,
-     "gf": 53,
-     "ga": 37,
-     "diff": 16,
-     "l10": "6-3-1",
-     "strk": "W2"
     },
     {
      "team": "Burlington Bulldogs Gold",
@@ -144,16 +144,16 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97269",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
+     "gp": 15,
      "w": 4,
-     "l": 6,
+     "l": 7,
      "t": 4,
      "pts": 12,
      "gf": 40,
-     "ga": 43,
-     "diff": -3,
-     "l10": "3-4-3",
-     "strk": "L1"
+     "ga": 46,
+     "diff": -6,
+     "l10": "3-5-2",
+     "strk": "L2"
     },
     {
      "team": "Kitchener Jr Rangers Blue",

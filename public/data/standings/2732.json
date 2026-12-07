@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-07T00:14:03.685Z",
+ "updatedAt": "2026-12-07T01:16:20.414Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "W6"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97117",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 12,
+     "w": 7,
+     "l": 3,
+     "t": 2,
+     "pts": 16,
+     "gf": 37,
+     "ga": 25,
+     "diff": 12,
+     "l10": "6-3-1",
+     "strk": "W4"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97118",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -49,21 +64,6 @@
      "diff": -6,
      "l10": "4-3-3",
      "strk": "T1"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97117",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 11,
-     "w": 6,
-     "l": 3,
-     "t": 2,
-     "pts": 14,
-     "gf": 32,
-     "ga": 21,
-     "diff": 11,
-     "l10": "6-3-1",
-     "strk": "W3"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -84,16 +84,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97120",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 14,
+     "gp": 15,
      "w": 5,
-     "l": 7,
+     "l": 8,
      "t": 2,
      "pts": 12,
-     "gf": 34,
-     "ga": 50,
-     "diff": -16,
-     "l10": "3-5-2",
-     "strk": "W1"
+     "gf": 38,
+     "ga": 55,
+     "diff": -17,
+     "l10": "3-6-1",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",

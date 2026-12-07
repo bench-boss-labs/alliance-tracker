@@ -1559,14 +1559,17 @@
   "start": "2026-12-06T18:00:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 10,
+  "status": "final",
   "venue": "Zurich (Zurich)",
   "code": "U13P50",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216786
+  }
  },
  {
   "id": 2374562,

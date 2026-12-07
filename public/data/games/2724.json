@@ -2108,12 +2108,30 @@
   "start": "2026-12-06T18:30:00-05:00",
   "away": "Brantford 99ers",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U14BR3",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-06/18:30",
+  "type": "regular",
+  "gamesheet": {
+   "season": 15449,
+   "game": 3216732
+  }
+ },
+ {
+  "id": 2471230,
+  "divisionId": 2724,
+  "start": "2026-12-12T12:00:00-05:00",
+  "away": "Lambeth Lancers",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#3)",
+  "code": "U14B47",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2026-12-12/12:00",
   "type": "regular",
   "gamesheet": null
  }
