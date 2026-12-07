@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-07T00:20:58.666Z",
+ "updatedAt": "2026-12-07T01:39:16.849Z",
  "regular": [
   {
    "name": "",
@@ -193,6 +193,21 @@
    "name": "Bristol",
    "rows": [
     {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97049",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 2,
+     "w": 1,
+     "l": 0,
+     "t": 1,
+     "pts": 3,
+     "gf": 8,
+     "ga": 3,
+     "diff": 5,
+     "l10": "1-0-1",
+     "strk": "W1"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97045",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -238,21 +253,6 @@
      "strk": "W1"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97049",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 1,
-     "w": 0,
-     "l": 0,
-     "t": 1,
-     "pts": 1,
-     "gf": 3,
-     "ga": 3,
-     "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
-    },
-    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97050",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -271,16 +271,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97297",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
      "gf": 0,
-     "ga": 5,
-     "diff": -5,
-     "l10": "0-1",
-     "strk": "L1"
+     "ga": 10,
+     "diff": -10,
+     "l10": "0-2",
+     "strk": "L2"
     }
    ]
   },
