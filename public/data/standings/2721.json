@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-06T23:52:20.359Z",
+ "updatedAt": "2026-12-07T00:12:13.896Z",
  "regular": [
   {
    "name": "",
@@ -219,6 +219,116 @@
   }
  ],
  "playoffs": [
+  {
+   "name": "Tier 2 - B",
+   "rows": [
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97231",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Burlington Bulldogs White",
+     "teamId": "odb-97221",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97235",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "London Bandits",
+     "teamId": "odb-97225",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "North London Nationals",
+     "teamId": "odb-97226",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97227",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97232",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 0,
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 0,
+     "diff": 0,
+     "l10": "0-0",
+     "strk": "-"
+    }
+   ]
+  },
   {
    "name": "Tier 1 - BB",
    "rows": [
