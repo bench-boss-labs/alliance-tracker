@@ -2094,21 +2094,6 @@
   "gamesheet": null
  },
  {
-  "id": 2408467,
-  "divisionId": 2712,
-  "start": "2026-12-13T17:30:00-05:00",
-  "away": "Elgin-Thames 73s",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U10BRS-162",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-13/17:30",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2379510,
   "divisionId": 2712,
   "start": "2026-12-13T17:45:00-05:00",
@@ -2420,6 +2405,21 @@
   "venue": "AMC (West)",
   "code": "U10BE78",
   "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2408467,
+  "divisionId": 2712,
+  "start": "2027-01-02T17:30:00-05:00",
+  "away": "Elgin-Thames 73s",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U10BRS-162",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-13/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2741,7 +2741,7 @@
  {
   "id": 2408513,
   "divisionId": 2712,
-  "start": "2027-01-16T17:00:00-05:00",
+  "start": "2027-01-16T16:30:00-05:00",
   "away": "Petrolia Oilers",
   "home": "Oakridge Aeros",
   "awayScore": null,
@@ -3189,6 +3189,21 @@
   "gamesheet": null
  },
  {
+  "id": 2379413,
+  "divisionId": 2712,
+  "start": "2027-02-13T11:00:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#1)",
+  "code": "U10BE64",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2379437,
   "divisionId": 2712,
   "start": "2027-02-13T12:00:00-05:00",
@@ -3274,21 +3289,6 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U10BRS-121",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2379413,
-  "divisionId": 2712,
-  "start": "2027-02-13T16:30:00-05:00",
-  "away": "Cambridge Hawks",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#4)",
-  "code": "U10BE64",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

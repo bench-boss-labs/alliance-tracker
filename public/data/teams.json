@@ -72,20 +72,20 @@
   "logo": "logos/08d490425be3.png"
  },
  {
-  "id": "2710:chatham-kent-cyclones",
-  "name": "Chatham-Kent Cyclones",
-  "divisionId": 2710,
-  "division": "U10 AAA",
-  "association": "Chatham-Kent Cyclones",
-  "logo": "logos/b0bd0d065caa.png"
- },
- {
   "id": "2710:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2710,
   "division": "U10 AAA",
   "association": "Windsor AAA Zone",
   "logo": "logos/1d06ddd6cd32.png"
+ },
+ {
+  "id": "2710:chatham-kent-cyclones",
+  "name": "Chatham-Kent Cyclones",
+  "divisionId": 2710,
+  "division": "U10 AAA",
+  "association": "Chatham-Kent Cyclones",
+  "logo": "logos/b0bd0d065caa.png"
  },
  {
   "id": "2711:st-thomas-jr-stars",
@@ -2448,20 +2448,20 @@
   "logo": "logos/d5124fd4f472.png"
  },
  {
-  "id": "2728:chatham-kent-cyclones",
-  "name": "Chatham-Kent Cyclones",
-  "divisionId": 2728,
-  "division": "U16 AAA",
-  "association": "Chatham-Kent Cyclones",
-  "logo": "logos/b0bd0d065caa.png"
- },
- {
   "id": "2728:huron-perth-lakers",
   "name": "Huron-Perth Lakers",
   "divisionId": 2728,
   "division": "U16 AAA",
   "association": "Huron-Perth Lakers",
   "logo": "logos/e85b73e63ae2.png"
+ },
+ {
+  "id": "2728:chatham-kent-cyclones",
+  "name": "Chatham-Kent Cyclones",
+  "divisionId": 2728,
+  "division": "U16 AAA",
+  "association": "Chatham-Kent Cyclones",
+  "logo": "logos/b0bd0d065caa.png"
  },
  {
   "id": "2728:kitchener-jr-rangers",
@@ -2816,20 +2816,20 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2732:woodstock-jr-navy-vets",
-  "name": "Woodstock Jr Navy Vets",
-  "divisionId": 2732,
-  "division": "U18 AA-A",
-  "association": "Woodstock Minor Hockey",
-  "logo": "logos/6c3aa7a1db2c.png"
- },
- {
   "id": "2732:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2732,
   "division": "U18 AA-A",
   "association": "Kitchener Minor Hockey",
   "logo": "logos/27ddb8f454a5.png"
+ },
+ {
+  "id": "2732:woodstock-jr-navy-vets",
+  "name": "Woodstock Jr Navy Vets",
+  "divisionId": 2732,
+  "division": "U18 AA-A",
+  "association": "Woodstock Minor Hockey",
+  "logo": "logos/6c3aa7a1db2c.png"
  },
  {
   "id": "2732:london-jr-knights-white",

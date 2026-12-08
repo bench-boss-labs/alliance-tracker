@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-07T01:16:20.414Z",
+ "updatedAt": "2026-12-08T20:31:00.041Z",
  "regular": [
   {
    "name": "",
@@ -51,34 +51,34 @@
      "strk": "W4"
     },
     {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97118",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 13,
-     "w": 6,
-     "l": 4,
-     "t": 3,
-     "pts": 15,
-     "gf": 33,
-     "ga": 39,
-     "diff": -6,
-     "l10": "4-3-3",
-     "strk": "T1"
-    },
-    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97114",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
-     "w": 7,
+     "gp": 13,
+     "w": 8,
      "l": 5,
      "t": 0,
-     "pts": 14,
-     "gf": 49,
-     "ga": 24,
-     "diff": 25,
+     "pts": 16,
+     "gf": 54,
+     "ga": 26,
+     "diff": 28,
      "l10": "6-4",
-     "strk": "L2"
+     "strk": "W1"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97118",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 14,
+     "w": 6,
+     "l": 5,
+     "t": 3,
+     "pts": 15,
+     "gf": 35,
+     "ga": 44,
+     "diff": -9,
+     "l10": "3-4-3",
+     "strk": "L1"
     },
     {
      "team": "London Jr Knights White",

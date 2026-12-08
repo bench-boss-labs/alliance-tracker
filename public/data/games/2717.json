@@ -2640,6 +2640,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469284,
+  "divisionId": 2717,
+  "start": "2027-02-02T19:05:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U12C31",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469311,
   "divisionId": 2717,
   "start": "2027-02-05T19:00:00-05:00",

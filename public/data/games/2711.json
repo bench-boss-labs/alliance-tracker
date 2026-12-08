@@ -2079,9 +2079,24 @@
   "gamesheet": null
  },
  {
+  "id": 2468948,
+  "divisionId": 2711,
+  "start": "2027-01-12T19:00:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U10C19",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469942,
   "divisionId": 2711,
-  "start": "2027-01-16T15:30:00-05:00",
+  "start": "2027-01-16T14:15:00-05:00",
   "away": "South Oxford Storm",
   "home": "Kitchener Jr Rangers Blue",
   "awayScore": null,
@@ -2276,7 +2291,7 @@
  {
   "id": 2468939,
   "divisionId": 2711,
-  "start": "2027-01-30T13:00:00-05:00",
+  "start": "2027-01-30T14:30:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "London Jr Knights Green",
   "awayScore": null,
@@ -2434,6 +2449,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U10C62",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468984,
+  "divisionId": 2711,
+  "start": "2027-02-11T19:00:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U10C21",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

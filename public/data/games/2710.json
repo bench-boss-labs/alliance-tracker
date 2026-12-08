@@ -1106,14 +1106,17 @@
   "start": "2026-12-07T18:00:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U10P68",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-07/18:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3220172
+  }
  },
  {
   "id": 2374015,
@@ -2536,6 +2539,21 @@
   "status": "scheduled",
   "venue": "PERC",
   "code": "U10PPD18",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2373857,
+  "divisionId": 2710,
+  "start": "2027-03-13T13:00:00-05:00",
+  "away": "Sarnia-Lambton Jr Sting",
+  "home": "London Jr Knights",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Nichols (A)",
+  "code": "U10PPD34",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

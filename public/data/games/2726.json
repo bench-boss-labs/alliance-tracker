@@ -1460,14 +1460,17 @@
   "start": "2026-12-07T20:00:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U15C45",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3223402
+  }
  },
  {
   "id": 2469992,
@@ -1796,6 +1799,21 @@
   "venue": "Preston Aud (1)",
   "code": "U15A29",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-20/17:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469114,
+  "divisionId": 2726,
+  "start": "2026-12-20T19:00:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township (Tri-Township)",
+  "code": "U15C42",
+  "liveBarn": null,
   "type": "regular",
   "gamesheet": null
  },
@@ -2865,6 +2883,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469085,
+  "divisionId": 2726,
+  "start": "2027-03-04T20:00:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U15C40",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469054,
   "divisionId": 2726,
   "start": "2027-03-06T15:45:00-05:00",
@@ -3100,6 +3133,21 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U15C59",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469086,
+  "divisionId": 2726,
+  "start": "2027-03-20T15:45:00-04:00",
+  "away": "London Jr Knights White",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U15C41",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
