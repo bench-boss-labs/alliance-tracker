@@ -1334,14 +1334,17 @@
   "start": "2026-12-08T20:15:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Sarnia-Lambton Jr Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U18P46",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-08/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3222948
+  }
  },
  {
   "id": 2373397,

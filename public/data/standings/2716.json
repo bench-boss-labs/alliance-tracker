@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-06T19:15:49.721Z",
+ "updatedAt": "2026-12-09T23:33:38.540Z",
  "regular": [
   {
    "name": "",
@@ -66,6 +66,21 @@
      "strk": "W7"
     },
     {
+     "team": "Huron-Perth Lakers",
+     "teamId": "odb-96961",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
+     "gp": 19,
+     "w": 6,
+     "l": 12,
+     "t": 1,
+     "pts": 13,
+     "gf": 46,
+     "ga": 67,
+     "diff": -21,
+     "l10": "5-5",
+     "strk": "W1"
+    },
+    {
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96967",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
@@ -77,21 +92,6 @@
      "gf": 39,
      "ga": 47,
      "diff": -8,
-     "l10": "4-6",
-     "strk": "L1"
-    },
-    {
-     "team": "Huron-Perth Lakers",
-     "teamId": "odb-96961",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 18,
-     "w": 5,
-     "l": 12,
-     "t": 1,
-     "pts": 11,
-     "gf": 39,
-     "ga": 66,
-     "diff": -27,
      "l10": "4-6",
      "strk": "L1"
     },
@@ -144,16 +144,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96965",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 2,
-     "gf": 27,
-     "ga": 96,
-     "diff": -69,
+     "gf": 28,
+     "ga": 103,
+     "diff": -75,
      "l10": "1-9",
-     "strk": "L6"
+     "strk": "L7"
     }
    ]
   }

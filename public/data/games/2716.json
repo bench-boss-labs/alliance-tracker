@@ -1190,14 +1190,17 @@
   "start": "2026-12-06T15:30:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Essex (Shaheen)",
   "code": "U12P87",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-06/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3216007
+  }
  },
  {
   "id": 2374295,
@@ -2445,6 +2448,21 @@
   "gamesheet": null
  },
  {
+  "id": 2374233,
+  "divisionId": 2716,
+  "start": "2027-02-21T15:45:00-05:00",
+  "away": "London Jr Knights",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Civic Centre",
+  "code": "U12P80",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2374319,
   "divisionId": 2716,
   "start": "2027-02-21T17:30:00-05:00",
@@ -2455,21 +2473,6 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P105",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2374233,
-  "divisionId": 2716,
-  "start": "2027-02-21T17:45:00-05:00",
-  "away": "London Jr Knights",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Civic Centre",
-  "code": "U12P80",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

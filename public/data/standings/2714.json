@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-07T01:39:16.849Z",
+ "updatedAt": "2026-12-09T23:32:49.729Z",
  "regular": [
   {
    "name": "",
@@ -223,21 +223,6 @@
      "strk": "W1"
     },
     {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97046",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 4,
-     "diff": 0,
-     "l10": "1-1",
-     "strk": "L1"
-    },
-    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97048",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -251,6 +236,21 @@
      "diff": 0,
      "l10": "1-1",
      "strk": "W1"
+    },
+    {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97046",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 3,
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "pts": 2,
+     "gf": 6,
+     "ga": 10,
+     "diff": -4,
+     "l10": "1-2",
+     "strk": "L2"
     },
     {
      "team": "St. Thomas Jr Stars",

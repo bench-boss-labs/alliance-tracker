@@ -1295,14 +1295,17 @@
   "start": "2026-12-08T18:45:00-05:00",
   "away": "St. Marys Rock",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U11A9",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3234687
+  }
  },
  {
   "id": 2469948,
@@ -1365,6 +1368,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468913,
+  "divisionId": 2714,
+  "start": "2026-12-12T15:30:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Grand River (Grand River)",
+  "code": "U11A63",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-12/15:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468870,
   "divisionId": 2714,
   "start": "2026-12-12T16:00:00-05:00",
@@ -1376,21 +1394,6 @@
   "venue": "Nichols (A)",
   "code": "U11C39",
   "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2468913,
-  "divisionId": 2714,
-  "start": "2026-12-12T17:00:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Grand River (Grand River)",
-  "code": "U11A63",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-12/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1427,7 +1430,7 @@
  {
   "id": 2468874,
   "divisionId": 2714,
-  "start": "2026-12-13T12:00:00-05:00",
+  "start": "2026-12-13T12:15:00-05:00",
   "away": "London Jr Knights White",
   "home": "Mt. Brydges Cougars",
   "awayScore": null,
@@ -1952,7 +1955,7 @@
  {
   "id": 2469892,
   "divisionId": 2714,
-  "start": "2027-01-09T16:00:00-05:00",
+  "start": "2027-01-09T14:30:00-05:00",
   "away": "South Oxford Storm",
   "home": "Kitchener Jr Rangers Blue",
   "awayScore": null,
