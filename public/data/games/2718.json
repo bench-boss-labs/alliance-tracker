@@ -2151,6 +2151,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471154,
+  "divisionId": 2718,
+  "start": "2026-12-12T15:45:00-05:00",
+  "away": "London Bandits",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Carling (B)",
+  "code": "U12B17",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5028/2026-12-12/15:45",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471075,
   "divisionId": 2718,
   "start": "2026-12-12T17:00:00-05:00",
@@ -2301,6 +2316,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471169,
+  "divisionId": 2718,
+  "start": "2026-12-19T15:45:00-05:00",
+  "away": "North London Nationals",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U12B20",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-19/15:45",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471111,
   "divisionId": 2718,
   "start": "2026-12-19T16:15:00-05:00",
@@ -2378,7 +2408,7 @@
  {
   "id": 2471098,
   "divisionId": 2718,
-  "start": "2027-01-02T10:45:00-05:00",
+  "start": "2027-01-02T10:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "St. Thomas Jr Stars",
   "awayScore": null,
@@ -2431,6 +2461,21 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U12B4",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471110,
+  "divisionId": 2718,
+  "start": "2027-01-03T13:45:00-05:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U12BB27",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2551,6 +2596,21 @@
   "status": "scheduled",
   "venue": "Preston Aud (2)",
   "code": "U12B43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471168,
+  "divisionId": 2718,
+  "start": "2027-01-13T19:30:00-05:00",
+  "away": "London Bandits",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U12B33",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2783,13 +2843,13 @@
  {
   "id": 2471149,
   "divisionId": 2718,
-  "start": "2027-01-24T13:30:00-05:00",
+  "start": "2027-01-24T14:00:00-05:00",
   "away": "West London Hawks",
   "home": "London Bandits",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Argyle (B)",
+  "venue": "Nichols (A)",
   "code": "U12B56",
   "liveBarn": null,
   "type": "regular",
@@ -3081,6 +3141,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471156,
+  "divisionId": 2718,
+  "start": "2027-02-13T14:00:00-05:00",
+  "away": "West London Hawks",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Carling (A)",
+  "code": "U12B24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471113,
   "divisionId": 2718,
   "start": "2027-02-13T18:00:00-05:00",
@@ -3271,6 +3346,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U12BB51",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471079,
+  "divisionId": 2718,
+  "start": "2027-02-28T11:15:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Kitchener Jr Rangers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U12BB2",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

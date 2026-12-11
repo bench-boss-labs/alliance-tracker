@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-07T00:54:23.306Z",
+ "updatedAt": "2026-12-11T01:35:16.171Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,31 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96987",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 16,
+     "gp": 17,
      "w": 9,
-     "l": 7,
+     "l": 8,
      "t": 0,
      "pts": 18,
-     "gf": 55,
-     "ga": 38,
-     "diff": 17,
+     "gf": 57,
+     "ga": 41,
+     "diff": 16,
      "l10": "5-5",
-     "strk": "W2"
+     "strk": "L1"
+    },
+    {
+     "team": "London Jr Knights",
+     "teamId": "odb-96988",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 17,
+     "w": 7,
+     "l": 7,
+     "t": 3,
+     "pts": 17,
+     "gf": 52,
+     "ga": 57,
+     "diff": -5,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -94,21 +109,6 @@
      "diff": 7,
      "l10": "6-4",
      "strk": "L2"
-    },
-    {
-     "team": "London Jr Knights",
-     "teamId": "odb-96988",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 16,
-     "w": 6,
-     "l": 7,
-     "t": 3,
-     "pts": 15,
-     "gf": 49,
-     "ga": 55,
-     "diff": -6,
-     "l10": "3-5-2",
-     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",

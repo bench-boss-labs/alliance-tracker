@@ -1892,7 +1892,7 @@
  {
   "id": 2469875,
   "divisionId": 2717,
-  "start": "2027-01-02T12:00:00-05:00",
+  "start": "2027-01-02T11:45:00-05:00",
   "away": "GLHA Jr Mustangs Grey",
   "home": "St. Thomas Jr Stars",
   "awayScore": null,
@@ -2222,7 +2222,7 @@
  {
   "id": 2469348,
   "divisionId": 2717,
-  "start": "2027-01-16T12:00:00-05:00",
+  "start": "2027-01-16T11:45:00-05:00",
   "away": "Cambridge Hawks",
   "home": "St. Thomas Jr Stars",
   "awayScore": null,
@@ -2310,21 +2310,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469268,
-  "divisionId": 2717,
-  "start": "2027-01-23T12:15:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#1)",
-  "code": "U12C7",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469290,
   "divisionId": 2717,
   "start": "2027-01-23T14:45:00-05:00",
@@ -2335,6 +2320,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Red)",
   "code": "U12C41",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469268,
+  "divisionId": 2717,
+  "start": "2027-01-23T16:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#3)",
+  "code": "U12C7",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2580,6 +2580,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469266,
+  "divisionId": 2717,
+  "start": "2027-01-31T13:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Civic Centre",
+  "code": "U12C5",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469289,
   "divisionId": 2717,
   "start": "2027-01-31T14:30:00-05:00",
@@ -2620,21 +2635,6 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12A32",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469266,
-  "divisionId": 2717,
-  "start": "2027-01-31T17:45:00-05:00",
-  "away": "Mt. Brydges Cougars",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Civic Centre",
-  "code": "U12C5",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

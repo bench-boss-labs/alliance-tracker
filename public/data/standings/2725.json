@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-06T20:06:59.232Z",
+ "updatedAt": "2026-12-11T01:36:25.513Z",
  "regular": [
   {
    "name": "",
@@ -114,16 +114,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-97001",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 16,
+     "gp": 17,
      "w": 5,
      "l": 8,
-     "t": 3,
-     "pts": 13,
-     "gf": 39,
-     "ga": 53,
+     "t": 4,
+     "pts": 14,
+     "gf": 41,
+     "ga": 55,
      "diff": -14,
-     "l10": "3-6-1",
-     "strk": "L1"
+     "l10": "3-5-2",
+     "strk": "T1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
@@ -174,16 +174,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97003",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 18,
+     "gp": 19,
      "w": 0,
      "l": 17,
-     "t": 1,
-     "pts": 1,
-     "gf": 15,
-     "ga": 79,
+     "t": 2,
+     "pts": 2,
+     "gf": 17,
+     "ga": 81,
      "diff": -64,
      "l10": "0-9-1",
-     "strk": "L9"
+     "strk": "T1"
     }
    ]
   }

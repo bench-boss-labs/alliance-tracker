@@ -2115,21 +2115,6 @@
   }
  },
  {
-  "id": 2471579,
-  "divisionId": 2730,
-  "start": "2026-12-11T19:30:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U16B18",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-11/19:30",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471569,
   "divisionId": 2730,
   "start": "2026-12-11T20:00:00-05:00",
@@ -2201,21 +2186,6 @@
   "venue": "Activa (Tom Graham)",
   "code": "U16B29",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-12/20:45",
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471500,
-  "divisionId": 2730,
-  "start": "2026-12-13T14:00:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "cancelled",
-  "venue": "Stronach (A)",
-  "code": "U16BB10",
-  "liveBarn": null,
   "type": "regular",
   "gamesheet": null
  },
@@ -2535,6 +2505,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471579,
+  "divisionId": 2730,
+  "start": "2027-01-08T19:30:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U16B18",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-11/19:30",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471570,
   "divisionId": 2730,
   "start": "2027-01-08T21:30:00-05:00",
@@ -2550,6 +2535,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471545,
+  "divisionId": 2730,
+  "start": "2027-01-09T12:15:00-05:00",
+  "away": "Burlington Bulldogs Blue",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U16B11",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471525,
   "divisionId": 2730,
   "start": "2027-01-09T13:30:00-05:00",
@@ -2560,6 +2560,21 @@
   "status": "scheduled",
   "venue": "RIM Park (Pillers)",
   "code": "U16BB5",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471565,
+  "divisionId": 2730,
+  "start": "2027-01-09T20:45:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U16B22",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2775,6 +2790,51 @@
   "gamesheet": null
  },
  {
+  "id": 2471584,
+  "divisionId": 2730,
+  "start": "2027-01-24T17:45:00-05:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U16B38",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471507,
+  "divisionId": 2730,
+  "start": "2027-01-24T19:00:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Oakridge Aeros",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Oakridge",
+  "code": "U16BB42",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471572,
+  "divisionId": 2730,
+  "start": "2027-01-29T20:15:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Lambeth Lancers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Lambeth",
+  "code": "U16B53",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471496,
   "divisionId": 2730,
   "start": "2027-01-31T14:00:00-05:00",
@@ -2815,6 +2875,21 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16BB12",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471585,
+  "divisionId": 2730,
+  "start": "2027-01-31T17:45:00-05:00",
+  "away": "Lambeth Lancers",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U16B52",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3015,6 +3090,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471562,
+  "divisionId": 2730,
+  "start": "2027-02-13T20:45:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U16B16",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471483,
   "divisionId": 2730,
   "start": "2027-02-16T19:30:00-05:00",
@@ -3047,7 +3137,7 @@
  {
   "id": 2471568,
   "divisionId": 2730,
-  "start": "2027-02-19T20:30:00-05:00",
+  "start": "2027-02-19T20:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "Lambeth Lancers",
   "awayScore": null,
@@ -3055,6 +3145,21 @@
   "status": "scheduled",
   "venue": "Lambeth",
   "code": "U16B43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471546,
+  "divisionId": 2730,
+  "start": "2027-02-20T12:15:00-05:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U16B13",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3182,7 +3287,7 @@
  {
   "id": 2471533,
   "divisionId": 2730,
-  "start": "2027-02-27T13:15:00-05:00",
+  "start": "2027-02-27T13:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Burlington Bulldogs Blue",
   "awayScore": null,
@@ -3220,6 +3325,21 @@
   "status": "scheduled",
   "venue": "Sports Park (1)",
   "code": "U16B37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471539,
+  "divisionId": 2730,
+  "start": "2027-03-02T19:30:00-05:00",
+  "away": "Burlington Raiders",
+  "home": "Burlington Bulldogs White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (2)",
+  "code": "U16B32",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3270,6 +3390,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471499,
+  "divisionId": 2730,
+  "start": "2027-03-07T16:00:00-05:00",
+  "away": "Oakridge Aeros",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Stronach (A)",
+  "code": "U16BB27",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471486,
   "divisionId": 2730,
   "start": "2027-03-07T17:00:00-05:00",
@@ -3295,6 +3430,21 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16BB33",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471532,
+  "divisionId": 2730,
+  "start": "2027-03-09T19:30:00-05:00",
+  "away": "Burlington Raiders",
+  "home": "Burlington Bulldogs Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (2)",
+  "code": "U16B7",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3420,6 +3570,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471506,
+  "divisionId": 2730,
+  "start": "2027-03-20T14:30:00-04:00",
+  "away": "North London Nationals",
+  "home": "Oakridge Aeros",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Oakridge",
+  "code": "U16BB22",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471476,
   "divisionId": 2730,
   "start": "2027-03-20T18:30:00-04:00",
@@ -3460,6 +3625,21 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U16B31",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471500,
+  "divisionId": 2730,
+  "start": "2027-03-21T14:00:00-04:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Stronach (A)",
+  "code": "U16BB10",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

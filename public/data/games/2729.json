@@ -1610,14 +1610,17 @@
   "start": "2026-12-09T19:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U16S95",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-09/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3224449
+  }
  },
  {
   "id": 2375765,
@@ -1625,14 +1628,17 @@
   "start": "2026-12-09T20:00:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Sports Park (1)",
   "code": "U16S5",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3224450
+  }
  },
  {
   "id": 2375914,
@@ -1640,14 +1646,17 @@
   "start": "2026-12-09T20:15:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S138",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-09/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3224451
+  }
  },
  {
   "id": 2375930,
@@ -2783,7 +2792,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Gretzky Center (#4)",
+  "venue": "Gretzky Center (#3)",
   "code": "U16S133",
   "liveBarn": null,
   "type": "regular",

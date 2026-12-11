@@ -1962,6 +1962,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469439,
+  "divisionId": 2720,
+  "start": "2027-01-02T17:30:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Mt. Brydges Cougars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Tri-Township",
+  "code": "U13C33",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469848,
   "divisionId": 2720,
   "start": "2027-01-02T17:50:00-05:00",
@@ -1987,21 +2002,6 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U13C20",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469439,
-  "divisionId": 2720,
-  "start": "2027-01-02T19:00:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Tri-Township",
-  "code": "U13C33",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2382,21 +2382,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469391,
-  "divisionId": 2720,
-  "start": "2027-01-24T13:45:00-05:00",
-  "away": "Stratford Warriors",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#3)",
-  "code": "U13C8",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469396,
   "divisionId": 2720,
   "start": "2027-01-24T14:15:00-05:00",
@@ -2422,6 +2407,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U13A12",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469391,
+  "divisionId": 2720,
+  "start": "2027-01-24T15:15:00-05:00",
+  "away": "Stratford Warriors",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#3)",
+  "code": "U13C8",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2549,13 +2549,13 @@
  {
   "id": 2469431,
   "divisionId": 2720,
-  "start": "2027-01-31T13:45:00-05:00",
+  "start": "2027-01-31T14:15:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Brantford 99ers",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Gretzky Center (#3)",
+  "venue": "Civic Centre",
   "code": "U13C6",
   "liveBarn": null,
   "type": "regular",
@@ -2772,21 +2772,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469420,
-  "divisionId": 2720,
-  "start": "2027-02-13T16:45:00-05:00",
-  "away": "Mt. Brydges Cougars",
-  "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Rotary Complex (Rink B)",
-  "code": "U13C51",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469371,
   "divisionId": 2720,
   "start": "2027-02-13T17:45:00-05:00",
@@ -2797,6 +2782,21 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U13A47",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469420,
+  "divisionId": 2720,
+  "start": "2027-02-13T18:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rotary Complex (Rink A)",
+  "code": "U13C51",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2862,21 +2862,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469421,
-  "divisionId": 2720,
-  "start": "2027-02-20T16:45:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Rotary Complex (Rink B)",
-  "code": "U13C52",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469368,
   "divisionId": 2720,
   "start": "2027-02-20T17:45:00-05:00",
@@ -2887,6 +2872,21 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U13A44",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469421,
+  "divisionId": 2720,
+  "start": "2027-02-20T18:15:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rotary Complex (Rink B)",
+  "code": "U13C52",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3207,6 +3207,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469446,
+  "divisionId": 2720,
+  "start": "2027-03-07T10:00:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Allman",
+  "code": "U13C54",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469381,
   "divisionId": 2720,
   "start": "2027-03-07T16:00:00-05:00",
@@ -3217,21 +3232,6 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U13A56",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469446,
-  "divisionId": 2720,
-  "start": "2027-03-07T16:00:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Dufferin",
-  "code": "U13C54",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

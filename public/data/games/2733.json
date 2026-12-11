@@ -3009,6 +3009,21 @@
   "gamesheet": null
  },
  {
+  "id": 2379049,
+  "divisionId": 2733,
+  "start": "2027-01-31T17:30:00-05:00",
+  "away": "Burlington Raiders",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Civic Centre",
+  "code": "U18BR223",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2379263,
   "divisionId": 2733,
   "start": "2027-01-31T17:45:00-05:00",
@@ -3019,21 +3034,6 @@
   "status": "scheduled",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR130",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2379049,
-  "divisionId": 2733,
-  "start": "2027-01-31T19:00:00-05:00",
-  "away": "Burlington Raiders",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Civic Centre",
-  "code": "U18BR223",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3536,7 +3536,7 @@
  {
   "id": 2379063,
   "divisionId": 2733,
-  "start": "2027-02-28T18:30:00-05:00",
+  "start": "2027-02-28T18:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Burlington Bulldogs Blue",
   "awayScore": null,
@@ -3699,6 +3699,21 @@
   "gamesheet": null
  },
  {
+  "id": 2379093,
+  "divisionId": 2733,
+  "start": "2027-03-07T16:30:00-05:00",
+  "away": "West London Hawks Black",
+  "home": "Burlington Bulldogs White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (2)",
+  "code": "U18BR127",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2379240,
   "divisionId": 2733,
   "start": "2027-03-07T17:00:00-05:00",
@@ -3724,21 +3739,6 @@
   "status": "scheduled",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR242",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2379093,
-  "divisionId": 2733,
-  "start": "2027-03-07T18:30:00-05:00",
-  "away": "West London Hawks Black",
-  "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Appleby (2)",
-  "code": "U18BR127",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

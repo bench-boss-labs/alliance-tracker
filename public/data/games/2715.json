@@ -2049,6 +2049,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471041,
+  "divisionId": 2715,
+  "start": "2027-01-11T18:45:00-05:00",
+  "away": "Burlington Bulldogs Blue",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U11B35",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470976,
   "divisionId": 2715,
   "start": "2027-01-16T11:00:00-05:00",
@@ -2214,6 +2229,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471002,
+  "divisionId": 2715,
+  "start": "2027-01-18T18:45:00-05:00",
+  "away": "Burlington Bulldogs Blue",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U11B37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471023,
   "divisionId": 2715,
   "start": "2027-01-20T19:00:00-05:00",
@@ -2344,6 +2374,21 @@
   "status": "scheduled",
   "venue": "Carling (A)",
   "code": "U11B44",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2470996,
+  "divisionId": 2715,
+  "start": "2027-01-26T19:45:00-05:00",
+  "away": "Burlington Raiders",
+  "home": "Burlington Bulldogs Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (2)",
+  "code": "U11B59",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2494,6 +2539,21 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U11BB60",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471058,
+  "divisionId": 2715,
+  "start": "2027-02-06T12:45:00-05:00",
+  "away": "London Bandits",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U11B39",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2784,6 +2844,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470972,
+  "divisionId": 2715,
+  "start": "2027-02-15T18:30:00-05:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Green)",
+  "code": "U11BB62",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470944,
   "divisionId": 2715,
   "start": "2027-02-19T18:45:00-05:00",
@@ -2794,6 +2869,21 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U11BB39",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471049,
+  "divisionId": 2715,
+  "start": "2027-02-20T12:30:00-05:00",
+  "away": "Oakridge Aeros",
+  "home": "London Bandits",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Argyle (B)",
+  "code": "U11B50",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2854,21 +2944,6 @@
   "status": "scheduled",
   "venue": "Clearwater (Red)",
   "code": "U11BB31",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471049,
-  "divisionId": 2715,
-  "start": "2027-02-20T23:30:00-05:00",
-  "away": "Oakridge Aeros",
-  "home": "London Bandits",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Argyle (B)",
-  "code": "U11B50",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2944,6 +3019,21 @@
   "status": "scheduled",
   "venue": "Stronach (B)",
   "code": "U11BB7",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471036,
+  "divisionId": 2715,
+  "start": "2027-02-21T18:00:00-05:00",
+  "away": "Oakridge Aeros",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U11B56",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3116,7 +3206,7 @@
  {
   "id": 2470997,
   "divisionId": 2715,
-  "start": "2027-03-13T12:00:00-05:00",
+  "start": "2027-03-13T13:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Burlington Bulldogs Blue",
   "awayScore": null,
@@ -3189,6 +3279,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470994,
+  "divisionId": 2715,
+  "start": "2027-03-14T13:45:00-04:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U11BB34",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471005,
   "divisionId": 2715,
   "start": "2027-03-14T14:00:00-04:00",
@@ -3251,7 +3356,7 @@
  {
   "id": 2471014,
   "divisionId": 2715,
-  "start": "2027-03-20T11:30:00-04:00",
+  "start": "2027-03-20T12:30:00-04:00",
   "away": "Burlington Bulldogs Blue",
   "home": "London Bandits",
   "awayScore": null,
@@ -3334,6 +3439,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U11BB45",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471035,
+  "divisionId": 2715,
+  "start": "2027-03-21T16:00:00-04:00",
+  "away": "London Bandits",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U11B55",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
