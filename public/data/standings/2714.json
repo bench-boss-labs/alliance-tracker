@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-12T22:14:55.343Z",
+ "updatedAt": "2026-12-12T23:55:28.354Z",
  "regular": [
   {
    "name": "",
@@ -306,31 +306,31 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97042",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
-     "w": 1,
+     "gp": 2,
+     "w": 2,
      "l": 0,
      "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 2,
-     "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "pts": 4,
+     "gf": 7,
+     "ga": 4,
+     "diff": 3,
+     "l10": "2-0",
+     "strk": "W2"
     },
     {
      "team": "London Jr Knights Green",
      "teamId": "odb-97043",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 2,
-     "gf": 8,
-     "ga": 4,
-     "diff": 4,
-     "l10": "1-0",
-     "strk": "W1"
+     "gf": 10,
+     "ga": 7,
+     "diff": 3,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "London Jr Knights White",
