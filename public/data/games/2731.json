@@ -1352,14 +1352,17 @@
   "start": "2026-12-11T20:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U18P109",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3228092
+  }
  },
  {
   "id": 2373305,

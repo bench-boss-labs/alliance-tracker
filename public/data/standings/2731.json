@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-09T23:39:29.638Z",
+ "updatedAt": "2026-12-12T16:53:35.534Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 23,
-     "w": 20,
+     "gp": 24,
+     "w": 21,
      "l": 3,
      "t": 0,
-     "pts": 40,
-     "gf": 117,
-     "ga": 37,
-     "diff": 80,
+     "pts": 42,
+     "gf": 123,
+     "ga": 39,
+     "diff": 84,
      "l10": "8-2-0",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "London Jr Knights",
@@ -114,16 +114,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-97020",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 2,
-     "gf": 30,
-     "ga": 70,
-     "diff": -40,
+     "gf": 32,
+     "ga": 76,
+     "diff": -44,
      "l10": "1-9-0",
-     "strk": "L7"
+     "strk": "L8"
     }
    ]
   }

@@ -1973,14 +1973,17 @@
   "start": "2026-12-12T10:15:00-05:00",
   "away": "Burlington Raiders",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U10BE80",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3228766
+  }
  },
  {
   "id": 2379450,
