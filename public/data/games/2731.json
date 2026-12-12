@@ -1370,14 +1370,17 @@
   "start": "2026-12-12T11:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U18P80",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3229137
+  }
  },
  {
   "id": 2373292,

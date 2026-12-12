@@ -1343,14 +1343,17 @@
   "start": "2026-12-12T11:55:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Strathroy Jr. Rockets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Gemini (Blue)",
   "code": "U11A-IL19",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239057
+  }
  },
  {
   "id": 2469953,
