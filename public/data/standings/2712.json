@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-12T01:29:20.079Z",
+ "updatedAt": "2026-12-12T16:23:00.842Z",
  "regular": [
   {
    "name": "East Division",
@@ -84,31 +84,31 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97188",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 11,
-     "w": 2,
+     "gp": 12,
+     "w": 3,
      "l": 7,
      "t": 2,
-     "pts": 6,
-     "gf": 31,
-     "ga": 59,
-     "diff": -28,
-     "l10": "2-6-2",
-     "strk": "L4"
+     "pts": 8,
+     "gf": 37,
+     "ga": 63,
+     "diff": -26,
+     "l10": "3-5-2",
+     "strk": "W1"
     },
     {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97186",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 10,
+     "gp": 11,
      "w": 2,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 4,
-     "gf": 13,
-     "ga": 45,
-     "diff": -32,
+     "gf": 17,
+     "ga": 51,
+     "diff": -34,
      "l10": "2-8",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
