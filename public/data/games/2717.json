@@ -1538,14 +1538,17 @@
   "start": "2026-12-12T15:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U12C34",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3229714
+  }
  },
  {
   "id": 2469308,

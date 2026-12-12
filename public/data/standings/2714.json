@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-12T19:24:21.627Z",
+ "updatedAt": "2026-12-12T21:44:57.928Z",
  "regular": [
   {
    "name": "",
@@ -253,34 +253,34 @@
      "strk": "W1"
     },
     {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97050",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97297",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 2,
-     "w": 0,
+     "gp": 3,
+     "w": 1,
      "l": 2,
      "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 12,
+     "diff": -7,
+     "l10": "1-2",
+     "strk": "W1"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97050",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
      "pts": 0,
-     "gf": 0,
-     "ga": 10,
-     "diff": -10,
-     "l10": "0-2",
-     "strk": "L2"
+     "gf": 2,
+     "ga": 5,
+     "diff": -3,
+     "l10": "0-1",
+     "strk": "L1"
     }
    ]
   },

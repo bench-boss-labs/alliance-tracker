@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-12T21:14:11.576Z",
+ "updatedAt": "2026-12-12T21:44:07.763Z",
  "regular": [
   {
    "name": "",
@@ -268,6 +268,21 @@
      "strk": "T1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97026",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 2,
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "pts": 0,
+     "gf": 3,
+     "ga": 9,
+     "diff": -6,
+     "l10": "0-2",
+     "strk": "L2"
+    },
+    {
      "team": "Burlington Raiders",
      "teamId": "odb-97294",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
@@ -279,21 +294,6 @@
      "gf": 2,
      "ga": 7,
      "diff": -5,
-     "l10": "0-1",
-     "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97026",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 1,
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 1,
-     "ga": 4,
-     "diff": -3,
      "l10": "0-1",
      "strk": "L1"
     }

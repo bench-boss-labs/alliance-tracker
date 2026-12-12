@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-12T21:25:06.536Z",
+ "updatedAt": "2026-12-12T21:45:47.853Z",
  "regular": [
   {
    "name": "",
@@ -333,6 +333,21 @@
      "strk": "W1"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97060",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 7,
+     "ga": 2,
+     "diff": 5,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97051",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -363,6 +378,21 @@
      "strk": "T1"
     },
     {
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97287",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 2,
+     "ga": 7,
+     "diff": -5,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97061",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -376,36 +406,6 @@
      "diff": -8,
      "l10": "0-2",
      "strk": "L2"
-    },
-    {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97287",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97060",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   }
