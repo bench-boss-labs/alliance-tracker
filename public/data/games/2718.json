@@ -2180,14 +2180,17 @@
   "start": "2026-12-12T17:00:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U12BB11",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-12/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233511
+  }
  },
  {
   "id": 2471116,

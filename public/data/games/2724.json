@@ -2162,14 +2162,17 @@
   "start": "2026-12-12T17:00:00-05:00",
   "away": "Oakridge Aeros",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Carling (B)",
   "code": "U14B37",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5028/2026-12-12/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3234992
+  }
  },
  {
   "id": 2471279,

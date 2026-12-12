@@ -1367,14 +1367,17 @@
   "start": "2026-12-11T20:15:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U18S43",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-11/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3227905
+  }
  },
  {
   "id": 2376023,
