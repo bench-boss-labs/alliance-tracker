@@ -1547,14 +1547,17 @@
   "start": "2026-12-12T12:30:00-05:00",
   "away": "Burlington Raiders",
   "home": "Delhi-Norwich 59ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Delhi (Delhi)",
   "code": "U13A-IL-4",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4267/2026-12-12/12:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3239446
+  }
  },
  {
   "id": 2469412,

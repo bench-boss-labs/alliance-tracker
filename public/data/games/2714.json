@@ -1361,14 +1361,17 @@
   "start": "2026-12-12T12:45:00-05:00",
   "away": "Stratford Warriors",
   "home": "GLHA Jr Mustangs Grey",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Bostwick (B)",
   "code": "U11A-IL9",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-12/12:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239058
+  }
  },
  {
   "id": 2468913,

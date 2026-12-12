@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-12-07T21:51:42.165Z",
+ "updatedAt": "2026-12-12T19:24:51.431Z",
  "regular": [
   {
    "name": "",
@@ -223,39 +223,39 @@
    "name": "Tier 1 - BB",
    "rows": [
     {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97190",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97204",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 0,
-     "w": 0,
+     "gp": 1,
+     "w": 1,
      "l": 0,
      "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "pts": 2,
+     "gf": 3,
+     "ga": 1,
+     "diff": 2,
+     "l10": "1-0",
+     "strk": "W1"
     },
     {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97198",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 1,
+     "ga": 3,
+     "diff": -2,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97190",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
      "gp": 0,
      "w": 0,
      "l": 0,

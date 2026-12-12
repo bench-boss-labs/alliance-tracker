@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-12T18:54:38.051Z",
+ "updatedAt": "2026-12-12T19:25:21.218Z",
  "regular": [
   {
    "name": "",
@@ -129,31 +129,31 @@
      "team": "Sault Major Jr Greyhounds",
      "teamId": "odb-96968",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100559.png",
-     "gp": 6,
-     "w": 2,
+     "gp": 7,
+     "w": 3,
      "l": 4,
      "t": 0,
-     "pts": 4,
-     "gf": 18,
-     "ga": 22,
-     "diff": -4,
-     "l10": "2-4",
-     "strk": "W1"
+     "pts": 6,
+     "gf": 21,
+     "ga": 24,
+     "diff": -3,
+     "l10": "3-4",
+     "strk": "W2"
     },
     {
      "team": "Sun County Panthers",
      "teamId": "odb-96965",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 2,
-     "gf": 28,
-     "ga": 103,
-     "diff": -75,
+     "gf": 30,
+     "ga": 106,
+     "diff": -76,
      "l10": "1-9",
-     "strk": "L7"
+     "strk": "L8"
     }
    ]
   }
