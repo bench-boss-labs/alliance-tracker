@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-12T20:43:58.116Z",
+ "updatedAt": "2026-12-12T21:14:11.576Z",
  "regular": [
   {
    "name": "",
@@ -348,34 +348,34 @@
      "strk": "W1"
     },
     {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97293",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "team": "London Jr Knights White",
+     "teamId": "odb-97031",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
      "gp": 2,
      "w": 1,
      "l": 1,
      "t": 0,
      "pts": 2,
-     "gf": 8,
-     "ga": 8,
+     "gf": 10,
+     "ga": 10,
      "diff": 0,
      "l10": "1-1",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97031",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
-     "w": 0,
-     "l": 1,
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97293",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 3,
+     "w": 1,
+     "l": 2,
      "t": 0,
-     "pts": 0,
-     "gf": 4,
-     "ga": 6,
+     "pts": 2,
+     "gf": 12,
+     "ga": 14,
      "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "l10": "1-2",
+     "strk": "L2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
