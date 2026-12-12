@@ -1244,14 +1244,17 @@
   "start": "2026-12-11T19:00:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U12P111",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-11/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3228008
+  }
  },
  {
   "id": 2374363,
@@ -1674,21 +1677,6 @@
   "gamesheet": null
  },
  {
-  "id": 2374246,
-  "divisionId": 2716,
-  "start": "2027-01-09T13:45:00-05:00",
-  "away": "Brantford 99ers",
-  "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Komoka CW&RC (1 - Molson)",
-  "code": "U12P85",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2374291,
   "divisionId": 2716,
   "start": "2027-01-09T14:30:00-05:00",
@@ -1699,6 +1687,21 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U12P130",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2374246,
+  "divisionId": 2716,
+  "start": "2027-01-09T15:15:00-05:00",
+  "away": "Brantford 99ers",
+  "home": "Elgin-Middlesex Canucks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Komoka CW&RC (1 - Molson)",
+  "code": "U12P85",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

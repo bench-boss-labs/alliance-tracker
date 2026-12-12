@@ -1937,14 +1937,17 @@
   "start": "2026-12-11T18:15:00-05:00",
   "away": "North London Nationals",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U10BRS-35",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-11/18:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3228141
+  }
  },
  {
   "id": 2408512,
@@ -1952,14 +1955,17 @@
   "start": "2026-12-11T18:50:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Petrolia Oilers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Greenwood (Greenwood)",
   "code": "U10BRS-26",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3228142
+  }
  },
  {
   "id": 2379469,

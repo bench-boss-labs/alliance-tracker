@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-07T00:12:53.955Z",
+ "updatedAt": "2026-12-12T01:33:33.468Z",
  "regular": [
   {
    "name": "",
@@ -303,6 +303,21 @@
      "strk": "W2"
     },
     {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97082",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 2,
+     "w": 1,
+     "l": 0,
+     "t": 1,
+     "pts": 3,
+     "gf": 4,
+     "ga": 1,
+     "diff": 3,
+     "l10": "1-0-1",
+     "strk": "W1"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97081",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -333,21 +348,6 @@
      "strk": "T1"
     },
     {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97082",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
-     "w": 0,
-     "l": 0,
-     "t": 1,
-     "pts": 1,
-     "gf": 1,
-     "ga": 1,
-     "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
-    },
-    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97088",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -361,21 +361,6 @@
      "diff": -2,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97289",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -404,6 +389,21 @@
      "gf": 0,
      "ga": 2,
      "diff": -2,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97289",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 3,
+     "diff": -3,
      "l10": "0-1",
      "strk": "L1"
     }

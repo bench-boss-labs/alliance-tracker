@@ -2037,21 +2037,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469857,
-  "divisionId": 2720,
-  "start": "2027-01-03T15:00:00-05:00",
-  "away": "Ausable Valley Coyotes",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Red)",
-  "code": "U13A17",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469838,
   "divisionId": 2720,
   "start": "2027-01-03T16:00:00-05:00",
@@ -2077,6 +2062,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U13A30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469857,
+  "divisionId": 2720,
+  "start": "2027-01-03T16:15:00-05:00",
+  "away": "Ausable Valley Coyotes",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U13A17",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2562,21 +2562,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469383,
-  "divisionId": 2720,
-  "start": "2027-01-31T15:00:00-05:00",
-  "away": "Cambridge Hawks",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Red)",
-  "code": "U13A57",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469852,
   "divisionId": 2720,
   "start": "2027-01-31T16:00:00-05:00",
@@ -2587,6 +2572,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U13A21",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469383,
+  "divisionId": 2720,
+  "start": "2027-01-31T16:15:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U13A57",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3419,7 +3419,7 @@
  {
   "id": 2469444,
   "divisionId": 2720,
-  "start": "2027-03-20T16:45:00-04:00",
+  "start": "2027-03-20T17:15:00-04:00",
   "away": "Brantford 99ers",
   "home": "Stratford Warriors",
   "awayScore": null,

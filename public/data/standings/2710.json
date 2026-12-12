@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-11T01:30:38.721Z",
+ "updatedAt": "2026-12-12T01:28:34.433Z",
  "regular": [
   {
    "name": "East Division",
@@ -119,31 +119,31 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96940",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 10,
-     "w": 7,
+     "gp": 11,
+     "w": 8,
      "l": 2,
      "t": 1,
-     "pts": 15,
-     "gf": 64,
-     "ga": 15,
-     "diff": 49,
+     "pts": 17,
+     "gf": 68,
+     "ga": 16,
+     "diff": 52,
      "l10": "7-2-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "London Jr Knights",
      "teamId": "odb-96944",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 10,
+     "gp": 11,
      "w": 5,
-     "l": 4,
+     "l": 5,
      "t": 1,
      "pts": 11,
-     "gf": 34,
-     "ga": 35,
-     "diff": -1,
-     "l10": "5-4-1",
-     "strk": "L2"
+     "gf": 35,
+     "ga": 39,
+     "diff": -4,
+     "l10": "4-5-1",
+     "strk": "L3"
     },
     {
      "team": "Windsor Jr Spitfires",

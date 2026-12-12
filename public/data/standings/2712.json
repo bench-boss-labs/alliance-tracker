@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-11T01:31:24.864Z",
+ "updatedAt": "2026-12-12T01:29:20.079Z",
  "regular": [
   {
    "name": "East Division",
@@ -134,16 +134,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97177",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 12,
-     "w": 10,
+     "gp": 13,
+     "w": 11,
      "l": 2,
      "t": 0,
-     "pts": 20,
-     "gf": 56,
+     "pts": 22,
+     "gf": 60,
      "ga": 19,
-     "diff": 37,
+     "diff": 41,
      "l10": "8-2",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "West London Hawks",
@@ -164,16 +164,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97178",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 14,
-     "w": 7,
+     "gp": 15,
+     "w": 8,
      "l": 4,
      "t": 3,
-     "pts": 17,
-     "gf": 53,
-     "ga": 45,
-     "diff": 8,
+     "pts": 19,
+     "gf": 57,
+     "ga": 48,
+     "diff": 9,
      "l10": "6-3-1",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
