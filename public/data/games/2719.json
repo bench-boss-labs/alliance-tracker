@@ -1595,14 +1595,17 @@
   "start": "2026-12-12T11:45:00-05:00",
   "away": "Sun County Panthers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U13P143",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3228916
+  }
  },
  {
   "id": 2374636,

@@ -1637,14 +1637,17 @@
   "start": "2026-12-12T11:45:00-05:00",
   "away": "Brantford 99ers",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U15BB43",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-12/11:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232378
+  }
  },
  {
   "id": 2471442,

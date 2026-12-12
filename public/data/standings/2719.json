@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-12T17:33:47.939Z",
+ "updatedAt": "2026-12-12T18:24:48.992Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96977",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 16,
-     "w": 11,
+     "gp": 17,
+     "w": 12,
      "l": 3,
      "t": 2,
-     "pts": 24,
-     "gf": 78,
-     "ga": 41,
-     "diff": 37,
+     "pts": 26,
+     "gf": 81,
+     "ga": 42,
+     "diff": 39,
      "l10": "7-2-1",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Brantford 99ers",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96970",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 9,
+     "l": 10,
      "t": 4,
      "pts": 6,
-     "gf": 20,
-     "ga": 44,
-     "diff": -24,
+     "gf": 21,
+     "ga": 47,
+     "diff": -26,
      "l10": "0-7-3",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Sault Major Jr Greyhounds",
