@@ -1664,14 +1664,17 @@
   "start": "2026-12-11T19:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16S15",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-11/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3227867
+  }
  },
  {
   "id": 2375766,
@@ -1679,14 +1682,17 @@
   "start": "2026-12-11T20:00:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sports Park (1)",
   "code": "U16S90",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3227868
+  }
  },
  {
   "id": 2375783,
@@ -1694,14 +1700,17 @@
   "start": "2026-12-11T20:00:00-05:00",
   "away": "Stratford Warriors",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "The Aud (Kinsmen)",
   "code": "U16S77",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3227869
+  }
  },
  {
   "id": 2375826,

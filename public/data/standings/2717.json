@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-12T21:45:47.853Z",
+ "updatedAt": "2026-12-12T22:56:04.134Z",
  "regular": [
   {
    "name": "",
@@ -351,16 +351,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97051",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
      "l": 0,
-     "t": 1,
-     "pts": 1,
-     "gf": 2,
-     "ga": 2,
+     "t": 2,
+     "pts": 2,
+     "gf": 5,
+     "ga": 5,
      "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
+     "l10": "0-0-2",
+     "strk": "T2"
     },
     {
      "team": "London Jr Knights Green",
@@ -378,6 +378,21 @@
      "strk": "T1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97061",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 3,
+     "w": 0,
+     "l": 2,
+     "t": 1,
+     "pts": 1,
+     "gf": 5,
+     "ga": 13,
+     "diff": -8,
+     "l10": "0-2-1",
+     "strk": "T1"
+    },
+    {
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97287",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
@@ -391,21 +406,6 @@
      "diff": -5,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97061",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 2,
-     "w": 0,
-     "l": 2,
-     "t": 0,
-     "pts": 0,
-     "gf": 2,
-     "ga": 10,
-     "diff": -8,
-     "l10": "0-2",
-     "strk": "L2"
     }
    ]
   }
