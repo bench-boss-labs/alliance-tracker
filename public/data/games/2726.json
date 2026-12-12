@@ -1508,14 +1508,17 @@
   "start": "2026-12-12T15:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Strathroy Jr. Rockets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Gemini (Blue)",
   "code": "U15A-IL7",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239060
+  }
  },
  {
   "id": 2469096,

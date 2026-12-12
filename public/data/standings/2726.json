@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-12-08T20:28:42.468Z",
+ "updatedAt": "2026-12-12T22:37:09.502Z",
  "regular": [
   {
    "name": "",
@@ -241,16 +241,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97098",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 2,
+     "gp": 3,
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 2,
-     "gf": 5,
-     "ga": 7,
-     "diff": -2,
-     "l10": "1-1",
-     "strk": "W1"
+     "gf": 7,
+     "ga": 12,
+     "diff": -5,
+     "l10": "1-2",
+     "strk": "L1"
     },
     {
      "team": "Waterloo Wolves",
