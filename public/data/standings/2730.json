@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-07T01:15:50.572Z",
+ "updatedAt": "2026-12-12T20:35:46.264Z",
  "regular": [
   {
    "name": "",
@@ -378,6 +378,36 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97270",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
+     "team": "Lambeth Lancers",
+     "teamId": "odb-97283",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97278",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -423,39 +453,9 @@
      "strk": "-"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97270",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97271",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Lambeth Lancers",
-     "teamId": "odb-97283",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
      "gp": 0,
      "w": 0,
      "l": 0,
