@@ -1991,14 +1991,17 @@
   "start": "2026-12-12T12:00:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U10BE86",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-12/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3228767
+  }
  },
  {
   "id": 2379481,
@@ -2006,14 +2009,17 @@
   "start": "2026-12-12T13:00:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U10BE75",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-12/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3229667
+  }
  },
  {
   "id": 2408481,
