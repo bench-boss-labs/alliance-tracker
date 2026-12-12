@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-12T19:14:07.860Z",
+ "updatedAt": "2026-12-12T20:44:27.928Z",
  "regular": [
   {
    "name": "East Division",
@@ -134,16 +134,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97177",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 13,
+     "gp": 14,
      "w": 11,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 22,
-     "gf": 60,
-     "ga": 19,
-     "diff": 41,
-     "l10": "8-2",
-     "strk": "W2"
+     "gf": 61,
+     "ga": 23,
+     "diff": 38,
+     "l10": "7-3",
+     "strk": "L1"
     },
     {
      "team": "West London Hawks",

@@ -1514,14 +1514,17 @@
   "start": "2026-12-12T14:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 10,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U10C7",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3229735
+  }
  },
  {
   "id": 2468943,

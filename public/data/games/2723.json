@@ -1527,7 +1527,10 @@
   "code": "U14C3",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-12/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3229329
+  }
  },
  {
   "id": 2470086,

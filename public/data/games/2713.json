@@ -1241,14 +1241,17 @@
   "start": "2026-12-12T14:30:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U11P125",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-12/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3229613
+  }
  },
  {
   "id": 2373660,
