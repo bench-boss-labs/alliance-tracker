@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-12T20:35:46.264Z",
+ "updatedAt": "2026-12-12T22:17:25.024Z",
  "regular": [
   {
    "name": "",
@@ -253,6 +253,36 @@
    "name": "Tier 1 - BB",
    "rows": [
     {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97274",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 4,
+     "ga": 2,
+     "diff": 2,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97280",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 2,
+     "ga": 4,
+     "diff": -2,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97268",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -316,36 +346,6 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97276",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97274",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97280",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
      "gp": 0,
      "w": 0,
      "l": 0,

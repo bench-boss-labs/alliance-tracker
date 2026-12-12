@@ -2138,14 +2138,17 @@
   "start": "2026-12-12T14:45:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Clearwater (Red)",
   "code": "U16BB11",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3234575
+  }
  },
  {
   "id": 2471580,

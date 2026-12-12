@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-12T21:44:57.928Z",
+ "updatedAt": "2026-12-12T22:14:55.343Z",
  "regular": [
   {
    "name": "",
@@ -291,16 +291,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97047",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 1,
-     "w": 1,
+     "gp": 2,
+     "w": 2,
      "l": 0,
      "t": 0,
-     "pts": 2,
-     "gf": 5,
-     "ga": 2,
-     "diff": 3,
-     "l10": "1-0",
-     "strk": "W1"
+     "pts": 4,
+     "gf": 8,
+     "ga": 4,
+     "diff": 4,
+     "l10": "2-0",
+     "strk": "W2"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -336,16 +336,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97044",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
-     "gf": 2,
-     "ga": 4,
-     "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "gf": 4,
+     "ga": 7,
+     "diff": -3,
+     "l10": "0-2",
+     "strk": "L2"
     },
     {
      "team": "Mt. Brydges Cougars",
