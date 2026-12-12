@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-12T19:25:21.218Z",
+ "updatedAt": "2026-12-12T21:54:59.280Z",
  "regular": [
   {
    "name": "",
@@ -96,34 +96,34 @@
      "strk": "L2"
     },
     {
-     "team": "Sarnia-Lambton Jr Sting",
-     "teamId": "odb-96963",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 12,
-     "w": 5,
-     "l": 7,
-     "t": 0,
-     "pts": 10,
-     "gf": 37,
-     "ga": 37,
-     "diff": 0,
-     "l10": "3-7",
-     "strk": "W1"
-    },
-    {
      "team": "Brantford 99ers",
      "teamId": "odb-96957",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
-     "w": 3,
+     "gp": 15,
+     "w": 4,
      "l": 8,
      "t": 3,
-     "pts": 9,
-     "gf": 29,
-     "ga": 56,
-     "diff": -27,
-     "l10": "2-5-3",
-     "strk": "T1"
+     "pts": 11,
+     "gf": 33,
+     "ga": 59,
+     "diff": -26,
+     "l10": "3-4-3",
+     "strk": "W1"
+    },
+    {
+     "team": "Sarnia-Lambton Jr Sting",
+     "teamId": "odb-96963",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
+     "gp": 13,
+     "w": 5,
+     "l": 8,
+     "t": 0,
+     "pts": 10,
+     "gf": 40,
+     "ga": 41,
+     "diff": -1,
+     "l10": "2-8",
+     "strk": "L1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
