@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-12-12T19:24:51.431Z",
+ "updatedAt": "2026-12-12T20:25:23.944Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
    "name": "Tier 1 - BB",
    "rows": [
     {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97192",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 1,
+     "diff": 4,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97204",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -253,24 +268,24 @@
      "strk": "L1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97205",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 1,
+     "ga": 5,
+     "diff": -4,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97190",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Kitchener Jr Rangers",
-     "teamId": "odb-97192",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
      "gp": 0,
      "w": 0,
      "l": 0,
@@ -301,21 +316,6 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97196",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97205",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
      "gp": 0,
      "w": 0,
      "l": 0,
