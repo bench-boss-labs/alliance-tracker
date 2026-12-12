@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-12-12T20:25:23.944Z",
+ "updatedAt": "2026-12-12T22:25:38.242Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
    "name": "Tier 1 - BB",
    "rows": [
     {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97196",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 0,
+     "diff": 5,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97192",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -301,31 +316,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97194",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 0,
      "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97196",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "ga": 5,
+     "diff": -5,
+     "l10": "0-1",
+     "strk": "L1"
     }
    ]
   },

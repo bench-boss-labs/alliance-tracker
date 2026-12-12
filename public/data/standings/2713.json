@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-12T20:44:58.249Z",
+ "updatedAt": "2026-12-12T22:24:48.339Z",
  "regular": [
   {
    "name": "East Division",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96952",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 15,
-     "w": 11,
+     "gp": 16,
+     "w": 12,
      "l": 3,
      "t": 1,
-     "pts": 23,
-     "gf": 64,
-     "ga": 41,
-     "diff": 23,
+     "pts": 25,
+     "gf": 70,
+     "ga": 42,
+     "diff": 28,
      "l10": "7-2-1",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Huron-Perth Lakers",
@@ -39,16 +39,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96955",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 12,
+     "gp": 13,
      "w": 6,
-     "l": 6,
+     "l": 7,
      "t": 0,
      "pts": 12,
-     "gf": 47,
-     "ga": 37,
-     "diff": 10,
+     "gf": 48,
+     "ga": 43,
+     "diff": 5,
      "l10": "5-5",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
