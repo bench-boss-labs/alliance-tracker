@@ -2144,14 +2144,17 @@
   "start": "2026-12-12T13:00:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sports Park (1)",
   "code": "U12B7",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233510
+  }
  },
  {
   "id": 2471154,

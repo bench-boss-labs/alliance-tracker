@@ -1205,14 +1205,17 @@
   "start": "2026-12-12T13:20:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Nichols (C)",
   "code": "U11P82",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3229611
+  }
  },
  {
   "id": 2373717,
