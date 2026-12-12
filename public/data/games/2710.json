@@ -1229,14 +1229,17 @@
   "start": "2026-12-12T16:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U10P79",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-12/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3230375
+  }
  },
  {
   "id": 2373884,
