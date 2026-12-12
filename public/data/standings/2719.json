@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-12T19:54:56.003Z",
+ "updatedAt": "2026-12-12T23:35:12.344Z",
  "regular": [
   {
    "name": "",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96975",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 15,
-     "w": 7,
+     "gp": 16,
+     "w": 8,
      "l": 4,
      "t": 4,
-     "pts": 18,
-     "gf": 42,
-     "ga": 36,
-     "diff": 6,
+     "pts": 20,
+     "gf": 46,
+     "ga": 37,
+     "diff": 9,
      "l10": "4-4-2",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96971",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "pts": 3,
-     "gf": 23,
-     "ga": 83,
-     "diff": -60,
-     "l10": "1-8-1",
-     "strk": "L4"
+     "gf": 24,
+     "ga": 87,
+     "diff": -63,
+     "l10": "0-9-1",
+     "strk": "L5"
     }
    ]
   }
