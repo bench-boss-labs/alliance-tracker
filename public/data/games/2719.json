@@ -1721,14 +1721,17 @@
   "start": "2026-12-13T16:45:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U13P39",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-13/16:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231729
+  }
  },
  {
   "id": 2374623,

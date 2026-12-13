@@ -1628,14 +1628,17 @@
   "start": "2026-12-13T16:15:00-05:00",
   "away": "Stratford Warriors",
   "home": "GLHA Jr Mustangs Purple",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Medway (Medway)",
   "code": "U12A-IL6",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239531
+  }
  },
  {
   "id": 2469264,
@@ -1643,14 +1646,17 @@
   "start": "2026-12-13T16:45:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U12C1",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-13/16:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232023
+  }
  },
  {
   "id": 2470013,

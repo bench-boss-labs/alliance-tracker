@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-13T02:53:55.136Z",
+ "updatedAt": "2026-12-13T22:51:23.911Z",
  "regular": [
   {
    "name": "",
@@ -381,16 +381,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97238",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
-     "w": 1,
+     "gp": 2,
+     "w": 2,
      "l": 0,
      "t": 0,
-     "pts": 2,
-     "gf": 3,
-     "ga": 1,
-     "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "pts": 4,
+     "gf": 7,
+     "ga": 2,
+     "diff": 5,
+     "l10": "2-0",
+     "strk": "W2"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -438,24 +438,24 @@
      "strk": "L1"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97237",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "London Bandits",
      "teamId": "odb-97241",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 1,
+     "ga": 4,
+     "diff": -3,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97237",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
      "gp": 0,
      "w": 0,
      "l": 0,
