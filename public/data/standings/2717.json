@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-13T22:50:13.825Z",
+ "updatedAt": "2026-12-13T23:51:48.078Z",
  "regular": [
   {
    "name": "",
@@ -303,6 +303,21 @@
    "name": "Constellation",
    "rows": [
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97051",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 3,
+     "w": 1,
+     "l": 0,
+     "t": 2,
+     "pts": 4,
+     "gf": 9,
+     "ga": 8,
+     "diff": 1,
+     "l10": "1-0-2",
+     "strk": "W1"
+    },
+    {
      "team": "London Jr Knights Green",
      "teamId": "odb-97056",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
@@ -351,31 +366,16 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97055",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 2,
+     "gp": 3,
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 2,
-     "gf": 4,
-     "ga": 3,
-     "diff": 1,
-     "l10": "1-1",
-     "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97051",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 2,
-     "w": 0,
-     "l": 0,
-     "t": 2,
-     "pts": 2,
-     "gf": 5,
-     "ga": 5,
+     "gf": 7,
+     "ga": 7,
      "diff": 0,
-     "l10": "0-0-2",
-     "strk": "T2"
+     "l10": "1-2",
+     "strk": "L2"
     },
     {
      "team": "Woodstock Jr Navy Vets",

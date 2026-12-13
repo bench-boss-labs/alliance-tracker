@@ -1995,6 +1995,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470988,
+  "divisionId": 2715,
+  "start": "2027-01-03T15:45:00-05:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Stronach (B)",
+  "code": "U11BB40",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470985,
   "divisionId": 2715,
   "start": "2027-01-09T13:15:00-05:00",
@@ -2672,7 +2687,7 @@
  {
   "id": 2471058,
   "divisionId": 2715,
-  "start": "2027-02-10T19:30:00-05:00",
+  "start": "2027-02-10T18:30:00-05:00",
   "away": "London Bandits",
   "home": "West London Hawks",
   "awayScore": null,
@@ -2700,6 +2715,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471033,
+  "divisionId": 2715,
+  "start": "2027-02-13T12:00:00-05:00",
+  "away": "Burlington Raiders",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U11B26",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471048,
   "divisionId": 2715,
   "start": "2027-02-13T12:30:00-05:00",
@@ -2710,21 +2740,6 @@
   "status": "scheduled",
   "venue": "Argyle (B)",
   "code": "U11B17",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471033,
-  "divisionId": 2715,
-  "start": "2027-02-13T12:30:00-05:00",
-  "away": "Burlington Raiders",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U11B26",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2777,7 +2792,7 @@
  {
   "id": 2471057,
   "divisionId": 2715,
-  "start": "2027-02-13T15:15:00-05:00",
+  "start": "2027-02-13T15:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "West London Hawks",
   "awayScore": null,
@@ -2845,21 +2860,6 @@
   "status": "scheduled",
   "venue": "Mountainside",
   "code": "U11B53",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2470988,
-  "divisionId": 2715,
-  "start": "2027-02-14T15:30:00-05:00",
-  "away": "Kitchener Jr Rangers",
-  "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Carling (B)",
-  "code": "U11BB40",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

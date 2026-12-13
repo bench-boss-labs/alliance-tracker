@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-13T00:12:20.552Z",
+ "updatedAt": "2026-12-13T23:57:10.097Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 24,
-     "w": 21,
+     "gp": 25,
+     "w": 22,
      "l": 3,
      "t": 0,
-     "pts": 42,
-     "gf": 123,
+     "pts": 44,
+     "gf": 126,
      "ga": 39,
-     "diff": 84,
+     "diff": 87,
      "l10": "8-2-0",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "London Jr Knights",
@@ -39,16 +39,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-97019",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 20,
+     "gp": 21,
      "w": 12,
-     "l": 7,
+     "l": 8,
      "t": 0,
      "pts": 25,
      "gf": 91,
-     "ga": 74,
-     "diff": 17,
+     "ga": 77,
+     "diff": 14,
      "l10": "6-4-0",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Waterloo Wolves",

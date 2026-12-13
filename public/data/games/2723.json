@@ -1628,14 +1628,17 @@
   "start": "2026-12-13T17:15:00-05:00",
   "away": "Brantford 99ers",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U14C14",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232007
+  }
  },
  {
   "id": 2469819,
@@ -1643,14 +1646,17 @@
   "start": "2026-12-13T17:30:00-05:00",
   "away": "Delhi-Norwich 59ers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U14A2",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-13/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3235485
+  }
  },
  {
   "id": 2469826,

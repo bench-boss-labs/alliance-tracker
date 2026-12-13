@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-13T20:15:07.534Z",
+ "updatedAt": "2026-12-13T23:53:42.925Z",
  "regular": [
   {
    "name": "",
@@ -84,16 +84,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96984",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 15,
-     "w": 8,
+     "gp": 16,
+     "w": 9,
      "l": 6,
      "t": 1,
-     "pts": 17,
-     "gf": 52,
-     "ga": 35,
-     "diff": 17,
+     "pts": 19,
+     "gf": 55,
+     "ga": 37,
+     "diff": 18,
      "l10": "6-4",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "London Jr Knights",
@@ -129,16 +129,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96981",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
+     "gp": 18,
      "w": 3,
-     "l": 12,
+     "l": 13,
      "t": 2,
      "pts": 8,
-     "gf": 25,
-     "ga": 78,
-     "diff": -53,
+     "gf": 27,
+     "ga": 81,
+     "diff": -54,
      "l10": "1-7-2",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",

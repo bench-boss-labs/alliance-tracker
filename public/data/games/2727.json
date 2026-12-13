@@ -2033,13 +2033,13 @@
  {
   "id": 2471292,
   "divisionId": 2727,
-  "start": "2027-01-10T19:00:00-05:00",
+  "start": "2027-01-10T17:00:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "North London Nationals",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Medway",
+  "venue": "Stronach (B)",
   "code": "U15BB40",
   "liveBarn": null,
   "type": "regular",
@@ -2286,6 +2286,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471293,
+  "divisionId": 2727,
+  "start": "2027-01-24T17:00:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Stronach (B)",
+  "code": "U15BB39",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471455,
   "divisionId": 2727,
   "start": "2027-01-24T18:30:00-05:00",
@@ -2296,21 +2311,6 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U15B4",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471293,
-  "divisionId": 2727,
-  "start": "2027-01-24T19:15:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Medway",
-  "code": "U15BB39",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2661,6 +2661,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471319,
+  "divisionId": 2727,
+  "start": "2027-02-13T12:30:00-05:00",
+  "away": "Brantford 99ers",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (B)",
+  "code": "U15BB56",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471469,
   "divisionId": 2727,
   "start": "2027-02-13T14:30:00-05:00",
@@ -2671,21 +2686,6 @@
   "status": "scheduled",
   "venue": "Argyle (B)",
   "code": "U15B61",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471319,
-  "divisionId": 2727,
-  "start": "2027-02-13T14:30:00-05:00",
-  "away": "Brantford 99ers",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U15BB56",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
