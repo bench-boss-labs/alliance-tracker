@@ -2234,14 +2234,17 @@
   "start": "2026-12-13T13:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U12B47",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233514
+  }
  },
  {
   "id": 2471065,
@@ -2249,14 +2252,17 @@
   "start": "2026-12-13T14:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Burlington Bulldogs Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U12BB48",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-13/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233515
+  }
  },
  {
   "id": 2471104,

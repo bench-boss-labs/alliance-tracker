@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-13T19:38:04.085Z",
+ "updatedAt": "2026-12-13T20:26:24.832Z",
  "regular": [
   {
    "name": "",
@@ -298,6 +298,21 @@
      "strk": "W1"
     },
     {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97217",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 3,
+     "ga": 2,
+     "diff": 1,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "North London Nationals",
      "teamId": "odb-97212",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
@@ -331,31 +346,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97216",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
-     "gf": 1,
-     "ga": 6,
-     "diff": -5,
-     "l10": "0-1",
-     "strk": "L1"
-    },
-    {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97217",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "gf": 3,
+     "ga": 9,
+     "diff": -6,
+     "l10": "0-2",
+     "strk": "L2"
     },
     {
      "team": "West London Hawks",
@@ -381,16 +381,16 @@
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97432",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
      "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 3,
-     "ga": 0,
+     "t": 1,
+     "pts": 3,
+     "gf": 4,
+     "ga": 1,
      "diff": 3,
-     "l10": "1-0",
-     "strk": "W1"
+     "l10": "1-0-1",
+     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -406,6 +406,21 @@
      "diff": 1,
      "l10": "1-0",
      "strk": "W1"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-98138",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 1,
+     "ga": 1,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
     },
     {
      "team": "Oakridge Aeros",
@@ -456,21 +471,6 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97210",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-98138",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
      "gp": 0,
      "w": 0,
      "l": 0,
