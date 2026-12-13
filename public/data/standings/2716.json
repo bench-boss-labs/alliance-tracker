@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-13T02:50:04.812Z",
+ "updatedAt": "2026-12-13T18:46:59.302Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96960",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 16,
-     "w": 11,
+     "gp": 17,
+     "w": 12,
      "l": 1,
      "t": 4,
-     "pts": 26,
-     "gf": 79,
-     "ga": 30,
-     "diff": 49,
+     "pts": 28,
+     "gf": 87,
+     "ga": 31,
+     "diff": 56,
      "l10": "7-1-2",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "London Jr Knights",
@@ -99,16 +99,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96957",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
+     "gp": 16,
      "w": 4,
-     "l": 8,
+     "l": 9,
      "t": 3,
      "pts": 11,
-     "gf": 33,
-     "ga": 59,
-     "diff": -26,
+     "gf": 34,
+     "ga": 67,
+     "diff": -33,
      "l10": "3-4-3",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
