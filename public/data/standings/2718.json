@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-13T00:07:23.257Z",
+ "updatedAt": "2026-12-13T02:51:15.083Z",
  "regular": [
   {
    "name": "",
@@ -268,6 +268,21 @@
      "strk": "W1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97206",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 6,
+     "ga": 1,
+     "diff": 5,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "London Bandits",
      "teamId": "odb-97211",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
@@ -298,34 +313,19 @@
      "strk": "T1"
     },
     {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97206",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "Burlington Raiders",
      "teamId": "odb-97216",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "gf": 1,
+     "ga": 6,
+     "diff": -5,
+     "l10": "0-1",
+     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",

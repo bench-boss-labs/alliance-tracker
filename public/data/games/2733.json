@@ -2048,14 +2048,17 @@
   "start": "2026-12-12T19:00:00-05:00",
   "away": "Burlington Bulldogs White",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U18BR236",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-12/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3230400
+  }
  },
  {
   "id": 2379156,
@@ -2063,14 +2066,17 @@
   "start": "2026-12-12T19:30:00-05:00",
   "away": "Waterloo Wolves White",
   "home": "Lambeth Lancers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Lambeth (Lambeth)",
   "code": "U18BR226",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3230401
+  }
  },
  {
   "id": 2379057,
@@ -2078,14 +2084,17 @@
   "start": "2026-12-12T19:45:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR224",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-12/19:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3230402
+  }
  },
  {
   "id": 2379272,

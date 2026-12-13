@@ -1574,14 +1574,17 @@
   "start": "2026-12-12T18:45:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sportsworld (Prac)",
   "code": "U12C11",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2026-12-12/18:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230398
+  }
  },
  {
   "id": 2469355,
@@ -1589,14 +1592,17 @@
   "start": "2026-12-12T19:30:00-05:00",
   "away": "London Jr Knights White",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rotary Complex (Rink A)",
   "code": "U12A36",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230399
+  }
  },
  {
   "id": 2469339,

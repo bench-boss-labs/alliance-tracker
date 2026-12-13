@@ -1385,14 +1385,17 @@
   "start": "2026-12-12T17:15:00-05:00",
   "away": "Cambridge Hawks",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U18S33",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-12/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230405
+  }
  },
  {
   "id": 2375956,
@@ -1400,14 +1403,17 @@
   "start": "2026-12-12T19:30:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U18S42",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230406
+  }
  },
  {
   "id": 2376038,
@@ -1415,14 +1421,17 @@
   "start": "2026-12-12T19:45:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U18S31",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230407
+  }
  },
  {
   "id": 2376032,

@@ -1589,14 +1589,17 @@
   "start": "2026-12-12T18:00:00-05:00",
   "away": "London Jr Knights",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U15P117",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-12/18:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3230368
+  }
  },
  {
   "id": 2374948,
@@ -1604,14 +1607,17 @@
   "start": "2026-12-12T19:00:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Nature Fresh RC (Highbury Canco)",
   "code": "U15P19",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4524/2026-12-12/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3230369
+  }
  },
  {
   "id": 2374969,

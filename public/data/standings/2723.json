@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-12T21:47:07.937Z",
+ "updatedAt": "2026-12-13T02:53:15.285Z",
  "regular": [
   {
    "name": "",
@@ -211,15 +211,30 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97083",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
-     "w": 1,
+     "gp": 2,
+     "w": 2,
      "l": 0,
      "t": 0,
+     "pts": 4,
+     "gf": 9,
+     "ga": 3,
+     "diff": 6,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97300",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
      "pts": 2,
-     "gf": 3,
-     "ga": 2,
-     "diff": 1,
-     "l10": "1-0",
+     "gf": 9,
+     "ga": 5,
+     "diff": 4,
+     "l10": "1-1",
      "strk": "W1"
     },
     {
@@ -253,34 +268,19 @@
      "strk": "T1"
     },
     {
-     "team": "Kitchener Jr Rangers Blue",
-     "teamId": "odb-97300",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "team": "Burlington Raiders",
+     "teamId": "odb-97089",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
      "gp": 1,
      "w": 0,
      "l": 1,
      "t": 0,
      "pts": 0,
      "gf": 2,
-     "ga": 3,
-     "diff": -1,
+     "ga": 7,
+     "diff": -5,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Burlington Raiders",
-     "teamId": "odb-97089",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   },

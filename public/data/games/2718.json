@@ -2198,14 +2198,17 @@
   "start": "2026-12-12T18:30:00-05:00",
   "away": "Burlington Raiders",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U12B34",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-12/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233512
+  }
  },
  {
   "id": 2471146,

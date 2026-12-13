@@ -2156,14 +2156,17 @@
   "start": "2026-12-12T19:00:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U16B25",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-12/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233537
+  }
  },
  {
   "id": 2471557,
@@ -2171,14 +2174,17 @@
   "start": "2026-12-12T19:30:00-05:00",
   "away": "West London Hawks",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U16B44",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-12/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233538
+  }
  },
  {
   "id": 2471561,

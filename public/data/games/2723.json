@@ -1556,14 +1556,17 @@
   "start": "2026-12-12T18:10:00-05:00",
   "away": "London Jr Knights White",
   "home": "GLHA Jr Mustangs Grey",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nichols (B)",
   "code": "U14A-IL2",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239059
+  }
  },
  {
   "id": 2469813,
@@ -1571,14 +1574,17 @@
   "start": "2026-12-12T19:15:00-05:00",
   "away": "Burlington Raiders",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U14A1",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-12/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230363
+  }
  },
  {
   "id": 2469697,

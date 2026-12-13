@@ -1559,14 +1559,17 @@
   "start": "2026-12-12T17:30:00-05:00",
   "away": "New Hamburg Huskies",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U15A2",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-12/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3235995
+  }
  },
  {
   "id": 2470037,
@@ -1574,14 +1577,17 @@
   "start": "2026-12-12T17:50:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Ausable Valley Coyotes",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Komoka CW&RC (2 - Coors)",
   "code": "U15A-IL1",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2946/2026-12-12/17:50",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239061
+  }
  },
  {
   "id": 2469081,
@@ -1589,14 +1595,17 @@
   "start": "2026-12-12T19:20:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Nichols (C)",
   "code": "U15C34",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232078
+  }
  },
  {
   "id": 2469983,

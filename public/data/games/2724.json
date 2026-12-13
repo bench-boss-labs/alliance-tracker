@@ -2198,14 +2198,17 @@
   "start": "2026-12-12T18:15:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rotary Complex (Rink B)",
   "code": "U14BB42",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233029
+  }
  },
  {
   "id": 2471186,
