@@ -1622,14 +1622,17 @@
   "start": "2026-12-13T14:30:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 0,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U10C52",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-12-13/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3231756
+  }
  },
  {
   "id": 2468973,

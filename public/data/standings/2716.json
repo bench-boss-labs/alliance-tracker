@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-13T18:46:59.302Z",
+ "updatedAt": "2026-12-13T21:11:00.804Z",
  "regular": [
   {
    "name": "",
@@ -96,6 +96,21 @@
      "strk": "L1"
     },
     {
+     "team": "Sarnia-Lambton Jr Sting",
+     "teamId": "odb-96963",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
+     "gp": 14,
+     "w": 6,
+     "l": 8,
+     "t": 0,
+     "pts": 12,
+     "gf": 44,
+     "ga": 43,
+     "diff": 1,
+     "l10": "3-7",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-96957",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -111,34 +126,19 @@
      "strk": "L1"
     },
     {
-     "team": "Sarnia-Lambton Jr Sting",
-     "teamId": "odb-96963",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 13,
-     "w": 5,
-     "l": 8,
-     "t": 0,
-     "pts": 10,
-     "gf": 40,
-     "ga": 41,
-     "diff": -1,
-     "l10": "2-8",
-     "strk": "L1"
-    },
-    {
      "team": "Sault Major Jr Greyhounds",
      "teamId": "odb-96968",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100559.png",
-     "gp": 8,
+     "gp": 9,
      "w": 3,
-     "l": 5,
+     "l": 6,
      "t": 0,
      "pts": 6,
-     "gf": 23,
-     "ga": 28,
-     "diff": -5,
-     "l10": "3-5",
-     "strk": "L1"
+     "gf": 25,
+     "ga": 32,
+     "diff": -7,
+     "l10": "3-6",
+     "strk": "L2"
     },
     {
      "team": "Sun County Panthers",
