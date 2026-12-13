@@ -1649,14 +1649,17 @@
   "start": "2026-12-13T16:00:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Pat Stapleton Arena (Pat Stapleton Arena)",
   "code": "U15C49",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4699/2026-12-13/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232079
+  }
  },
  {
   "id": 2470003,
@@ -1664,14 +1667,17 @@
   "start": "2026-12-13T17:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "South Oxford Storm",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Tillsonburg (Memorial)",
   "code": "U15A-IL-14",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5360/2026-12-13/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3242107
+  }
  },
  {
   "id": 2469083,

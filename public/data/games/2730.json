@@ -2228,14 +2228,17 @@
   "start": "2026-12-13T16:30:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Burlington Bulldogs Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Appleby (2)",
   "code": "U16BB28",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-13/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233539
+  }
  },
  {
   "id": 2471523,

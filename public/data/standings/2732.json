@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-13T02:57:37.867Z",
+ "updatedAt": "2026-12-13T23:43:40.368Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97116",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 17,
-     "w": 10,
+     "gp": 18,
+     "w": 11,
      "l": 6,
      "t": 1,
-     "pts": 21,
-     "gf": 62,
-     "ga": 43,
-     "diff": 19,
+     "pts": 23,
+     "gf": 67,
+     "ga": 44,
+     "diff": 23,
      "l10": "7-2-1",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -114,16 +114,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97112",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
+     "gp": 16,
      "w": 5,
-     "l": 8,
+     "l": 9,
      "t": 2,
      "pts": 12,
-     "gf": 31,
-     "ga": 39,
-     "diff": -8,
+     "gf": 32,
+     "ga": 44,
+     "diff": -12,
      "l10": "3-6-1",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Mt. Brydges Cougars",

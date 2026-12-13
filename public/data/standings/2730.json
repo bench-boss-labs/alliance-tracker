@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-13T22:12:51.120Z",
+ "updatedAt": "2026-12-13T23:43:10.688Z",
  "regular": [
   {
    "name": "",
@@ -283,6 +283,36 @@
      "strk": "T1"
     },
     {
+     "team": "Burlington Bulldogs Gold",
+     "teamId": "odb-97434",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97276",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
+    },
+    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97280",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -313,39 +343,9 @@
      "strk": "-"
     },
     {
-     "team": "Burlington Bulldogs Gold",
-     "teamId": "odb-97434",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "North London Nationals",
      "teamId": "odb-97273",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Oakridge Aeros",
-     "teamId": "odb-97276",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
      "gp": 0,
      "w": 0,
      "l": 0,
