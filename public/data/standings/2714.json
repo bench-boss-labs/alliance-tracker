@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-13T18:46:09.870Z",
+ "updatedAt": "2026-12-13T19:06:44.938Z",
  "regular": [
   {
    "name": "",
@@ -196,16 +196,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97045",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 4,
-     "w": 3,
+     "gp": 5,
+     "w": 4,
      "l": 0,
      "t": 1,
-     "pts": 7,
-     "gf": 15,
-     "ga": 8,
-     "diff": 7,
-     "l10": "3-0-1",
-     "strk": "W3"
+     "pts": 9,
+     "gf": 18,
+     "ga": 9,
+     "diff": 9,
+     "l10": "4-0-1",
+     "strk": "W4"
     },
     {
      "team": "Stratford Warriors",

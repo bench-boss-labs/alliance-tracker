@@ -1388,14 +1388,17 @@
   "start": "2026-12-13T12:45:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Sault Major Jr Greyhounds",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Clearwater (Red)",
   "code": "U12P65",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3230382
+  }
  },
  {
   "id": 2374288,
