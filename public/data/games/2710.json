@@ -1262,14 +1262,17 @@
   "start": "2026-12-13T12:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Rec Complex (Rec Complex)",
   "code": "U10P63",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-12-13/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231207
+  }
  },
  {
   "id": 2373951,

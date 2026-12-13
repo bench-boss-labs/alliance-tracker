@@ -1433,14 +1433,17 @@
   "start": "2026-12-13T12:00:00-05:00",
   "away": "Ausable Valley Coyotes",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Clearwater (Blue)",
   "code": "U11A13",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3235495
+  }
  },
  {
   "id": 2468874,
@@ -1448,14 +1451,17 @@
   "start": "2026-12-13T12:15:00-05:00",
   "away": "London Jr Knights White",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U11C47",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3233062
+  }
  },
  {
   "id": 2469906,
