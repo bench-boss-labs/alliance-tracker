@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-13T21:21:40.500Z",
+ "updatedAt": "2026-12-13T22:42:08.985Z",
  "regular": [
   {
    "name": "",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96999",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 17,
-     "w": 7,
+     "gp": 18,
+     "w": 8,
      "l": 8,
      "t": 2,
-     "pts": 16,
-     "gf": 52,
+     "pts": 18,
+     "gf": 55,
      "ga": 42,
-     "diff": 10,
-     "l10": "3-5-2",
-     "strk": "W1"
+     "diff": 13,
+     "l10": "4-5-1",
+     "strk": "W2"
     },
     {
      "team": "Sun County Panthers",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96994",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 16,
+     "gp": 17,
      "w": 3,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "pts": 7,
      "gf": 24,
-     "ga": 85,
-     "diff": -61,
+     "ga": 88,
+     "diff": -64,
      "l10": "2-8",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Waterloo Wolves",

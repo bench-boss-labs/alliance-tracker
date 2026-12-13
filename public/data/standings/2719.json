@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-13T17:47:15.648Z",
+ "updatedAt": "2026-12-13T22:41:19.173Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W16"
     },
     {
+     "team": "Sun County Panthers",
+     "teamId": "odb-96977",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
+     "gp": 19,
+     "w": 13,
+     "l": 4,
+     "t": 2,
+     "pts": 28,
+     "gf": 88,
+     "ga": 46,
+     "diff": 42,
+     "l10": "7-3",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-96969",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -34,21 +49,6 @@
      "diff": 25,
      "l10": "6-2-2",
      "strk": "W3"
-    },
-    {
-     "team": "Sun County Panthers",
-     "teamId": "odb-96977",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 18,
-     "w": 12,
-     "l": 4,
-     "t": 2,
-     "pts": 26,
-     "gf": 82,
-     "ga": 44,
-     "diff": 38,
-     "l10": "7-3",
-     "strk": "L1"
     },
     {
      "team": "London Jr Knights",
@@ -114,16 +114,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96978",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
-     "l": 7,
+     "l": 8,
      "t": 1,
      "pts": 11,
-     "gf": 28,
-     "ga": 50,
-     "diff": -22,
-     "l10": "5-5",
-     "strk": "W2"
+     "gf": 30,
+     "ga": 56,
+     "diff": -26,
+     "l10": "4-6",
+     "strk": "L1"
     },
     {
      "team": "Elgin-Middlesex Canucks",

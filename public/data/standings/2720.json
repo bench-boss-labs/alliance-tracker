@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-13T22:10:31.270Z",
+ "updatedAt": "2026-12-13T22:41:39.564Z",
  "regular": [
   {
    "name": "",
@@ -321,16 +321,31 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97068",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 2,
+     "gp": 3,
      "w": 1,
      "l": 0,
+     "t": 2,
+     "pts": 4,
+     "gf": 7,
+     "ga": 6,
+     "diff": 1,
+     "l10": "1-0-2",
+     "strk": "T1"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97064",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 3,
+     "w": 1,
+     "l": 1,
      "t": 1,
      "pts": 3,
-     "gf": 4,
-     "ga": 3,
-     "diff": 1,
-     "l10": "1-0-1",
-     "strk": "W1"
+     "gf": 10,
+     "ga": 10,
+     "diff": 0,
+     "l10": "1-1-1",
+     "strk": "T1"
     },
     {
      "team": "Stratford Warriors",
@@ -345,21 +360,6 @@
      "ga": 4,
      "diff": 3,
      "l10": "1-0",
-     "strk": "W1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97064",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 7,
-     "diff": 0,
-     "l10": "1-1",
      "strk": "W1"
     },
     {

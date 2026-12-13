@@ -1640,14 +1640,17 @@
   "start": "2026-12-13T16:30:00-05:00",
   "away": "London Jr Knights White",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U10C56",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-13/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3231757
+  }
  },
  {
   "id": 2470061,

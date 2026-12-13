@@ -1772,14 +1772,17 @@
   "start": "2026-12-13T16:00:00-05:00",
   "away": "Stratford Warriors",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U16S169",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3231813
+  }
  },
  {
   "id": 2375829,
