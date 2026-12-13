@@ -1406,14 +1406,17 @@
   "start": "2026-12-13T15:15:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12P116",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-13/15:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231856
+  }
  },
  {
   "id": 2374345,
@@ -1421,14 +1424,17 @@
   "start": "2026-12-13T15:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 4,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U12P24",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231857
+  }
  },
  {
   "id": 2374356,
