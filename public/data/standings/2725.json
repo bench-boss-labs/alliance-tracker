@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-13T02:54:24.793Z",
+ "updatedAt": "2026-12-13T21:21:40.500Z",
  "regular": [
   {
    "name": "",
@@ -159,31 +159,31 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97002",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
      "l": 13,
-     "t": 0,
-     "pts": 4,
-     "gf": 21,
-     "ga": 52,
+     "t": 1,
+     "pts": 5,
+     "gf": 22,
+     "ga": 53,
      "diff": -31,
-     "l10": "1-9",
-     "strk": "L6"
+     "l10": "1-8-1",
+     "strk": "T1"
     },
     {
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97003",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 20,
+     "gp": 21,
      "w": 0,
      "l": 18,
-     "t": 2,
-     "pts": 2,
-     "gf": 18,
-     "ga": 90,
+     "t": 3,
+     "pts": 3,
+     "gf": 19,
+     "ga": 91,
      "diff": -72,
-     "l10": "0-9-1",
-     "strk": "L1"
+     "l10": "0-8-2",
+     "strk": "T1"
     }
    ]
   }
