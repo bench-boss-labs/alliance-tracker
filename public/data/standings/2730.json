@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-13T03:42:32.886Z",
+ "updatedAt": "2026-12-13T22:12:51.120Z",
  "regular": [
   {
    "name": "",
@@ -256,16 +256,31 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97274",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
      "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 2,
+     "t": 1,
+     "pts": 3,
+     "gf": 5,
+     "ga": 3,
      "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "l10": "1-0-1",
+     "strk": "T1"
+    },
+    {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-98141",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 1,
+     "ga": 1,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -301,21 +316,6 @@
      "team": "Burlington Bulldogs Gold",
      "teamId": "odb-97434",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-98141",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
      "gp": 0,
      "w": 0,
      "l": 0,

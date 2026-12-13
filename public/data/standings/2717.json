@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-13T02:50:35.081Z",
+ "updatedAt": "2026-12-13T22:09:51.426Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
      "strk": "L1"
     },
     {
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97298",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 4,
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "pts": 4,
+     "gf": 5,
+     "ga": 12,
+     "diff": -7,
+     "l10": "2-2",
+     "strk": "W1"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97052",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -241,16 +256,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97057",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 2,
      "gf": 5,
-     "ga": 3,
-     "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "ga": 4,
+     "diff": 1,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -266,21 +281,6 @@
      "diff": -4,
      "l10": "1-1",
      "strk": "W1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Blue",
-     "teamId": "odb-97298",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 3,
-     "w": 1,
-     "l": 2,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 12,
-     "diff": -8,
-     "l10": "1-2",
-     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",
