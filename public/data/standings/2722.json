@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-13T00:08:54.849Z",
+ "updatedAt": "2026-12-13T20:15:07.534Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96987",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 17,
-     "w": 9,
+     "gp": 18,
+     "w": 10,
      "l": 8,
      "t": 0,
-     "pts": 18,
-     "gf": 57,
+     "pts": 20,
+     "gf": 62,
      "ga": 41,
-     "diff": 16,
-     "l10": "5-5",
-     "strk": "L1"
+     "diff": 21,
+     "l10": "6-4",
+     "strk": "W1"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96982",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 18,
+     "gp": 19,
      "w": 3,
-     "l": 14,
+     "l": 15,
      "t": 1,
      "pts": 7,
      "gf": 21,
-     "ga": 93,
-     "diff": -72,
+     "ga": 98,
+     "diff": -77,
      "l10": "1-8-1",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Sault Major Jr Greyhounds",

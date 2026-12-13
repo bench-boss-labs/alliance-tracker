@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-12-13T19:48:33.603Z",
+ "updatedAt": "2026-12-13T20:13:37.796Z",
  "regular": [
   {
    "name": "",
@@ -268,19 +268,34 @@
      "strk": "W1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97190",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 4,
+     "ga": 2,
+     "diff": 2,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97198",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
-     "gf": 1,
-     "ga": 3,
-     "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "gf": 3,
+     "ga": 7,
+     "diff": -4,
+     "l10": "0-2",
+     "strk": "L2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -296,21 +311,6 @@
      "diff": -4,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97190",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     },
     {
      "team": "North London Nationals",

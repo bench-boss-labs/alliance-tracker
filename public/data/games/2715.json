@@ -1694,14 +1694,17 @@
   "start": "2026-12-13T14:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Mountainside (Mountainside)",
   "code": "U11BB53",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4336/2026-12-13/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233499
+  }
  },
  {
   "id": 2471039,

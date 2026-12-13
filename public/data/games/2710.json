@@ -1301,14 +1301,17 @@
   "start": "2026-12-13T13:30:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U10P86",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-13/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231957
+  }
  },
  {
   "id": 2374012,
