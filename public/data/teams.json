@@ -248,20 +248,20 @@
   "logo": "logos/49dba036a6a8.png"
  },
  {
-  "id": "2712:kitchener-jr-rangers",
-  "name": "Kitchener Jr Rangers",
-  "divisionId": 2712,
-  "division": "U10 BB",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
- },
- {
   "id": "2712:brantford-99ers",
   "name": "Brantford 99ers",
   "divisionId": 2712,
   "division": "U10 BB",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
+ },
+ {
+  "id": "2712:kitchener-jr-rangers",
+  "name": "Kitchener Jr Rangers",
+  "divisionId": 2712,
+  "division": "U10 BB",
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
  },
  {
   "id": "2712:waterloo-wolves",
@@ -1672,6 +1672,14 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
+  "id": "2722:brantford-99ers",
+  "name": "Brantford 99ers",
+  "divisionId": 2722,
+  "division": "U14 AAA",
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
+ },
+ {
   "id": "2722:cambridge-hawks",
   "name": "Cambridge Hawks",
   "divisionId": 2722,
@@ -1686,14 +1694,6 @@
   "division": "U14 AAA",
   "association": null,
   "logo": "logos/91cb455aba29.png"
- },
- {
-  "id": "2722:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2722,
-  "division": "U14 AAA",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2722:chatham-kent-cyclones",
@@ -2048,20 +2048,20 @@
   "logo": "logos/e85b73e63ae2.png"
  },
  {
-  "id": "2725:london-jr-knights",
-  "name": "London Jr Knights",
-  "divisionId": 2725,
-  "division": "U15 AAA",
-  "association": "London Jr Knights",
-  "logo": "logos/08d490425be3.png"
- },
- {
   "id": "2725:sarnia-lambton-jr-sting",
   "name": "Sarnia-Lambton Jr Sting",
   "divisionId": 2725,
   "division": "U15 AAA",
   "association": "Lambton Jr Sting",
   "logo": "logos/bcc449715362.png"
+ },
+ {
+  "id": "2725:london-jr-knights",
+  "name": "London Jr Knights",
+  "divisionId": 2725,
+  "division": "U15 AAA",
+  "association": "London Jr Knights",
+  "logo": "logos/08d490425be3.png"
  },
  {
   "id": "2725:sun-county-panthers",
@@ -2552,20 +2552,20 @@
   "logo": "logos/704c833c6aca.png"
  },
  {
-  "id": "2729:kitchener-jr-rangers-red",
-  "name": "Kitchener Jr Rangers Red",
-  "divisionId": 2729,
-  "division": "U16 AA-A",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
- },
- {
   "id": "2729:st-thomas-jr-stars",
   "name": "St. Thomas Jr Stars",
   "divisionId": 2729,
   "division": "U16 AA-A",
   "association": null,
   "logo": "logos/612db499a971.png"
+ },
+ {
+  "id": "2729:kitchener-jr-rangers-red",
+  "name": "Kitchener Jr Rangers Red",
+  "divisionId": 2729,
+  "division": "U16 AA-A",
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
  },
  {
   "id": "2729:stratford-warriors",
@@ -2904,14 +2904,6 @@
   "logo": "logos/e0787358df89.png"
  },
  {
-  "id": "2733:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2733,
-  "division": "U18 BB",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
- },
- {
   "id": "2733:kitchener-jr-rangers",
   "name": "Kitchener Jr Rangers",
   "divisionId": 2733,
@@ -2920,12 +2912,12 @@
   "logo": "logos/27ddb8f454a5.png"
  },
  {
-  "id": "2733:west-london-hawks-black",
-  "name": "West London Hawks Black",
+  "id": "2733:brantford-99ers",
+  "name": "Brantford 99ers",
   "divisionId": 2733,
   "division": "U18 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/2237c5fc46ea.png"
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2733:burlington-bulldogs-blue",
@@ -2934,6 +2926,14 @@
   "division": "U18 BB",
   "association": "Burlington Lions Optimist Minor Hockey",
   "logo": "logos/49dba036a6a8.png"
+ },
+ {
+  "id": "2733:west-london-hawks-black",
+  "name": "West London Hawks Black",
+  "divisionId": 2733,
+  "division": "U18 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/2237c5fc46ea.png"
  },
  {
   "id": "2733:st-thomas-jr-stars",

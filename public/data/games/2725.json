@@ -1571,14 +1571,17 @@
   "start": "2026-12-12T17:30:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U15P15",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-12/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3230367
+  }
  },
  {
   "id": 2374915,

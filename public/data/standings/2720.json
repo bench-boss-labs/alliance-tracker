@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-12T22:36:20.916Z",
+ "updatedAt": "2026-12-13T00:08:09.069Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
      "strk": "W1"
     },
     {
+     "team": "London Jr Knights White",
+     "teamId": "odb-97070",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 11,
+     "ga": 5,
+     "diff": 6,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97071",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -253,21 +268,6 @@
      "strk": "W1"
     },
     {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97070",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 5,
-     "ga": 1,
-     "diff": 4,
-     "l10": "1-0",
-     "strk": "W1"
-    },
-    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97065",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -286,16 +286,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97299",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
-     "gf": 1,
-     "ga": 2,
-     "diff": -1,
-     "l10": "0-1",
-     "strk": "L1"
+     "gf": 5,
+     "ga": 8,
+     "diff": -3,
+     "l10": "0-2",
+     "strk": "L2"
     }
    ]
   },
@@ -306,16 +306,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97069",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 2,
-     "w": 1,
+     "gp": 3,
+     "w": 2,
      "l": 0,
      "t": 1,
-     "pts": 3,
-     "gf": 7,
+     "pts": 5,
+     "gf": 8,
      "ga": 5,
-     "diff": 2,
-     "l10": "1-0-1",
-     "strk": "W1"
+     "diff": 3,
+     "l10": "2-0-1",
+     "strk": "W2"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -381,16 +381,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97288",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
      "gf": 1,
-     "ga": 3,
-     "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "ga": 4,
+     "diff": -3,
+     "l10": "0-2",
+     "strk": "L2"
     },
     {
      "team": "Waterloo Wolves",

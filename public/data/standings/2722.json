@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-12T21:25:45.926Z",
+ "updatedAt": "2026-12-13T00:08:54.849Z",
  "regular": [
   {
    "name": "",
@@ -126,19 +126,34 @@
      "strk": "T1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-96981",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 17,
+     "w": 3,
+     "l": 12,
+     "t": 2,
+     "pts": 8,
+     "gf": 25,
+     "ga": 78,
+     "diff": -53,
+     "l10": "1-7-2",
+     "strk": "W1"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-96982",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 17,
+     "gp": 18,
      "w": 3,
-     "l": 13,
+     "l": 14,
      "t": 1,
      "pts": 7,
-     "gf": 20,
-     "ga": 88,
-     "diff": -68,
+     "gf": 21,
+     "ga": 93,
+     "diff": -72,
      "l10": "1-8-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
@@ -154,21 +169,6 @@
      "diff": -11,
      "l10": "2-7-1",
      "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-96981",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 16,
-     "w": 2,
-     "l": 12,
-     "t": 2,
-     "pts": 6,
-     "gf": 20,
-     "ga": 77,
-     "diff": -57,
-     "l10": "0-8-2",
-     "strk": "L4"
     },
     {
      "team": "Chatham-Kent Cyclones",

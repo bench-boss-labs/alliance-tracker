@@ -1715,14 +1715,17 @@
   "start": "2026-12-12T16:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U14P15",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3229742
+  }
  },
  {
   "id": 2374700,

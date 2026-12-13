@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-12T21:55:29.476Z",
+ "updatedAt": "2026-12-13T00:07:23.257Z",
  "regular": [
   {
    "name": "",
@@ -396,31 +396,31 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97208",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 0,
-     "w": 0,
+     "gp": 1,
+     "w": 1,
      "l": 0,
      "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "pts": 2,
+     "gf": 3,
+     "ga": 2,
+     "diff": 1,
+     "l10": "1-0",
+     "strk": "W1"
     },
     {
      "team": "Oakridge Aeros",
      "teamId": "odb-97213",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 0,
+     "gp": 1,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
+     "gf": 2,
+     "ga": 3,
+     "diff": -1,
+     "l10": "0-1",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",

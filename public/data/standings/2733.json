@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-09T23:40:15.756Z",
+ "updatedAt": "2026-12-13T00:13:06.138Z",
  "regular": [
   {
    "name": "",
@@ -51,6 +51,21 @@
      "strk": "L1"
     },
     {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97124",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 15,
+     "w": 10,
+     "l": 4,
+     "t": 1,
+     "pts": 21,
+     "gf": 62,
+     "ga": 26,
+     "diff": 36,
+     "l10": "5-4-1",
+     "strk": "W2"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97128",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -66,19 +81,19 @@
      "strk": "L1"
     },
     {
-     "team": "Kitchener Jr Rangers",
-     "teamId": "odb-97124",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
-     "w": 9,
-     "l": 4,
-     "t": 1,
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97122",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 17,
+     "w": 8,
+     "l": 6,
+     "t": 3,
      "pts": 19,
-     "gf": 57,
-     "ga": 26,
-     "diff": 31,
-     "l10": "5-4-1",
-     "strk": "W1"
+     "gf": 64,
+     "ga": 47,
+     "diff": 17,
+     "l10": "6-1-3",
+     "strk": "W4"
     },
     {
      "team": "West London Hawks Black",
@@ -96,34 +111,19 @@
      "strk": "W3"
     },
     {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97122",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 16,
-     "w": 7,
-     "l": 6,
-     "t": 3,
-     "pts": 17,
-     "gf": 60,
-     "ga": 44,
-     "diff": 16,
-     "l10": "6-1-3",
-     "strk": "W3"
-    },
-    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97132",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 14,
-     "w": 6,
+     "gp": 15,
+     "w": 7,
      "l": 6,
      "t": 2,
-     "pts": 14,
-     "gf": 43,
-     "ga": 37,
-     "diff": 6,
+     "pts": 16,
+     "gf": 47,
+     "ga": 39,
+     "diff": 8,
      "l10": "4-4-2",
-     "strk": "L1"
+     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -144,16 +144,16 @@
      "team": "Waterloo Wolves Gold",
      "teamId": "odb-97130",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
+     "gp": 15,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 3,
      "pts": 11,
-     "gf": 30,
-     "ga": 42,
-     "diff": -12,
+     "gf": 33,
+     "ga": 46,
+     "diff": -13,
      "l10": "1-6-3",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Burlington Raiders",
@@ -219,31 +219,31 @@
      "team": "North London Nationals",
      "teamId": "odb-98277",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 13,
+     "gp": 14,
      "w": 2,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "pts": 5,
      "gf": 23,
-     "ga": 50,
-     "diff": -27,
+     "ga": 55,
+     "diff": -32,
      "l10": "2-7-1",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "Stratford Warriors",
      "teamId": "odb-98278",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "pts": 3,
-     "gf": 19,
-     "ga": 72,
-     "diff": -53,
-     "l10": "0-9-1",
-     "strk": "L9"
+     "gf": 21,
+     "ga": 76,
+     "diff": -55,
+     "l10": "0-10",
+     "strk": "L10"
     }
    ]
   }

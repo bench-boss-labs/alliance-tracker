@@ -1616,14 +1616,17 @@
   "start": "2026-12-12T17:30:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U13C23",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230373
+  }
  },
  {
   "id": 2469369,
@@ -1631,14 +1634,17 @@
   "start": "2026-12-12T17:45:00-05:00",
   "away": "London Jr Knights White",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U13A46",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-12/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3230374
+  }
  },
  {
   "id": 2470084,

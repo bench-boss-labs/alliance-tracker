@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-12T22:58:33.871Z",
+ "updatedAt": "2026-12-13T00:11:34.809Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97291",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 15,
+     "gp": 16,
      "w": 9,
      "l": 3,
-     "t": 3,
-     "pts": 21,
-     "gf": 54,
-     "ga": 33,
+     "t": 4,
+     "pts": 22,
+     "gf": 57,
+     "ga": 36,
      "diff": 21,
-     "l10": "5-3-2",
-     "strk": "L2"
+     "l10": "4-3-3",
+     "strk": "T1"
     },
     {
      "team": "Cambridge Hawks",
@@ -96,6 +96,21 @@
      "strk": "W1"
     },
     {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97111",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 15,
+     "w": 5,
+     "l": 5,
+     "t": 5,
+     "pts": 15,
+     "gf": 44,
+     "ga": 46,
+     "diff": -2,
+     "l10": "3-3-4",
+     "strk": "T1"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97104",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -109,21 +124,6 @@
      "diff": -7,
      "l10": "3-5-2",
      "strk": "W1"
-    },
-    {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97111",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 14,
-     "w": 5,
-     "l": 5,
-     "t": 4,
-     "pts": 14,
-     "gf": 41,
-     "ga": 43,
-     "diff": -2,
-     "l10": "4-3-3",
-     "strk": "L2"
     },
     {
      "team": "Stratford Warriors",
