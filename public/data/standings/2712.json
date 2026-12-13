@@ -1,10 +1,25 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-13T00:05:04.888Z",
+ "updatedAt": "2026-12-13T21:29:08.939Z",
  "regular": [
   {
    "name": "East Division",
    "rows": [
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97184",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 14,
+     "w": 11,
+     "l": 2,
+     "t": 1,
+     "pts": 23,
+     "gf": 53,
+     "ga": 22,
+     "diff": 31,
+     "l10": "8-2",
+     "strk": "W2"
+    },
     {
      "team": "Burlington Raiders",
      "teamId": "odb-97187",
@@ -21,34 +36,19 @@
      "strk": "W2"
     },
     {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97184",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 13,
-     "w": 10,
-     "l": 2,
-     "t": 1,
-     "pts": 21,
-     "gf": 51,
-     "ga": 21,
-     "diff": 30,
-     "l10": "7-2-1",
-     "strk": "W1"
-    },
-    {
      "team": "Brantford 99ers",
      "teamId": "odb-97181",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
+     "gp": 15,
      "w": 9,
-     "l": 3,
+     "l": 4,
      "t": 2,
      "pts": 20,
-     "gf": 53,
-     "ga": 32,
-     "diff": 21,
+     "gf": 54,
+     "ga": 34,
+     "diff": 20,
      "l10": "7-1-2",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -164,16 +164,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97178",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 15,
+     "gp": 16,
      "w": 8,
-     "l": 4,
+     "l": 5,
      "t": 3,
      "pts": 19,
      "gf": 57,
-     "ga": 48,
-     "diff": 9,
-     "l10": "6-3-1",
-     "strk": "W1"
+     "ga": 56,
+     "diff": 1,
+     "l10": "5-4-1",
+     "strk": "L1"
     },
     {
      "team": "Sarnia Jr. Sting",
