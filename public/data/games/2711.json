@@ -1568,14 +1568,17 @@
   "start": "2026-12-13T11:30:00-05:00",
   "away": "Burlington Raiders",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U10A59",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-13/11:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3231192
+  }
  },
  {
   "id": 2469927,

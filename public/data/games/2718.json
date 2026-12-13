@@ -2216,14 +2216,17 @@
   "start": "2026-12-13T12:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "London Bandits",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U12B41",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233513
+  }
  },
  {
   "id": 2471159,
