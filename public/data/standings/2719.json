@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-13T22:41:19.173Z",
+ "updatedAt": "2026-12-13T23:20:40.406Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-96976",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 17,
-     "w": 10,
+     "gp": 18,
+     "w": 11,
      "l": 5,
      "t": 2,
-     "pts": 22,
-     "gf": 54,
-     "ga": 37,
-     "diff": 17,
-     "l10": "6-3-1",
-     "strk": "W4"
+     "pts": 24,
+     "gf": 60,
+     "ga": 38,
+     "diff": 22,
+     "l10": "7-2-1",
+     "strk": "W5"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96971",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 1,
      "pts": 3,
-     "gf": 24,
-     "ga": 87,
-     "diff": -63,
+     "gf": 25,
+     "ga": 93,
+     "diff": -68,
      "l10": "0-9-1",
-     "strk": "L5"
+     "strk": "L6"
     }
    ]
   }
