@@ -1703,14 +1703,17 @@
   "start": "2026-12-13T14:00:00-05:00",
   "away": "Sun County Panthers",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U13P125",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3231728
+  }
  },
  {
   "id": 2374648,

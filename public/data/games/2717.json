@@ -1610,14 +1610,17 @@
   "start": "2026-12-13T14:00:00-05:00",
   "away": "London Jr Knights White",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sportsworld (Spectator)",
   "code": "U12A28",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2026-12-13/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232022
+  }
  },
  {
   "id": 2470011,
