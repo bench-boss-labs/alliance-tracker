@@ -2192,14 +2192,17 @@
   "start": "2026-12-12T20:45:00-05:00",
   "away": "Burlington Raiders",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U16B29",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-12/20:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3235487
+  }
  },
  {
   "id": 2471493,
