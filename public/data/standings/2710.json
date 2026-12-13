@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-13T19:15:32.402Z",
+ "updatedAt": "2026-12-13T19:46:43.962Z",
  "regular": [
   {
    "name": "East Division",
@@ -39,16 +39,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96942",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 12,
+     "gp": 13,
      "w": 5,
-     "l": 7,
+     "l": 8,
      "t": 0,
      "pts": 10,
-     "gf": 35,
-     "ga": 63,
-     "diff": -28,
+     "gf": 37,
+     "ga": 67,
+     "diff": -30,
      "l10": "3-7",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Huron-Perth Lakers",
@@ -134,16 +134,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-96944",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 11,
-     "w": 5,
+     "gp": 12,
+     "w": 6,
      "l": 5,
      "t": 1,
-     "pts": 11,
-     "gf": 35,
-     "ga": 39,
-     "diff": -4,
+     "pts": 13,
+     "gf": 39,
+     "ga": 41,
+     "diff": -2,
      "l10": "4-5-1",
-     "strk": "L3"
+     "strk": "W1"
     },
     {
      "team": "Windsor Jr Spitfires",
