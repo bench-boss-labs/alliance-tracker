@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-13T18:45:29.824Z",
+ "updatedAt": "2026-12-13T19:15:32.402Z",
  "regular": [
   {
    "name": "East Division",
@@ -54,31 +54,31 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96941",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 12,
-     "w": 2,
+     "gp": 13,
+     "w": 3,
      "l": 10,
      "t": 0,
-     "pts": 4,
-     "gf": 38,
-     "ga": 77,
-     "diff": -39,
-     "l10": "2-8",
-     "strk": "L2"
+     "pts": 6,
+     "gf": 44,
+     "ga": 81,
+     "diff": -37,
+     "l10": "3-7",
+     "strk": "W1"
     },
     {
      "team": "Cambridge Hawks",
      "teamId": "odb-96938",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 2,
-     "gf": 24,
-     "ga": 93,
-     "diff": -69,
+     "gf": 28,
+     "ga": 99,
+     "diff": -71,
      "l10": "0-10",
-     "strk": "L10"
+     "strk": "L11"
     }
    ]
   },
