@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-14T02:33:42.971Z",
+ "updatedAt": "2026-12-14T02:59:46.669Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97105",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 16,
-     "w": 12,
+     "gp": 17,
+     "w": 13,
      "l": 3,
      "t": 1,
-     "pts": 25,
-     "gf": 74,
+     "pts": 27,
+     "gf": 76,
      "ga": 34,
-     "diff": 40,
+     "diff": 42,
      "l10": "8-2",
-     "strk": "W6"
+     "strk": "W7"
     },
     {
      "team": "Brantford 99ers",
@@ -69,16 +69,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97103",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 19,
+     "gp": 20,
      "w": 7,
-     "l": 8,
+     "l": 9,
      "t": 4,
      "pts": 18,
      "gf": 54,
-     "ga": 56,
-     "diff": -2,
+     "ga": 58,
+     "diff": -4,
      "l10": "4-5-1",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Sarnia Jr. Sting",
