@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-13T23:43:40.368Z",
+ "updatedAt": "2026-12-14T02:34:43.243Z",
  "regular": [
   {
    "name": "",
@@ -96,19 +96,19 @@
      "strk": "T3"
     },
     {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97120",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97292",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
      "gp": 15,
      "w": 5,
      "l": 8,
      "t": 2,
      "pts": 12,
      "gf": 38,
-     "ga": 55,
-     "diff": -17,
-     "l10": "3-6-1",
-     "strk": "L1"
+     "ga": 47,
+     "diff": -9,
+     "l10": "4-4-2",
+     "strk": "W1"
     },
     {
      "team": "Brantford 99ers",
@@ -126,19 +126,19 @@
      "strk": "L1"
     },
     {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97292",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 14,
-     "w": 4,
-     "l": 8,
+     "team": "London Jr Knights White",
+     "teamId": "odb-97120",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 16,
+     "w": 5,
+     "l": 9,
      "t": 2,
-     "pts": 10,
-     "gf": 32,
-     "ga": 45,
-     "diff": -13,
-     "l10": "3-5-2",
-     "strk": "L3"
+     "pts": 12,
+     "gf": 40,
+     "ga": 61,
+     "diff": -21,
+     "l10": "3-6-1",
+     "strk": "L2"
     },
     {
      "team": "St. Thomas Jr Stars",

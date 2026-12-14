@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-13T23:20:40.406Z",
+ "updatedAt": "2026-12-14T02:29:02.984Z",
  "regular": [
   {
    "name": "",
@@ -129,31 +129,31 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96972",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 17,
-     "w": 2,
+     "gp": 18,
+     "w": 3,
      "l": 13,
      "t": 2,
-     "pts": 6,
-     "gf": 28,
-     "ga": 77,
-     "diff": -49,
-     "l10": "2-7-1",
-     "strk": "L4"
+     "pts": 8,
+     "gf": 31,
+     "ga": 78,
+     "diff": -47,
+     "l10": "3-6-1",
+     "strk": "W1"
     },
     {
      "team": "Cambridge Hawks",
      "teamId": "odb-96970",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 4,
      "pts": 6,
-     "gf": 21,
-     "ga": 47,
-     "diff": -26,
+     "gf": 22,
+     "ga": 50,
+     "diff": -28,
      "l10": "0-7-3",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Sault Major Jr Greyhounds",

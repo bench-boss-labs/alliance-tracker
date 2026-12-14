@@ -1790,14 +1790,17 @@
   "start": "2026-12-13T18:45:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16S144",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-13/18:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3232314
+  }
  },
  {
   "id": 2375798,

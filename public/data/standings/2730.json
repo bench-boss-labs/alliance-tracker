@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-13T23:43:10.688Z",
+ "updatedAt": "2026-12-14T02:34:13.295Z",
  "regular": [
   {
    "name": "",
@@ -268,6 +268,21 @@
      "strk": "T1"
     },
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97275",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 1,
+     "ga": 0,
+     "diff": 1,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-98141",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -316,16 +331,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97280",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
      "gf": 2,
-     "ga": 4,
-     "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "ga": 5,
+     "diff": -3,
+     "l10": "0-2",
+     "strk": "L2"
     },
     {
      "team": "Brantford 99ers",
@@ -346,21 +361,6 @@
      "team": "North London Nationals",
      "teamId": "odb-97273",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97275",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
      "gp": 0,
      "w": 0,
      "l": 0,

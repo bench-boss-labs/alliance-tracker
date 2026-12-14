@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-13T22:43:29.061Z",
+ "updatedAt": "2026-12-14T02:33:42.971Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97291",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 16,
-     "w": 9,
+     "gp": 17,
+     "w": 10,
      "l": 3,
      "t": 4,
-     "pts": 22,
-     "gf": 57,
-     "ga": 36,
-     "diff": 21,
+     "pts": 24,
+     "gf": 63,
+     "ga": 39,
+     "diff": 24,
      "l10": "4-3-3",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "Cambridge Hawks",
@@ -159,16 +159,16 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97110",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 4,
-     "gf": 29,
-     "ga": 63,
-     "diff": -34,
+     "gf": 32,
+     "ga": 69,
+     "diff": -37,
      "l10": "2-8",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Kitchener Jr Rangers Blue",

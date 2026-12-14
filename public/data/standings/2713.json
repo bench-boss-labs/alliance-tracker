@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-13T20:12:28.131Z",
+ "updatedAt": "2026-12-14T02:27:13.158Z",
  "regular": [
   {
    "name": "East Division",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96952",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 16,
-     "w": 12,
+     "gp": 17,
+     "w": 13,
      "l": 3,
      "t": 1,
-     "pts": 25,
-     "gf": 70,
+     "pts": 27,
+     "gf": 76,
      "ga": 42,
-     "diff": 28,
-     "l10": "7-2-1",
-     "strk": "W4"
+     "diff": 34,
+     "l10": "8-1-1",
+     "strk": "W5"
     },
     {
      "team": "Huron-Perth Lakers",
@@ -54,16 +54,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96948",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 13,
+     "gp": 14,
      "w": 4,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "pts": 9,
      "gf": 28,
-     "ga": 56,
-     "diff": -28,
+     "ga": 62,
+     "diff": -34,
      "l10": "3-6-1",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Brantford 99ers",
@@ -89,16 +89,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96950",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 13,
-     "w": 9,
+     "gp": 14,
+     "w": 10,
      "l": 3,
      "t": 1,
-     "pts": 19,
-     "gf": 62,
-     "ga": 36,
-     "diff": 26,
+     "pts": 21,
+     "gf": 68,
+     "ga": 38,
+     "diff": 30,
      "l10": "7-3",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -164,16 +164,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-97284",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 12,
+     "gp": 13,
      "w": 0,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 0,
-     "gf": 18,
-     "ga": 57,
-     "diff": -39,
+     "gf": 20,
+     "ga": 63,
+     "diff": -43,
      "l10": "0-10",
-     "strk": "L12"
+     "strk": "L13"
     }
    ]
   }

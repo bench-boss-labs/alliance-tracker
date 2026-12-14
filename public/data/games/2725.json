@@ -1661,14 +1661,17 @@
   "start": "2026-12-13T19:00:00-05:00",
   "away": "Sun County Panthers",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15P138",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2026-12-13/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3232339
+  }
  },
  {
   "id": 2374923,

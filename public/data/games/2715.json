@@ -1730,14 +1730,17 @@
   "start": "2026-12-13T17:30:00-05:00",
   "away": "West London Hawks",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Preston Aud (2)",
   "code": "U11B7",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233501
+  }
  },
  {
   "id": 2470937,

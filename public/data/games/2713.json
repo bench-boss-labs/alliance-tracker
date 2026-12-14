@@ -1310,14 +1310,17 @@
   "start": "2026-12-13T18:15:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Essex (Shaheen)",
   "code": "U11P124",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-13/18:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3232303
+  }
  },
  {
   "id": 2373676,
@@ -1325,14 +1328,17 @@
   "start": "2026-12-13T19:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Galt Arena (Galt Arena)",
   "code": "U11P18",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-13/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3232304
+  }
  },
  {
   "id": 2373637,

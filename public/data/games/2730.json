@@ -2246,14 +2246,17 @@
   "start": "2026-12-13T19:15:00-05:00",
   "away": "Waterloo Wolves",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16BB35",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-13/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3233540
+  }
  },
  {
   "id": 2471531,

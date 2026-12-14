@@ -2102,14 +2102,17 @@
   "start": "2026-12-13T17:45:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Waterloo Wolves White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 7,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR64",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232038
+  }
  },
  {
   "id": 2379139,
@@ -2117,14 +2120,17 @@
   "start": "2026-12-13T18:00:00-05:00",
   "away": "Waterloo Wolves Gold",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U18BR82",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-13/18:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232374
+  }
  },
  {
   "id": 2379086,
@@ -2132,14 +2138,17 @@
   "start": "2026-12-13T18:30:00-05:00",
   "away": "North London Nationals",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Appleby (2)",
   "code": "U18BR270",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-13/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232375
+  }
  },
  {
   "id": 2379293,
@@ -2147,14 +2156,17 @@
   "start": "2026-12-13T18:30:00-05:00",
   "away": "Lambeth Lancers",
   "home": "West London Hawks Black",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Bostwick (B)",
   "code": "U18BR97",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-13/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232376
+  }
  },
  {
   "id": 2379202,
@@ -2162,14 +2174,17 @@
   "start": "2026-12-13T19:00:00-05:00",
   "away": "Stratford Warriors",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U18BR134",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-13/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3232377
+  }
  },
  {
   "id": 2379123,
