@@ -1616,9 +1616,9 @@
   "start": "2026-12-13T15:00:00-05:00",
   "away": "GLHA Jr Mustangs Grey",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U15A22",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-13/15:00",
@@ -1983,6 +1983,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469038,
+  "divisionId": 2726,
+  "start": "2027-01-09T18:15:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U15A25",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469980,
   "divisionId": 2726,
   "start": "2027-01-10T16:00:00-05:00",
@@ -1993,21 +2008,6 @@
   "status": "scheduled",
   "venue": "RIM Park (Optimists)",
   "code": "U15A19",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469038,
-  "divisionId": 2726,
-  "start": "2027-01-10T17:15:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mr Lube + Tires (Red)",
-  "code": "U15A25",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2193,6 +2193,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469971,
+  "divisionId": 2726,
+  "start": "2027-01-24T15:30:00-05:00",
+  "away": "Delhi-Norwich 59ers",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Galt Arena",
+  "code": "U15A23",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469049,
   "divisionId": 2726,
   "start": "2027-01-24T16:00:00-05:00",
@@ -2223,21 +2238,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469971,
-  "divisionId": 2726,
-  "start": "2027-01-24T17:00:00-05:00",
-  "away": "Delhi-Norwich 59ers",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Galt Arena",
-  "code": "U15A23",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2469076,
   "divisionId": 2726,
   "start": "2027-01-24T18:15:00-05:00",
@@ -2248,21 +2248,6 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U15C27",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469056,
-  "divisionId": 2726,
-  "start": "2027-01-30T15:45:00-05:00",
-  "away": "Kitchener Jr Rangers Blue",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Red)",
-  "code": "U15A49",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2373,6 +2358,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469032,
+  "divisionId": 2726,
+  "start": "2027-02-06T17:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U15A31",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469968,
   "divisionId": 2726,
   "start": "2027-02-06T18:30:00-05:00",
@@ -2398,21 +2398,6 @@
   "status": "scheduled",
   "venue": "Nichols (A)",
   "code": "U15C19",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469032,
-  "divisionId": 2726,
-  "start": "2027-02-06T19:00:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Preston Aud (1)",
-  "code": "U15A31",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2525,7 +2510,7 @@
  {
   "id": 2469036,
   "divisionId": 2726,
-  "start": "2027-02-13T17:15:00-05:00",
+  "start": "2027-02-13T17:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Burlington Raiders",
   "awayScore": null,
@@ -3005,7 +2990,7 @@
  {
   "id": 2469093,
   "divisionId": 2726,
-  "start": "2027-03-07T16:00:00-05:00",
+  "start": "2027-03-07T17:30:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,
@@ -3193,6 +3178,21 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U15C8",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469056,
+  "divisionId": 2726,
+  "start": "2027-03-20T17:45:00-04:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U15A49",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

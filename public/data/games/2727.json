@@ -1673,14 +1673,17 @@
   "start": "2026-12-12T17:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Carling (A)",
   "code": "U15BB15",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2026-12-12/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3235052
+  }
  },
  {
   "id": 2471321,
@@ -2145,6 +2148,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471323,
+  "divisionId": 2727,
+  "start": "2027-01-17T19:30:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U15BB57",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471446,
   "divisionId": 2727,
   "start": "2027-01-17T20:30:00-05:00",
@@ -2432,7 +2450,7 @@
  {
   "id": 2471424,
   "divisionId": 2727,
-  "start": "2027-01-31T19:00:00-05:00",
+  "start": "2027-01-31T17:30:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Cambridge Hawks",
   "awayScore": null,
@@ -2955,6 +2973,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471322,
+  "divisionId": 2727,
+  "start": "2027-02-21T19:15:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U15BB37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471300,
   "divisionId": 2727,
   "start": "2027-02-24T19:30:00-05:00",
@@ -3180,16 +3213,16 @@
   "gamesheet": null
  },
  {
-  "id": 2471323,
+  "id": 2471345,
   "divisionId": 2727,
   "start": "2027-03-07T18:00:00-05:00",
-  "away": "St. Thomas Jr Stars",
+  "away": "Sarnia Jr. Sting",
   "home": "West London Hawks",
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
   "venue": "Bostwick (B)",
-  "code": "U15BB57",
+  "code": "U15BB42",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

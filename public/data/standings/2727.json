@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-14T02:32:53.302Z",
+ "updatedAt": "2026-12-15T05:07:27.241Z",
  "regular": [
   {
    "name": "",
@@ -363,6 +363,36 @@
      "strk": "W1"
     },
     {
+     "team": "North London Nationals",
+     "teamId": "odb-97256",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 1,
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 4,
+     "diff": 1,
+     "l10": "1-0",
+     "strk": "W1"
+    },
+    {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97254",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 4,
+     "ga": 5,
+     "diff": -1,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97250",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -393,39 +423,9 @@
      "strk": "L1"
     },
     {
-     "team": "North London Nationals",
-     "teamId": "odb-97256",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97258",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97254",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
      "gp": 0,
      "w": 0,
      "l": 0,

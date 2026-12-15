@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-12-14T02:32:03.254Z",
+ "updatedAt": "2026-12-15T05:07:03.546Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
      "strk": "W1"
     },
     {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97098",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 4,
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "pts": 4,
+     "gf": 14,
+     "ga": 15,
+     "diff": -1,
+     "l10": "2-2",
+     "strk": "W1"
+    },
+    {
      "team": "Burlington Raiders",
      "teamId": "odb-97327",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
@@ -281,21 +296,6 @@
      "diff": 6,
      "l10": "1-1",
      "strk": "W1"
-    },
-    {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97098",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 3,
-     "w": 1,
-     "l": 2,
-     "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 12,
-     "diff": -5,
-     "l10": "1-2",
-     "strk": "L1"
     }
    ]
   },

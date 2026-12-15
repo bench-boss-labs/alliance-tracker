@@ -2397,6 +2397,21 @@
   "gamesheet": null
  },
  {
+  "id": 2373863,
+  "divisionId": 2710,
+  "start": "2027-02-27T12:00:00-05:00",
+  "away": "Sun County Panthers",
+  "home": "Sarnia-Lambton Jr Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sarnia PASA (Rink 1)",
+  "code": "U10PPD25",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2373854,
   "divisionId": 2710,
   "start": "2027-02-27T12:15:00-05:00",
@@ -2527,6 +2542,21 @@
   "status": "scheduled",
   "venue": "Allman",
   "code": "U10PPD17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2373871,
+  "divisionId": 2710,
+  "start": "2027-03-06T16:00:00-05:00",
+  "away": "Elgin-Middlesex Canucks",
+  "home": "Windsor Jr Spitfires",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Central Park (North)",
+  "code": "U10PPD31",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

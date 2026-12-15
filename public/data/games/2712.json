@@ -2153,14 +2153,17 @@
   "start": "2026-12-14T18:30:00-05:00",
   "away": "North London Nationals",
   "home": "Petrolia Oilers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Greenwood (Greenwood)",
   "code": "U10BRS-25",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3233551
+  }
  },
  {
   "id": 2408504,

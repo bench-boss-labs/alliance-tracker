@@ -1535,14 +1535,17 @@
   "start": "2026-12-14T19:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "New Hamburg Huskies",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Wilmot Complex (Schout)",
   "code": "U11A-IL-12",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3243903
+  }
  },
  {
   "id": 2469912,
@@ -1815,21 +1818,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469886,
-  "divisionId": 2714,
-  "start": "2027-01-02T12:00:00-05:00",
-  "away": "South Oxford Storm",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "McIntosh",
-  "code": "U11A35",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2468862,
   "divisionId": 2714,
   "start": "2027-01-02T14:50:00-05:00",
@@ -1840,6 +1828,21 @@
   "status": "scheduled",
   "venue": "Nichols (C)",
   "code": "U11C23",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469886,
+  "divisionId": 2714,
+  "start": "2027-01-02T16:00:00-05:00",
+  "away": "South Oxford Storm",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Preston Aud (1)",
+  "code": "U11A35",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1952,7 +1955,7 @@
  {
   "id": 2469885,
   "divisionId": 2714,
-  "start": "2027-01-09T14:30:00-05:00",
+  "start": "2027-01-09T14:00:00-05:00",
   "away": "New Hamburg Huskies",
   "home": "Cambridge Hawks",
   "awayScore": null,
@@ -2850,21 +2853,6 @@
   "gamesheet": null
  },
  {
-  "id": 2468908,
-  "divisionId": 2714,
-  "start": "2027-03-06T11:45:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Sports Park (2)",
-  "code": "U11A37",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2468919,
   "divisionId": 2714,
   "start": "2027-03-06T12:15:00-05:00",
@@ -2875,6 +2863,21 @@
   "status": "scheduled",
   "venue": "Clearwater (Red)",
   "code": "U11A46",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2468908,
+  "divisionId": 2714,
+  "start": "2027-03-06T13:00:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sports Park (1)",
+  "code": "U11A37",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-08T20:29:28.496Z",
+ "updatedAt": "2026-12-15T05:07:50.149Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-97008",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 15,
-     "w": 13,
+     "gp": 16,
+     "w": 14,
      "l": 1,
      "t": 1,
-     "pts": 27,
-     "gf": 87,
-     "ga": 26,
-     "diff": 61,
+     "pts": 29,
+     "gf": 92,
+     "ga": 27,
+     "diff": 65,
      "l10": "9-1",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "Waterloo Wolves",
@@ -39,16 +39,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-97012",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 14,
+     "gp": 15,
      "w": 10,
-     "l": 3,
+     "l": 4,
      "t": 1,
      "pts": 21,
-     "gf": 53,
-     "ga": 26,
-     "diff": 27,
-     "l10": "7-3",
-     "strk": "L1"
+     "gf": 54,
+     "ga": 31,
+     "diff": 23,
+     "l10": "6-4",
+     "strk": "L2"
     },
     {
      "team": "Windsor Jr Spitfires",

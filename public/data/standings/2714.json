@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-13T22:40:09.411Z",
+ "updatedAt": "2026-12-15T05:01:50.962Z",
  "regular": [
   {
    "name": "",
@@ -223,6 +223,21 @@
      "strk": "W1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97048",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 3,
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "pts": 4,
+     "gf": 9,
+     "ga": 4,
+     "diff": 5,
+     "l10": "2-1",
+     "strk": "W2"
+    },
+    {
      "team": "Stratford Warriors",
      "teamId": "odb-97046",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
@@ -235,21 +250,6 @@
      "ga": 10,
      "diff": 4,
      "l10": "2-2",
-     "strk": "W1"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97048",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 4,
-     "diff": 0,
-     "l10": "1-1",
      "strk": "W1"
     },
     {

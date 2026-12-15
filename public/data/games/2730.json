@@ -2499,6 +2499,36 @@
   "gamesheet": null
  },
  {
+  "id": 2471550,
+  "divisionId": 2730,
+  "start": "2027-01-03T16:30:00-05:00",
+  "away": "West London Hawks",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U16B9",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471495,
+  "divisionId": 2730,
+  "start": "2027-01-03T16:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sportsworld (Spectator)",
+  "code": "U16BB56",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471540,
   "divisionId": 2730,
   "start": "2027-01-03T17:00:00-05:00",
@@ -2974,6 +3004,21 @@
   "status": "scheduled",
   "venue": "Sports Park (1)",
   "code": "U16B17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471526,
+  "divisionId": 2730,
+  "start": "2027-02-06T16:45:00-05:00",
+  "away": "Kitchener Jr Rangers Red",
+  "home": "Waterloo Wolves",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Rec Complex",
+  "code": "U16BB44",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3579,21 +3624,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471550,
-  "divisionId": 2730,
-  "start": "2027-03-14T16:30:00-04:00",
-  "away": "West London Hawks",
-  "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mr Lube + Tires (Red)",
-  "code": "U16B9",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471544,
   "divisionId": 2730,
   "start": "2027-03-14T16:30:00-04:00",
@@ -3729,21 +3759,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471548,
-  "divisionId": 2730,
-  "start": "2027-03-21T16:30:00-04:00",
-  "away": "Kitchener Jr Rangers Blue",
-  "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mr Lube + Tires (Red)",
-  "code": "U16B28",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471553,
   "divisionId": 2730,
   "start": "2027-03-21T16:30:00-04:00",
@@ -3754,6 +3769,21 @@
   "status": "scheduled",
   "venue": "Sports Park (1)",
   "code": "U16B24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471548,
+  "divisionId": 2730,
+  "start": "2027-03-21T16:45:00-04:00",
+  "away": "Kitchener Jr Rangers Blue",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U16B28",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
