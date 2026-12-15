@@ -1442,7 +1442,7 @@
  {
   "id": 2411509,
   "divisionId": 2735,
-  "start": "2027-01-16T12:30:00-05:00",
+  "start": "2027-01-16T11:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "West London Hawks",
   "awayScore": null,
@@ -1455,9 +1455,24 @@
   "gamesheet": null
  },
  {
+  "id": 2411481,
+  "divisionId": 2735,
+  "start": "2027-01-16T12:00:00-05:00",
+  "away": "London Bandits",
+  "home": "Oakridge Aeros",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Oakridge",
+  "code": "U8MDW111",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2411474,
   "divisionId": 2735,
-  "start": "2027-01-16T14:00:00-05:00",
+  "start": "2027-01-16T12:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "North London Nationals",
   "awayScore": null,
@@ -1480,21 +1495,6 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U8EC60",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2411481,
-  "divisionId": 2735,
-  "start": "2027-01-16T15:30:00-05:00",
-  "away": "London Bandits",
-  "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Oakridge",
-  "code": "U8MDW111",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1665,6 +1665,21 @@
   "gamesheet": null
  },
  {
+  "id": 2411389,
+  "divisionId": 2735,
+  "start": "2027-01-30T12:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sports Park (1)",
+  "code": "U8EC59",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2411496,
   "divisionId": 2735,
   "start": "2027-01-30T12:15:00-05:00",
@@ -1675,21 +1690,6 @@
   "status": "scheduled",
   "venue": "Rotary Complex (Rink B)",
   "code": "U8MDW133",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2411389,
-  "divisionId": 2735,
-  "start": "2027-01-30T13:00:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Sports Park (1)",
-  "code": "U8EC59",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -1905,6 +1905,21 @@
   "gamesheet": null
  },
  {
+  "id": 2411385,
+  "divisionId": 2735,
+  "start": "2027-02-13T11:30:00-05:00",
+  "away": "Burlington Jr. Raiders Red",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sports Park (1)",
+  "code": "U8EC89",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2411491,
   "divisionId": 2735,
   "start": "2027-02-13T12:00:00-05:00",
@@ -1915,21 +1930,6 @@
   "status": "scheduled",
   "venue": "Clearwater (Blue)",
   "code": "U8MDW109",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2411385,
-  "divisionId": 2735,
-  "start": "2027-02-13T13:00:00-05:00",
-  "away": "Burlington Jr. Raiders Red",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Sports Park (1)",
-  "code": "U8EC89",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2280,21 +2280,6 @@
   "gamesheet": null
  },
  {
-  "id": 2411346,
-  "divisionId": 2735,
-  "start": "2027-03-07T14:00:00-05:00",
-  "away": "Burlington Bulldogs White",
-  "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Aldershot",
-  "code": "U8EC16",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2411478,
   "divisionId": 2735,
   "start": "2027-03-07T16:00:00-05:00",
@@ -2305,6 +2290,21 @@
   "status": "scheduled",
   "venue": "Oakridge",
   "code": "U8MDW140",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2411419,
+  "divisionId": 2735,
+  "start": "2027-03-13T09:30:00-05:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Green)",
+  "code": "U8EC40",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2355,21 +2355,6 @@
   "gamesheet": null
  },
  {
-  "id": 2411419,
-  "divisionId": 2735,
-  "start": "2027-03-13T12:30:00-05:00",
-  "away": "Burlington Bulldogs White",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Green)",
-  "code": "U8EC40",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2411373,
   "divisionId": 2735,
   "start": "2027-03-13T16:00:00-05:00",
@@ -2395,6 +2380,21 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U8EC33",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2411346,
+  "divisionId": 2735,
+  "start": "2027-03-14T14:00:00-04:00",
+  "away": "Burlington Bulldogs White",
+  "home": "Burlington Bulldogs Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Aldershot",
+  "code": "U8EC16",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
