@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-13T23:57:10.097Z",
+ "updatedAt": "2026-12-16T03:49:53.599Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97021",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 25,
-     "w": 22,
+     "gp": 26,
+     "w": 23,
      "l": 3,
      "t": 0,
-     "pts": 44,
-     "gf": 126,
-     "ga": 39,
-     "diff": 87,
-     "l10": "8-2-0",
-     "strk": "W5"
+     "pts": 46,
+     "gf": 131,
+     "ga": 42,
+     "diff": 89,
+     "l10": "9-1-0",
+     "strk": "W6"
     },
     {
      "team": "London Jr Knights",
@@ -39,16 +39,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-97019",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 21,
+     "gp": 22,
      "w": 12,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 25,
-     "gf": 91,
-     "ga": 77,
-     "diff": 14,
+     "gf": 94,
+     "ga": 82,
+     "diff": 12,
      "l10": "6-4-0",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Waterloo Wolves",
@@ -84,16 +84,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97018",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 19,
+     "gp": 20,
      "w": 8,
-     "l": 11,
+     "l": 12,
      "t": 0,
      "pts": 16,
-     "gf": 67,
-     "ga": 86,
-     "diff": -19,
+     "gf": 70,
+     "ga": 90,
+     "diff": -20,
      "l10": "5-5-0",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -114,16 +114,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-97020",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 16,
-     "w": 1,
+     "gp": 17,
+     "w": 2,
      "l": 15,
      "t": 0,
-     "pts": 2,
-     "gf": 36,
-     "ga": 82,
-     "diff": -46,
+     "pts": 4,
+     "gf": 40,
+     "ga": 85,
+     "diff": -45,
      "l10": "1-9-0",
-     "strk": "L9"
+     "strk": "W1"
     }
    ]
   }

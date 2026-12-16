@@ -2048,14 +2048,17 @@
   "start": "2026-12-12T15:45:00-05:00",
   "away": "West London Hawks",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Clearwater (Blue)",
   "code": "U10BW22",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3229669
+  }
  },
  {
   "id": 2379508,
@@ -2171,14 +2174,17 @@
   "start": "2026-12-15T18:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U10BRS-22",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3234999
+  }
  },
  {
   "id": 2379470,

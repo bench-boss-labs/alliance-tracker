@@ -1893,6 +1893,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470967,
+  "divisionId": 2715,
+  "start": "2027-01-02T12:30:00-05:00",
+  "away": "North London Nationals",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U11BB19",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470986,
   "divisionId": 2715,
   "start": "2027-01-02T13:15:00-05:00",
@@ -1910,7 +1925,7 @@
  {
   "id": 2470970,
   "divisionId": 2715,
-  "start": "2027-01-02T13:45:00-05:00",
+  "start": "2027-01-02T15:00:00-05:00",
   "away": "Burlington Bulldogs Gold",
   "home": "Woodstock Jr Navy Vets",
   "awayScore": null,

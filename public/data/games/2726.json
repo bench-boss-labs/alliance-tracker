@@ -2508,6 +2508,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469092,
+  "divisionId": 2726,
+  "start": "2027-02-13T15:30:00-05:00",
+  "away": "London Jr Knights White",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U15C50",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469036,
   "divisionId": 2726,
   "start": "2027-02-13T17:30:00-05:00",
@@ -2563,21 +2578,6 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15A15",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469092,
-  "divisionId": 2726,
-  "start": "2027-02-13T19:30:00-05:00",
-  "away": "London Jr Knights White",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Clearwater (Red)",
-  "code": "U15C50",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

@@ -1821,34 +1821,22 @@
   }
  },
  {
-  "id": 2375856,
-  "divisionId": 2729,
-  "start": "2026-12-14T20:00:00-05:00",
-  "away": "London Jr Knights Green",
-  "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Allman (Allman)",
-  "code": "U16S26",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-14/20:00",
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2375777,
   "divisionId": 2729,
   "start": "2026-12-15T19:30:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "The Aud (Kinsmen)",
   "code": "U16S37",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3234986
+  }
  },
  {
   "id": 2375753,
@@ -2646,6 +2634,21 @@
   "gamesheet": null
  },
  {
+  "id": 2375856,
+  "divisionId": 2729,
+  "start": "2027-01-25T20:00:00-05:00",
+  "away": "London Jr Knights Green",
+  "home": "Stratford Warriors",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Allman",
+  "code": "U16S26",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-14/20:00",
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2375884,
   "divisionId": 2729,
   "start": "2027-01-30T17:15:00-05:00",
@@ -2933,7 +2936,7 @@
  {
   "id": 2375838,
   "divisionId": 2729,
-  "start": "2027-02-13T15:00:00-05:00",
+  "start": "2027-02-13T13:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,

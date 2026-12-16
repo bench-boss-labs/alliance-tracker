@@ -1337,14 +1337,17 @@
   "start": "2026-12-15T19:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Don McLaren (Don McLaren)",
   "code": "U10P36",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4169/2026-12-15/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3235049
+  }
  },
  {
   "id": 2373996,
@@ -2752,6 +2755,21 @@
   "status": "scheduled",
   "venue": "Civic Centre",
   "code": "U10PPD16",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2373868,
+  "divisionId": 2710,
+  "start": "2027-03-21T15:30:00-04:00",
+  "away": "Sarnia-Lambton Jr Sting",
+  "home": "Sun County Panthers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Essex (Shaheen)",
+  "code": "U10PPD37",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

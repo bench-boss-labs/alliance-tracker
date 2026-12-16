@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-13T23:49:05.895Z",
+ "updatedAt": "2026-12-16T03:41:50.411Z",
  "regular": [
   {
    "name": "East Division",
@@ -24,31 +24,31 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96937",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 13,
+     "gp": 14,
      "w": 8,
      "l": 5,
-     "t": 0,
-     "pts": 16,
-     "gf": 56,
-     "ga": 39,
+     "t": 1,
+     "pts": 17,
+     "gf": 57,
+     "ga": 40,
      "diff": 17,
-     "l10": "7-3",
-     "strk": "L1"
+     "l10": "6-3-1",
+     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96942",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 13,
+     "gp": 14,
      "w": 5,
      "l": 8,
-     "t": 0,
-     "pts": 10,
-     "gf": 37,
-     "ga": 67,
+     "t": 1,
+     "pts": 11,
+     "gf": 38,
+     "ga": 68,
      "diff": -30,
-     "l10": "3-7",
-     "strk": "L4"
+     "l10": "2-7-1",
+     "strk": "T1"
     },
     {
      "team": "Huron-Perth Lakers",

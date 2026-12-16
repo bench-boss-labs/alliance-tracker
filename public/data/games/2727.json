@@ -1763,14 +1763,17 @@
   "start": "2026-12-15T19:15:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U15BB36",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-15/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3235053
+  }
  },
  {
   "id": 2471435,
@@ -1918,6 +1921,21 @@
   "status": "scheduled",
   "venue": "Rec Complex",
   "code": "U15BB19",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471303,
+  "divisionId": 2727,
+  "start": "2027-01-02T15:15:00-05:00",
+  "away": "Oakridge Aeros",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U15BB63",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2750,7 +2768,7 @@
  {
   "id": 2471336,
   "divisionId": 2727,
-  "start": "2027-02-13T17:45:00-05:00",
+  "start": "2027-02-13T17:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,

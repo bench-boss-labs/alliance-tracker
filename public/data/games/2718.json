@@ -3708,6 +3708,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471091,
+  "divisionId": 2718,
+  "start": "2027-03-14T17:30:00-04:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U12BB31",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471158,
   "divisionId": 2718,
   "start": "2027-03-20T15:45:00-04:00",
