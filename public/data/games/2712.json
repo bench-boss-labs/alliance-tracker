@@ -2907,6 +2907,21 @@
   "gamesheet": null
  },
  {
+  "id": 2408475,
+  "divisionId": 2712,
+  "start": "2027-01-23T14:30:00-05:00",
+  "away": "Lambeth Lancers",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U10BRS-130",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2379503,
   "divisionId": 2712,
   "start": "2027-01-23T15:30:00-05:00",
@@ -2917,21 +2932,6 @@
   "status": "scheduled",
   "venue": "AMC (West)",
   "code": "U10BE77",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2408475,
-  "divisionId": 2712,
-  "start": "2027-01-23T15:45:00-05:00",
-  "away": "Lambeth Lancers",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Clearwater (Blue)",
-  "code": "U10BRS-130",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

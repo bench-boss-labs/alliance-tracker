@@ -2046,6 +2046,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469854,
+  "divisionId": 2720,
+  "start": "2027-01-03T14:45:00-05:00",
+  "away": "South Huron Sabres",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U13A30",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469840,
   "divisionId": 2720,
   "start": "2027-01-03T15:00:00-05:00",
@@ -2071,21 +2086,6 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U13A3",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469854,
-  "divisionId": 2720,
-  "start": "2027-01-03T16:00:00-05:00",
-  "away": "South Huron Sabres",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Clearwater (Blue)",
-  "code": "U13A30",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

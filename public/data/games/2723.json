@@ -1917,6 +1917,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469701,
+  "divisionId": 2723,
+  "start": "2027-01-03T14:45:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U14C28",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469823,
   "divisionId": 2723,
   "start": "2027-01-03T16:00:00-05:00",
@@ -1942,21 +1957,6 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U14A37",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469701,
-  "divisionId": 2723,
-  "start": "2027-01-03T17:45:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Activa (Tom Graham)",
-  "code": "U14C28",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

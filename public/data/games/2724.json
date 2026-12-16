@@ -2535,6 +2535,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471198,
+  "divisionId": 2724,
+  "start": "2027-01-09T12:00:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U14BB26",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471246,
   "divisionId": 2724,
   "start": "2027-01-09T13:30:00-05:00",
@@ -2545,21 +2560,6 @@
   "status": "scheduled",
   "venue": "Central",
   "code": "U14B4",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471198,
-  "divisionId": 2724,
-  "start": "2027-01-09T13:30:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
-  "code": "U14BB26",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

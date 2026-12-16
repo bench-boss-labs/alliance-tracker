@@ -1971,6 +1971,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471302,
+  "divisionId": 2727,
+  "start": "2027-01-03T16:15:00-05:00",
+  "away": "North London Nationals",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Clearwater (Blue)",
+  "code": "U15BB14",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471295,
   "divisionId": 2727,
   "start": "2027-01-03T17:30:00-05:00",
@@ -2033,7 +2048,7 @@
  {
   "id": 2471335,
   "divisionId": 2727,
-  "start": "2027-01-09T15:00:00-05:00",
+  "start": "2027-01-09T13:30:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,
@@ -2228,7 +2243,7 @@
  {
   "id": 2471301,
   "divisionId": 2727,
-  "start": "2027-01-23T14:15:00-05:00",
+  "start": "2027-01-23T13:45:00-05:00",
   "away": "Brantford 99ers",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,
@@ -3383,7 +3398,7 @@
  {
   "id": 2471305,
   "divisionId": 2727,
-  "start": "2027-03-20T14:00:00-04:00",
+  "start": "2027-03-20T12:30:00-04:00",
   "away": "Waterloo Wolves",
   "home": "Sarnia Jr. Sting",
   "awayScore": null,
