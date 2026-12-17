@@ -1703,14 +1703,17 @@
   "start": "2026-12-16T20:00:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U15C11",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-16/20:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3235996
+  }
  },
  {
   "id": 2469034,
