@@ -2397,21 +2397,6 @@
   "gamesheet": null
  },
  {
-  "id": 2375762,
-  "divisionId": 2729,
-  "start": "2027-01-16T18:00:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#4)",
-  "code": "U16S128",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2375842,
   "divisionId": 2729,
   "start": "2027-01-17T13:45:00-05:00",
@@ -2902,6 +2887,21 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S73",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2375762,
+  "divisionId": 2729,
+  "start": "2027-02-10T19:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#1)",
+  "code": "U16S128",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

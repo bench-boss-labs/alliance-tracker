@@ -1512,7 +1512,10 @@
   "code": "U12A14",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4444/2026-12-10/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3235484
+  }
  },
  {
   "id": 2469349,

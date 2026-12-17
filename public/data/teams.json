@@ -2944,20 +2944,20 @@
   "logo": "logos/612db499a971.png"
  },
  {
-  "id": "2733:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2733,
-  "division": "U18 BB",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
- },
- {
   "id": "2733:waterloo-wolves-gold",
   "name": "Waterloo Wolves Gold",
   "divisionId": 2733,
   "division": "U18 BB",
   "association": "Waterloo Minor Hockey",
   "logo": "logos/1953df906ca9.png"
+ },
+ {
+  "id": "2733:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2733,
+  "division": "U18 BB",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2733:oakridge-aeros",

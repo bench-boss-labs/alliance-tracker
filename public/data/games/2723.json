@@ -2120,7 +2120,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Gretzky Center (#3)",
+  "venue": "Gretzky Center (#1)",
   "code": "U14C27",
   "liveBarn": null,
   "type": "regular",
@@ -2189,7 +2189,7 @@
  {
   "id": 2469704,
   "divisionId": 2723,
-  "start": "2027-01-17T17:45:00-05:00",
+  "start": "2027-01-17T17:30:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Kitchener Jr Rangers Red",
   "awayScore": null,
@@ -2549,7 +2549,7 @@
  {
   "id": 2469825,
   "divisionId": 2723,
-  "start": "2027-02-03T19:00:00-05:00",
+  "start": "2027-02-03T20:15:00-05:00",
   "away": "GLHA Jr Mustangs Purple",
   "home": "London Jr Knights White",
   "awayScore": null,

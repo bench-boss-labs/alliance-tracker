@@ -2142,21 +2142,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471653,
-  "divisionId": 2721,
-  "start": "2027-01-16T16:30:00-05:00",
-  "away": "North London Nationals",
-  "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Gretzky Center (#3)",
-  "code": "U13B27",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471623,
   "divisionId": 2721,
   "start": "2027-01-16T17:00:00-05:00",
@@ -2167,6 +2152,21 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U13BB63",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471653,
+  "divisionId": 2721,
+  "start": "2027-01-16T18:00:00-05:00",
+  "away": "North London Nationals",
+  "home": "Brantford 99ers",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Gretzky Center (#3)",
+  "code": "U13B27",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3042,6 +3042,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471588,
+  "divisionId": 2721,
+  "start": "2027-03-06T12:00:00-05:00",
+  "away": "Kitchener Jr Rangers",
+  "home": "Burlington Bulldogs Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Central",
+  "code": "U13BB46",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471708,
   "divisionId": 2721,
   "start": "2027-03-06T13:00:00-05:00",
@@ -3292,21 +3307,6 @@
   "status": "scheduled",
   "venue": "Argyle (B)",
   "code": "U13B46",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471588,
-  "divisionId": 2721,
-  "start": "2027-03-13T14:30:00-05:00",
-  "away": "Kitchener Jr Rangers",
-  "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Appleby (3)",
-  "code": "U13BB46",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
