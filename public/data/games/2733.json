@@ -2192,14 +2192,17 @@
   "start": "2026-12-16T20:00:00-05:00",
   "away": "Waterloo Wolves Gold",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Sports Park (1)",
   "code": "U18BR140",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3235969
+  }
  },
  {
   "id": 2379084,
