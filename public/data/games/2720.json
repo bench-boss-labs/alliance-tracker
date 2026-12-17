@@ -1706,14 +1706,17 @@
   "start": "2026-12-16T19:10:00-05:00",
   "away": "London Jr Knights White",
   "home": "St. Marys Rock",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "St. Marys (Rock)",
   "code": "U13A-IL16",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3248619
+  }
  },
  {
   "id": 2470047,

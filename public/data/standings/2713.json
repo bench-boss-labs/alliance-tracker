@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-14T02:57:37.129Z",
+ "updatedAt": "2026-12-17T01:46:14.151Z",
  "regular": [
   {
    "name": "East Division",
@@ -54,31 +54,31 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96948",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
-     "w": 4,
+     "gp": 15,
+     "w": 5,
      "l": 9,
      "t": 1,
-     "pts": 9,
-     "gf": 28,
-     "ga": 62,
-     "diff": -34,
-     "l10": "3-6-1",
-     "strk": "L2"
+     "pts": 11,
+     "gf": 32,
+     "ga": 63,
+     "diff": -31,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "Brantford 99ers",
      "teamId": "odb-96947",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 12,
+     "gp": 13,
      "w": 2,
-     "l": 9,
+     "l": 10,
      "t": 1,
      "pts": 5,
-     "gf": 32,
-     "ga": 61,
-     "diff": -29,
-     "l10": "2-7-1",
-     "strk": "L6"
+     "gf": 33,
+     "ga": 65,
+     "diff": -32,
+     "l10": "2-8",
+     "strk": "L7"
     }
    ]
   },
