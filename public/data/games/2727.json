@@ -3411,6 +3411,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471429,
+  "divisionId": 2727,
+  "start": "2027-03-20T12:45:00-04:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sports Park (2)",
+  "code": "U15B36",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471307,
   "divisionId": 2727,
   "start": "2027-03-20T14:30:00-04:00",
@@ -3421,21 +3436,6 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U15BB61",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471429,
-  "divisionId": 2727,
-  "start": "2027-03-20T16:00:00-04:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Sports Park (1)",
-  "code": "U15B36",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
