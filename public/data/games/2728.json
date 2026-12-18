@@ -1553,14 +1553,17 @@
   "start": "2026-12-17T20:15:00-05:00",
   "away": "Cambridge Jr RedHawks",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U16P3",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-17/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3237201
+  }
  },
  {
   "id": 2375194,

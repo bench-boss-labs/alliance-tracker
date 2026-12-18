@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-16T03:48:44.902Z",
+ "updatedAt": "2026-12-18T03:22:11.068Z",
  "regular": [
   {
    "name": "",
@@ -66,6 +66,21 @@
      "strk": "L1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97005",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 17,
+     "w": 7,
+     "l": 7,
+     "t": 3,
+     "pts": 17,
+     "gf": 46,
+     "ga": 49,
+     "diff": -3,
+     "l10": "5-4-1",
+     "strk": "W2"
+    },
+    {
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-97007",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
@@ -78,21 +93,6 @@
      "ga": 41,
      "diff": 9,
      "l10": "5-4-1",
-     "strk": "W1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97005",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 16,
-     "w": 6,
-     "l": 7,
-     "t": 3,
-     "pts": 15,
-     "gf": 43,
-     "ga": 48,
-     "diff": -5,
-     "l10": "4-5-1",
      "strk": "W1"
     },
     {
@@ -129,16 +129,16 @@
      "team": "Cambridge Jr RedHawks",
      "teamId": "odb-97006",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 16,
+     "gp": 17,
      "w": 2,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 4,
-     "gf": 32,
-     "ga": 99,
-     "diff": -67,
+     "gf": 33,
+     "ga": 102,
+     "diff": -69,
      "l10": "1-9",
-     "strk": "L5"
+     "strk": "L6"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
