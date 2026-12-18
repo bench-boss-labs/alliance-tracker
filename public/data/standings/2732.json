@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-16T03:50:16.353Z",
+ "updatedAt": "2026-12-18T03:42:14.243Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "W1"
     },
     {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97114",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 15,
+     "w": 10,
+     "l": 5,
+     "t": 0,
+     "pts": 20,
+     "gf": 65,
+     "ga": 28,
+     "diff": 37,
+     "l10": "8-2",
+     "strk": "W3"
+    },
+    {
      "team": "Waterloo Wolves",
      "teamId": "odb-97117",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
@@ -49,21 +64,6 @@
      "diff": 14,
      "l10": "7-1-2",
      "strk": "W1"
-    },
-    {
-     "team": "Kitchener Jr Rangers",
-     "teamId": "odb-97114",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 14,
-     "w": 9,
-     "l": 5,
-     "t": 0,
-     "pts": 18,
-     "gf": 61,
-     "ga": 27,
-     "diff": 34,
-     "l10": "7-3",
-     "strk": "W2"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -144,16 +144,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97121",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 13,
+     "gp": 14,
      "w": 3,
-     "l": 7,
+     "l": 8,
      "t": 3,
      "pts": 9,
-     "gf": 29,
-     "ga": 51,
-     "diff": -22,
-     "l10": "2-5-3",
-     "strk": "W1"
+     "gf": 30,
+     "ga": 55,
+     "diff": -25,
+     "l10": "2-6-2",
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
