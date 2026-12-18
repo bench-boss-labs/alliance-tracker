@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-15T05:03:10.155Z",
+ "updatedAt": "2026-12-18T01:41:34.686Z",
  "regular": [
   {
    "name": "",
@@ -226,16 +226,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97298",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 4,
+     "gp": 5,
      "w": 2,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 4,
-     "gf": 5,
-     "ga": 12,
-     "diff": -7,
-     "l10": "2-2",
-     "strk": "W1"
+     "gf": 6,
+     "ga": 14,
+     "diff": -8,
+     "l10": "2-3",
+     "strk": "L1"
     },
     {
      "team": "London Jr Knights White",
@@ -381,31 +381,31 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97061",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
      "l": 2,
-     "t": 1,
-     "pts": 1,
-     "gf": 5,
-     "ga": 13,
+     "t": 2,
+     "pts": 2,
+     "gf": 8,
+     "ga": 16,
      "diff": -8,
-     "l10": "0-2-1",
-     "strk": "T1"
+     "l10": "0-2-2",
+     "strk": "T2"
     },
     {
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97287",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
      "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 2,
-     "ga": 7,
+     "t": 1,
+     "pts": 1,
+     "gf": 5,
+     "ga": 10,
      "diff": -5,
-     "l10": "0-1",
-     "strk": "L1"
+     "l10": "0-1-1",
+     "strk": "T1"
     }
    ]
   }

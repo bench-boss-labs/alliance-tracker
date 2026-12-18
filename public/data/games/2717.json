@@ -1685,14 +1685,17 @@
   "start": "2026-12-17T19:00:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "New Hamburg Huskies",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Wilmot Complex (Schout)",
   "code": "U12A-IL-07",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3250600
+  }
  },
  {
   "id": 2469325,
@@ -1700,14 +1703,17 @@
   "start": "2026-12-17T19:00:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U12C60",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-17/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3237205
+  }
  },
  {
   "id": 2470065,
