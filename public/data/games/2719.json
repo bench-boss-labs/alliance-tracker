@@ -1775,14 +1775,17 @@
   "start": "2026-12-17T18:00:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 13,
+  "status": "final",
   "venue": "Zurich (Zurich)",
   "code": "U13P9",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2026-11-26/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3237173
+  }
  },
  {
   "id": 2374601,

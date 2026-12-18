@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-16T03:45:17.981Z",
+ "updatedAt": "2026-12-18T00:41:02.069Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96973",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 18,
-     "w": 17,
+     "gp": 19,
+     "w": 18,
      "l": 0,
      "t": 1,
-     "pts": 35,
-     "gf": 123,
-     "ga": 16,
-     "diff": 107,
+     "pts": 37,
+     "gf": 136,
+     "ga": 17,
+     "diff": 119,
      "l10": "10-0",
-     "strk": "W17"
+     "strk": "W18"
     },
     {
      "team": "Sun County Panthers",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96971",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 16,
+     "gp": 17,
      "w": 1,
-     "l": 14,
+     "l": 15,
      "t": 1,
      "pts": 3,
-     "gf": 25,
-     "ga": 93,
-     "diff": -68,
+     "gf": 26,
+     "ga": 106,
+     "diff": -80,
      "l10": "0-9-1",
-     "strk": "L6"
+     "strk": "L7"
     }
    ]
   }
