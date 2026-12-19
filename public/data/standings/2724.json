@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-14T02:30:53.180Z",
+ "updatedAt": "2026-12-19T22:58:29.324Z",
  "regular": [
   {
    "name": "",
@@ -253,34 +253,19 @@
    "name": "Tier 2 - B",
    "rows": [
     {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97245",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 1,
-     "diff": 6,
-     "l10": "1-0",
-     "strk": "W1"
-    },
-    {
      "team": "West London Hawks",
      "teamId": "odb-97244",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 1,
-     "w": 1,
+     "gp": 2,
+     "w": 2,
      "l": 0,
      "t": 0,
-     "pts": 2,
-     "gf": 9,
+     "pts": 4,
+     "gf": 15,
      "ga": 2,
-     "diff": 7,
-     "l10": "1-0",
-     "strk": "W1"
+     "diff": 13,
+     "l10": "2-0",
+     "strk": "W2"
     },
     {
      "team": "North London Nationals",
@@ -311,6 +296,21 @@
      "diff": 1,
      "l10": "1-0",
      "strk": "W1"
+    },
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97245",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
+     "gf": 7,
+     "ga": 7,
+     "diff": 0,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "Brantford 99ers",
