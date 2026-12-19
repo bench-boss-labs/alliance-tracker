@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-18T03:42:14.243Z",
+ "updatedAt": "2026-12-19T03:10:22.523Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97114",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 15,
-     "w": 10,
+     "gp": 16,
+     "w": 11,
      "l": 5,
      "t": 0,
-     "pts": 20,
-     "gf": 65,
-     "ga": 28,
-     "diff": 37,
+     "pts": 22,
+     "gf": 73,
+     "ga": 30,
+     "diff": 43,
      "l10": "8-2",
-     "strk": "W3"
+     "strk": "W4"
     },
     {
      "team": "Waterloo Wolves",
@@ -96,21 +96,6 @@
      "strk": "T3"
     },
     {
-     "team": "Mt. Brydges Cougars",
-     "teamId": "odb-97292",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 15,
-     "w": 5,
-     "l": 8,
-     "t": 2,
-     "pts": 12,
-     "gf": 38,
-     "ga": 47,
-     "diff": -9,
-     "l10": "4-4-2",
-     "strk": "W1"
-    },
-    {
      "team": "Brantford 99ers",
      "teamId": "odb-97112",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -123,6 +108,21 @@
      "ga": 44,
      "diff": -12,
      "l10": "3-6-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Mt. Brydges Cougars",
+     "teamId": "odb-97292",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
+     "gp": 16,
+     "w": 5,
+     "l": 9,
+     "t": 2,
+     "pts": 12,
+     "gf": 40,
+     "ga": 55,
+     "diff": -15,
+     "l10": "4-5-1",
      "strk": "L1"
     },
     {

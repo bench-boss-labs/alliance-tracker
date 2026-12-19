@@ -2243,14 +2243,17 @@
   "start": "2026-12-18T20:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U18BR63",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-18/20:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3238609
+  }
  },
  {
   "id": 2379227,

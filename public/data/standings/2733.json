@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-19T02:41:35.820Z",
+ "updatedAt": "2026-12-19T03:10:52.626Z",
  "regular": [
   {
    "name": "",
@@ -36,6 +36,21 @@
      "strk": "L1"
     },
     {
+     "team": "Kitchener Jr Rangers",
+     "teamId": "odb-97124",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 17,
+     "w": 11,
+     "l": 5,
+     "t": 1,
+     "pts": 23,
+     "gf": 68,
+     "ga": 31,
+     "diff": 37,
+     "l10": "5-4-1",
+     "strk": "W1"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97123",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -64,21 +79,6 @@
      "diff": 23,
      "l10": "8-2",
      "strk": "W1"
-    },
-    {
-     "team": "Kitchener Jr Rangers",
-     "teamId": "odb-97124",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 16,
-     "w": 10,
-     "l": 5,
-     "t": 1,
-     "pts": 21,
-     "gf": 64,
-     "ga": 29,
-     "diff": 35,
-     "l10": "4-5-1",
-     "strk": "L1"
     },
     {
      "team": "West London Hawks Black",
@@ -234,16 +234,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-98278",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 1,
      "pts": 3,
-     "gf": 23,
-     "ga": 84,
-     "diff": -61,
+     "gf": 25,
+     "ga": 88,
+     "diff": -63,
      "l10": "0-10",
-     "strk": "L11"
+     "strk": "L12"
     }
    ]
   }
