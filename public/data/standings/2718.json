@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-19T21:51:27.702Z",
+ "updatedAt": "2026-12-19T22:21:26.265Z",
  "regular": [
   {
    "name": "",
@@ -393,6 +393,21 @@
      "strk": "W1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-98138",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 2,
+     "w": 1,
+     "l": 0,
+     "t": 1,
+     "pts": 3,
+     "gf": 7,
+     "ga": 1,
+     "diff": 6,
+     "l10": "1-0-1",
+     "strk": "W1"
+    },
+    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97220",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -438,34 +453,19 @@
      "strk": "L1"
     },
     {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-98138",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 1,
-     "w": 0,
-     "l": 0,
-     "t": 1,
-     "pts": 1,
-     "gf": 1,
-     "ga": 1,
-     "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
-    },
-    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97213",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 2,
+     "gp": 3,
      "w": 0,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 0,
      "gf": 2,
-     "ga": 7,
-     "diff": -5,
-     "l10": "0-2",
-     "strk": "L2"
+     "ga": 13,
+     "diff": -11,
+     "l10": "0-3",
+     "strk": "L3"
     },
     {
      "team": "Burlington Bulldogs White",

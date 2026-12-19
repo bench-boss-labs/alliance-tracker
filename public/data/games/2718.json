@@ -2378,14 +2378,17 @@
   "start": "2026-12-19T16:15:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U12BB37",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-19/16:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240256
+  }
  },
  {
   "id": 2471117,
