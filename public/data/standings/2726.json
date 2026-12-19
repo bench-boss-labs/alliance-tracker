@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-12-19T20:52:12.830Z",
+ "updatedAt": "2026-12-19T22:02:29.111Z",
  "regular": [
   {
    "name": "",
@@ -223,19 +223,19 @@
      "strk": "W2"
     },
     {
-     "team": "Stratford Warriors",
-     "teamId": "odb-97098",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 4,
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97301",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 3,
      "w": 2,
-     "l": 2,
+     "l": 1,
      "t": 0,
      "pts": 4,
-     "gf": 14,
-     "ga": 15,
-     "diff": -1,
-     "l10": "2-2",
-     "strk": "W1"
+     "gf": 15,
+     "ga": 6,
+     "diff": 9,
+     "l10": "2-1",
+     "strk": "W2"
     },
     {
      "team": "Burlington Raiders",
@@ -251,6 +251,21 @@
      "diff": 2,
      "l10": "2-2",
      "strk": "L1"
+    },
+    {
+     "team": "Stratford Warriors",
+     "teamId": "odb-97098",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
+     "gp": 4,
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "pts": 4,
+     "gf": 14,
+     "ga": 15,
+     "diff": -1,
+     "l10": "2-2",
+     "strk": "W1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
@@ -280,21 +295,6 @@
      "ga": 2,
      "diff": 3,
      "l10": "1-0",
-     "strk": "W1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Blue",
-     "teamId": "odb-97301",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 11,
-     "ga": 5,
-     "diff": 6,
-     "l10": "1-1",
      "strk": "W1"
     }
    ]
