@@ -1778,14 +1778,17 @@
   "start": "2026-12-19T14:20:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U13C29",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240207
+  }
  },
  {
   "id": 2470016,
