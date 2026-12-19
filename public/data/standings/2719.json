@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-18T00:41:02.069Z",
+ "updatedAt": "2026-12-19T00:43:05.605Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96973",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 19,
-     "w": 18,
+     "gp": 20,
+     "w": 19,
      "l": 0,
      "t": 1,
-     "pts": 37,
-     "gf": 136,
-     "ga": 17,
-     "diff": 119,
+     "pts": 39,
+     "gf": 139,
+     "ga": 18,
+     "diff": 121,
      "l10": "10-0",
-     "strk": "W18"
+     "strk": "W19"
     },
     {
      "team": "Sun County Panthers",
@@ -114,16 +114,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96978",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
+     "gp": 15,
      "w": 5,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "pts": 11,
-     "gf": 30,
-     "ga": 56,
-     "diff": -26,
-     "l10": "4-6",
-     "strk": "L1"
+     "gf": 31,
+     "ga": 59,
+     "diff": -28,
+     "l10": "3-7",
+     "strk": "L2"
     },
     {
      "team": "Elgin-Middlesex Canucks",

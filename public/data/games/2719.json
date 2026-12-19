@@ -1793,14 +1793,17 @@
   "start": "2026-12-18T18:00:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U13P18",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3238504
+  }
  },
  {
   "id": 2374560,
