@@ -1574,14 +1574,17 @@
   "start": "2026-12-18T19:05:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "Ayr Flames",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 4,
+  "status": "final",
   "venue": "NDCC (NDCC)",
   "code": "U11A-IL-02",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4676/2026-12-18/19:05",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3252681
+  }
  },
  {
   "id": 2468933,

@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-18T01:11:34.875Z",
+ "updatedAt": "2026-12-19T01:38:26.457Z",
  "regular": [
   {
    "name": "",
@@ -99,16 +99,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96963",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 14,
-     "w": 6,
+     "gp": 15,
+     "w": 7,
      "l": 8,
      "t": 0,
-     "pts": 12,
-     "gf": 44,
-     "ga": 43,
-     "diff": 1,
-     "l10": "3-7",
-     "strk": "W1"
+     "pts": 14,
+     "gf": 47,
+     "ga": 44,
+     "diff": 3,
+     "l10": "4-6",
+     "strk": "W2"
     },
     {
      "team": "Brantford 99ers",
@@ -144,16 +144,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96965",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 17,
+     "gp": 18,
      "w": 1,
-     "l": 15,
+     "l": 16,
      "t": 1,
      "pts": 3,
-     "gf": 32,
-     "ga": 108,
-     "diff": -76,
-     "l10": "1-8-1",
-     "strk": "T1"
+     "gf": 33,
+     "ga": 111,
+     "diff": -78,
+     "l10": "0-9-1",
+     "strk": "L1"
     }
    ]
   }
