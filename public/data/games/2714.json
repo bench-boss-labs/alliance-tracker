@@ -1610,14 +1610,17 @@
   "start": "2026-12-19T12:30:00-05:00",
   "away": "Kitchener Jr Rangers Blue",
   "home": "Delhi-Norwich 59ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Delhi (Delhi)",
   "code": "U11A-IL-08",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4267/2026-12-19/12:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3253200
+  }
  },
  {
   "id": 2468835,
