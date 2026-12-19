@@ -1736,14 +1736,17 @@
   "start": "2026-12-19T12:00:00-05:00",
   "away": "South Huron Sabres",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12A13",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-19/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242802
+  }
  },
  {
   "id": 2469267,
@@ -1751,14 +1754,17 @@
   "start": "2026-12-19T12:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Gretzky Center (#1)",
   "code": "U12C6",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2026-12-19/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240116
+  }
  },
  {
   "id": 2469310,

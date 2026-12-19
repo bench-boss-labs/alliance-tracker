@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-16T03:41:50.411Z",
+ "updatedAt": "2026-12-19T18:41:57.174Z",
  "regular": [
   {
    "name": "East Division",
@@ -101,6 +101,21 @@
      "strk": "T1"
     },
     {
+     "team": "Sarnia-Lambton Jr Sting",
+     "teamId": "odb-96943",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
+     "gp": 13,
+     "w": 10,
+     "l": 2,
+     "t": 1,
+     "pts": 21,
+     "gf": 88,
+     "ga": 33,
+     "diff": 55,
+     "l10": "9-1",
+     "strk": "W2"
+    },
+    {
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96940",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
@@ -114,21 +129,6 @@
      "diff": 60,
      "l10": "6-2-2",
      "strk": "T1"
-    },
-    {
-     "team": "Sarnia-Lambton Jr Sting",
-     "teamId": "odb-96943",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 12,
-     "w": 9,
-     "l": 2,
-     "t": 1,
-     "pts": 19,
-     "gf": 80,
-     "ga": 31,
-     "diff": 49,
-     "l10": "9-1",
-     "strk": "W1"
     },
     {
      "team": "London Jr Knights",
@@ -164,16 +164,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96939",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 14,
+     "gp": 15,
      "w": 3,
-     "l": 11,
+     "l": 12,
      "t": 0,
      "pts": 6,
-     "gf": 38,
-     "ga": 110,
-     "diff": -72,
+     "gf": 40,
+     "ga": 118,
+     "diff": -78,
      "l10": "3-7",
-     "strk": "L3"
+     "strk": "L4"
     }
    ]
   }

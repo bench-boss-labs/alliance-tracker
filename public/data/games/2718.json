@@ -2324,14 +2324,17 @@
   "start": "2026-12-19T12:00:00-05:00",
   "away": "Burlington Bulldogs White",
   "home": "Burlington Bulldogs Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 6,
+  "status": "final",
   "venue": "Central (Central)",
   "code": "U12BB29",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2026-12-19/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3239542
+  }
  },
  {
   "id": 2471127,
