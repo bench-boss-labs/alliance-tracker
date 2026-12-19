@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-19T23:10:13.055Z",
+ "updatedAt": "2026-12-19T23:41:09.005Z",
  "regular": [
   {
    "name": "",
@@ -363,17 +363,17 @@
      "strk": "W2"
     },
     {
-     "team": "North London Nationals",
-     "teamId": "odb-97256",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97258",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
      "gp": 1,
      "w": 1,
      "l": 0,
      "t": 0,
      "pts": 2,
-     "gf": 5,
-     "ga": 4,
-     "diff": 1,
+     "gf": 8,
+     "ga": 2,
+     "diff": 6,
      "l10": "1-0",
      "strk": "W1"
     },
@@ -390,6 +390,21 @@
      "ga": 10,
      "diff": 0,
      "l10": "1-2",
+     "strk": "L1"
+    },
+    {
+     "team": "North London Nationals",
+     "teamId": "odb-97256",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
+     "gf": 7,
+     "ga": 12,
+     "diff": -5,
+     "l10": "1-1",
      "strk": "L1"
     },
     {
@@ -421,21 +436,6 @@
      "diff": -9,
      "l10": "0-3",
      "strk": "L3"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97258",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   }

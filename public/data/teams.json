@@ -2536,6 +2536,14 @@
   "logo": "logos/0f4ddfdee820.png"
  },
  {
+  "id": "2729:st-thomas-jr-stars",
+  "name": "St. Thomas Jr Stars",
+  "divisionId": 2729,
+  "division": "U16 AA-A",
+  "association": null,
+  "logo": "logos/612db499a971.png"
+ },
+ {
   "id": "2729:cambridge-hawks",
   "name": "Cambridge Hawks",
   "divisionId": 2729,
@@ -2550,14 +2558,6 @@
   "division": "U16 AA-A",
   "association": "Sarnia Minor Hockey",
   "logo": "logos/704c833c6aca.png"
- },
- {
-  "id": "2729:st-thomas-jr-stars",
-  "name": "St. Thomas Jr Stars",
-  "divisionId": 2729,
-  "division": "U16 AA-A",
-  "association": null,
-  "logo": "logos/612db499a971.png"
  },
  {
   "id": "2729:kitchener-jr-rangers-red",

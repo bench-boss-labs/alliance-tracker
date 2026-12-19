@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-19T01:38:26.457Z",
+ "updatedAt": "2026-12-19T23:38:18.691Z",
  "regular": [
   {
    "name": "",
@@ -114,16 +114,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96957",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
-     "w": 4,
+     "gp": 18,
+     "w": 5,
      "l": 10,
      "t": 3,
-     "pts": 11,
-     "gf": 36,
+     "pts": 13,
+     "gf": 41,
      "ga": 70,
-     "diff": -34,
+     "diff": -29,
      "l10": "2-5-3",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
@@ -144,16 +144,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-96965",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 18,
+     "gp": 19,
      "w": 1,
-     "l": 16,
+     "l": 17,
      "t": 1,
      "pts": 3,
      "gf": 33,
-     "ga": 111,
-     "diff": -78,
+     "ga": 116,
+     "diff": -83,
      "l10": "0-9-1",
-     "strk": "L1"
+     "strk": "L2"
     }
    ]
   }

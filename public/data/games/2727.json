@@ -1853,14 +1853,17 @@
   "start": "2026-12-19T17:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Carling (A)",
   "code": "U15BB48",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2026-12-19/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240536
+  }
  },
  {
   "id": 2471296,

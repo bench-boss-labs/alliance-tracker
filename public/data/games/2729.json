@@ -1898,14 +1898,17 @@
   "start": "2026-12-19T16:30:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U16S55",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-19/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240155
+  }
  },
  {
   "id": 2375881,
