@@ -1442,14 +1442,17 @@
   "start": "2026-12-18T20:15:00-05:00",
   "away": "London Jr Knights",
   "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U18P119",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-18/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3238578
+  }
  },
  {
   "id": 2373386,
@@ -1457,14 +1460,17 @@
   "start": "2026-12-18T20:30:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Windsor Jr Spitfires",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Central Park (North)",
   "code": "U18P38",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2026-12-18/20:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3238579
+  }
  },
  {
   "id": 2373411,
