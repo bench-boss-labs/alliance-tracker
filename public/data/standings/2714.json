@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-19T19:13:51.368Z",
+ "updatedAt": "2026-12-19T20:59:54.927Z",
  "regular": [
   {
    "name": "",
@@ -288,19 +288,19 @@
    "name": "Constellation",
    "rows": [
     {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97047",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 2,
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97043",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 3,
      "w": 2,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 4,
-     "gf": 8,
-     "ga": 4,
-     "diff": 4,
-     "l10": "2-0",
-     "strk": "W2"
+     "gf": 14,
+     "ga": 7,
+     "diff": 7,
+     "l10": "2-1",
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -318,18 +318,18 @@
      "strk": "L1"
     },
     {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97043",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 2,
-     "w": 1,
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97047",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 3,
+     "w": 2,
      "l": 1,
      "t": 0,
-     "pts": 2,
-     "gf": 10,
-     "ga": 7,
-     "diff": 3,
-     "l10": "1-1",
+     "pts": 4,
+     "gf": 8,
+     "ga": 8,
+     "diff": 0,
+     "l10": "2-1",
      "strk": "L1"
     },
     {
