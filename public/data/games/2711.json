@@ -1724,14 +1724,17 @@
   "start": "2026-12-19T12:15:00-05:00",
   "away": "New Hamburg Huskies",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Grand River (Grand River)",
   "code": "U10A5",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2026-12-19/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240038
+  }
  },
  {
   "id": 2468986,

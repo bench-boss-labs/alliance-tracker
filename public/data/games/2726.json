@@ -1721,14 +1721,17 @@
   "start": "2026-12-19T11:45:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U15A28",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-19/11:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3239323
+  }
  },
  {
   "id": 2469996,
