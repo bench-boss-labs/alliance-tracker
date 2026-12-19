@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-19T02:08:24.974Z",
+ "updatedAt": "2026-12-19T19:41:48.745Z",
  "regular": [
   {
    "name": "",
@@ -69,31 +69,31 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96979",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 18,
+     "gp": 19,
      "w": 10,
-     "l": 6,
+     "l": 7,
      "t": 2,
      "pts": 22,
      "gf": 77,
-     "ga": 61,
-     "diff": 16,
-     "l10": "5-4-1",
-     "strk": "L1"
+     "ga": 63,
+     "diff": 14,
+     "l10": "4-5-1",
+     "strk": "L2"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96975",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 16,
-     "w": 8,
+     "gp": 17,
+     "w": 9,
      "l": 4,
      "t": 4,
-     "pts": 20,
-     "gf": 46,
+     "pts": 22,
+     "gf": 48,
      "ga": 37,
-     "diff": 9,
-     "l10": "4-4-2",
-     "strk": "W1"
+     "diff": 11,
+     "l10": "5-4-1",
+     "strk": "W2"
     },
     {
      "team": "Kitchener Jr Rangers",

@@ -1742,14 +1742,17 @@
   "start": "2026-12-19T13:00:00-05:00",
   "away": "Strathroy Jr. Rockets",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U13A14",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-19/13:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240205
+  }
  },
  {
   "id": 2469415,
@@ -1757,14 +1760,17 @@
   "start": "2026-12-19T13:15:00-05:00",
   "away": "Stratford Warriors",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U13C42",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-19/13:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240206
+  }
  },
  {
   "id": 2469406,
