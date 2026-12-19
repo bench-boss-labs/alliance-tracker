@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-19T02:29:48.779Z",
+ "updatedAt": "2026-12-19T02:59:55.122Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97109",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 17,
-     "w": 15,
+     "gp": 18,
+     "w": 16,
      "l": 1,
      "t": 1,
-     "pts": 31,
-     "gf": 86,
-     "ga": 20,
-     "diff": 66,
+     "pts": 33,
+     "gf": 90,
+     "ga": 21,
+     "diff": 69,
      "l10": "8-1-1",
-     "strk": "W7"
+     "strk": "W8"
     },
     {
      "team": "London Jr Knights Green",
@@ -69,16 +69,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97103",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 21,
+     "gp": 22,
      "w": 7,
-     "l": 10,
+     "l": 11,
      "t": 4,
      "pts": 18,
-     "gf": 57,
-     "ga": 68,
-     "diff": -11,
+     "gf": 58,
+     "ga": 72,
+     "diff": -14,
      "l10": "3-6-1",
-     "strk": "L3"
+     "strk": "L4"
     },
     {
      "team": "Sarnia Jr. Sting",
