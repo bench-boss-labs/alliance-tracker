@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-19T14:06:13.195Z",
+ "updatedAt": "2026-12-19T18:01:59.829Z",
  "regular": [
   {
    "name": "",
@@ -253,21 +253,6 @@
      "strk": "T1"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97036",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 3,
-     "w": 0,
-     "l": 2,
-     "t": 1,
-     "pts": 1,
-     "gf": 5,
-     "ga": 9,
-     "diff": -4,
-     "l10": "0-2-1",
-     "strk": "L1"
-    },
-    {
      "team": "Burlington Raiders",
      "teamId": "odb-97294",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
@@ -281,6 +266,21 @@
      "diff": -12,
      "l10": "0-2-1",
      "strk": "T1"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97036",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 4,
+     "w": 0,
+     "l": 3,
+     "t": 1,
+     "pts": 1,
+     "gf": 5,
+     "ga": 16,
+     "diff": -11,
+     "l10": "0-3-1",
+     "strk": "L2"
     },
     {
      "team": "Brantford 99ers",
