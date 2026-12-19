@@ -1706,14 +1706,17 @@
   "start": "2026-12-19T11:45:00-05:00",
   "away": "Delhi-Norwich 59ers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U10A1",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3239518
+  }
  },
  {
   "id": 2469941,
