@@ -2192,14 +2192,17 @@
   "start": "2026-12-19T10:15:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U10BE56",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3239221
+  }
  },
  {
   "id": 2379432,
