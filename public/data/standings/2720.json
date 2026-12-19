@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-17T01:46:44.083Z",
+ "updatedAt": "2026-12-19T14:09:40.297Z",
  "regular": [
   {
    "name": "",
@@ -208,6 +208,21 @@
    "name": "Bristol",
    "rows": [
     {
+     "team": "Burlington Raiders",
+     "teamId": "odb-97075",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
+     "gp": 4,
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "pts": 6,
+     "gf": 19,
+     "ga": 2,
+     "diff": 17,
+     "l10": "3-1",
+     "strk": "W2"
+    },
+    {
      "team": "London Jr Knights White",
      "teamId": "odb-97070",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
@@ -221,21 +236,6 @@
      "diff": 8,
      "l10": "3-1",
      "strk": "L1"
-    },
-    {
-     "team": "Burlington Raiders",
-     "teamId": "odb-97075",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 3,
-     "w": 2,
-     "l": 1,
-     "t": 0,
-     "pts": 4,
-     "gf": 12,
-     "ga": 1,
-     "diff": 11,
-     "l10": "2-1",
-     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",

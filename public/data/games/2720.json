@@ -1724,14 +1724,17 @@
   "start": "2026-12-18T18:30:00-05:00",
   "away": "Burlington Raiders",
   "home": "Elgin-Thames 73s",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 1,
+  "status": "final",
   "venue": "East Elgin (Kinsmen)",
   "code": "U13A-IL4",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3239177
+  }
  },
  {
   "id": 2469862,
@@ -2454,6 +2457,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469841,
+  "divisionId": 2720,
+  "start": "2027-01-24T16:30:00-05:00",
+  "away": "Delhi-Norwich 59ers",
+  "home": "Kitchener Jr Rangers Blue",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sportsworld (Spectator)",
+  "code": "U13A19",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469364,
   "divisionId": 2720,
   "start": "2027-01-24T16:45:00-05:00",
@@ -2464,21 +2482,6 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U13A65",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469841,
-  "divisionId": 2720,
-  "start": "2027-01-24T17:15:00-05:00",
-  "away": "Delhi-Norwich 59ers",
-  "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Activa (Tom Graham)",
-  "code": "U13A19",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

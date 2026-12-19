@@ -2097,21 +2097,6 @@
   "gamesheet": null
  },
  {
-  "id": 2469893,
-  "divisionId": 2714,
-  "start": "2027-01-16T13:00:00-05:00",
-  "away": "Ayr Flames",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Red)",
-  "code": "U11A29",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2468826,
   "divisionId": 2714,
   "start": "2027-01-16T14:45:00-05:00",
@@ -2137,21 +2122,6 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U11C1",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469894,
-  "divisionId": 2714,
-  "start": "2027-01-17T16:15:00-05:00",
-  "away": "Brant Battalion",
-  "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Reeves CC (Red)",
-  "code": "U11A11",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2427,6 +2397,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469894,
+  "divisionId": 2714,
+  "start": "2027-02-07T13:45:00-05:00",
+  "away": "Brant Battalion",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U11A11",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468824,
   "divisionId": 2714,
   "start": "2027-02-07T15:45:00-05:00",
@@ -2572,6 +2557,21 @@
   "status": "scheduled",
   "venue": "Tri-Township",
   "code": "U11C43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2469893,
+  "divisionId": 2714,
+  "start": "2027-02-14T15:45:00-05:00",
+  "away": "Ayr Flames",
+  "home": "Woodstock Jr Navy Vets",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Reeves CC (Red)",
+  "code": "U11A29",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

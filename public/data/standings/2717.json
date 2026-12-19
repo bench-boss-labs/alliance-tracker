@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-18T01:41:34.686Z",
+ "updatedAt": "2026-12-19T14:08:31.062Z",
  "regular": [
   {
    "name": "",
@@ -286,16 +286,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97062",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
-     "gf": 0,
-     "ga": 15,
-     "diff": -15,
-     "l10": "0-1",
-     "strk": "L1"
+     "gf": 1,
+     "ga": 17,
+     "diff": -16,
+     "l10": "0-2",
+     "strk": "L2"
     }
    ]
   },
