@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-19T18:41:57.174Z",
+ "updatedAt": "2026-12-19T22:46:55.974Z",
  "regular": [
   {
    "name": "East Division",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96945",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
-     "w": 12,
+     "gp": 16,
+     "w": 13,
      "l": 1,
      "t": 2,
-     "pts": 26,
-     "gf": 89,
-     "ga": 28,
-     "diff": 61,
+     "pts": 28,
+     "gf": 98,
+     "ga": 30,
+     "diff": 68,
      "l10": "8-1-1",
-     "strk": "W4"
+     "strk": "W5"
     },
     {
      "team": "Brantford 99ers",
@@ -69,16 +69,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96938",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 2,
-     "gf": 28,
-     "ga": 99,
-     "diff": -71,
+     "gf": 30,
+     "ga": 108,
+     "diff": -78,
      "l10": "0-10",
-     "strk": "L11"
+     "strk": "L12"
     }
    ]
   },
@@ -134,31 +134,31 @@
      "team": "London Jr Knights",
      "teamId": "odb-96944",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 12,
-     "w": 6,
+     "gp": 13,
+     "w": 7,
      "l": 5,
      "t": 1,
-     "pts": 13,
-     "gf": 39,
-     "ga": 41,
-     "diff": -2,
+     "pts": 15,
+     "gf": 43,
+     "ga": 44,
+     "diff": -1,
      "l10": "4-5-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96946",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 17,
+     "gp": 18,
      "w": 4,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "pts": 9,
-     "gf": 61,
-     "ga": 112,
-     "diff": -51,
+     "gf": 64,
+     "ga": 116,
+     "diff": -52,
      "l10": "2-7-1",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Chatham-Kent Cyclones",

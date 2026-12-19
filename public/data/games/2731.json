@@ -1478,14 +1478,17 @@
   "start": "2026-12-19T15:45:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 9,
+  "status": "final",
   "venue": "RIM Park (Pillers)",
   "code": "U18P35",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3240409
+  }
  },
  {
   "id": 2373282,

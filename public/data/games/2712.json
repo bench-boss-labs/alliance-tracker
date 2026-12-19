@@ -2282,14 +2282,17 @@
   "start": "2026-12-19T15:30:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U10BE20",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-12-19/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240028
+  }
  },
  {
   "id": 2411527,
@@ -2297,14 +2300,17 @@
   "start": "2026-12-19T16:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Oakridge (Oakridge)",
   "code": "U10BW12",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2026-12-19/16:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240029
+  }
  },
  {
   "id": 2408460,

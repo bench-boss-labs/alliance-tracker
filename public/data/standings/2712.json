@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-19T21:09:43.863Z",
+ "updatedAt": "2026-12-19T22:47:15.485Z",
  "regular": [
   {
    "name": "East Division",
@@ -69,16 +69,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97183",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 14,
-     "w": 7,
+     "gp": 15,
+     "w": 8,
      "l": 6,
      "t": 1,
-     "pts": 15,
-     "gf": 45,
+     "pts": 17,
+     "gf": 46,
      "ga": 35,
-     "diff": 10,
-     "l10": "5-4-1",
-     "strk": "W2"
+     "diff": 11,
+     "l10": "6-4",
+     "strk": "W3"
     },
     {
      "team": "Cambridge Hawks",
@@ -114,16 +114,16 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98280",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 14,
+     "gp": 15,
      "w": 1,
-     "l": 11,
+     "l": 12,
      "t": 2,
      "pts": 4,
      "gf": 19,
-     "ga": 57,
-     "diff": -38,
+     "ga": 58,
+     "diff": -39,
      "l10": "1-8-1",
-     "strk": "W1"
+     "strk": "L1"
     }
    ]
   },
@@ -164,31 +164,31 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97178",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 16,
+     "gp": 17,
      "w": 8,
-     "l": 5,
+     "l": 6,
      "t": 3,
      "pts": 19,
-     "gf": 57,
-     "ga": 56,
-     "diff": 1,
-     "l10": "5-4-1",
-     "strk": "L1"
+     "gf": 59,
+     "ga": 61,
+     "diff": -2,
+     "l10": "5-5",
+     "strk": "L2"
     },
     {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97179",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 16,
-     "w": 6,
+     "gp": 17,
+     "w": 7,
      "l": 7,
      "t": 3,
-     "pts": 15,
-     "gf": 47,
-     "ga": 41,
-     "diff": 6,
+     "pts": 17,
+     "gf": 52,
+     "ga": 43,
+     "diff": 9,
      "l10": "4-4-2",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "London Bandits",
