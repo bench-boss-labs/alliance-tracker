@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-17T15:10:10.428Z",
+ "updatedAt": "2026-12-19T02:29:48.779Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97105",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 17,
-     "w": 13,
+     "gp": 18,
+     "w": 14,
      "l": 3,
      "t": 1,
-     "pts": 27,
-     "gf": 76,
-     "ga": 34,
-     "diff": 42,
+     "pts": 29,
+     "gf": 82,
+     "ga": 37,
+     "diff": 45,
      "l10": "8-2",
-     "strk": "W7"
+     "strk": "W8"
     },
     {
      "team": "Brantford 99ers",
@@ -81,21 +81,6 @@
      "strk": "L3"
     },
     {
-     "team": "St. Thomas Jr Stars",
-     "teamId": "odb-97111",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 16,
-     "w": 6,
-     "l": 5,
-     "t": 5,
-     "pts": 17,
-     "gf": 49,
-     "ga": 49,
-     "diff": 0,
-     "l10": "4-3-3",
-     "strk": "W1"
-    },
-    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97107",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -109,6 +94,21 @@
      "diff": -1,
      "l10": "6-3-1",
      "strk": "W1"
+    },
+    {
+     "team": "St. Thomas Jr Stars",
+     "teamId": "odb-97111",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
+     "gp": 17,
+     "w": 6,
+     "l": 6,
+     "t": 5,
+     "pts": 17,
+     "gf": 52,
+     "ga": 55,
+     "diff": -3,
+     "l10": "4-4-2",
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers Red",
