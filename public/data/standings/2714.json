@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-19T21:50:27.816Z",
+ "updatedAt": "2026-12-19T22:31:09.383Z",
  "regular": [
   {
    "name": "",
@@ -288,6 +288,21 @@
    "name": "Constellation",
    "rows": [
     {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97042",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 4,
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "pts": 6,
+     "gf": 13,
+     "ga": 10,
+     "diff": 3,
+     "l10": "3-1",
+     "strk": "W1"
+    },
+    {
      "team": "London Jr Knights Green",
      "teamId": "odb-97043",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
@@ -301,21 +316,6 @@
      "diff": 7,
      "l10": "2-1",
      "strk": "W1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-97042",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 3,
-     "w": 2,
-     "l": 1,
-     "t": 0,
-     "pts": 4,
-     "gf": 8,
-     "ga": 6,
-     "diff": 2,
-     "l10": "2-1",
-     "strk": "L1"
     },
     {
      "team": "Waterloo Wolves",
@@ -336,16 +336,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97286",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 2,
+     "gp": 3,
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 2,
-     "gf": 8,
-     "ga": 9,
-     "diff": -1,
-     "l10": "1-1",
-     "strk": "W1"
+     "gf": 12,
+     "ga": 14,
+     "diff": -2,
+     "l10": "1-2",
+     "strk": "L1"
     },
     {
      "team": "Brantford 99ers",
