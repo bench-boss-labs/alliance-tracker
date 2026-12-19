@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-16T03:48:22.298Z",
+ "updatedAt": "2026-12-19T03:39:28.039Z",
  "regular": [
   {
    "name": "",
@@ -268,34 +268,34 @@
      "strk": "W1"
     },
     {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97263",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 5,
-     "ga": 4,
-     "diff": 1,
-     "l10": "1-0",
-     "strk": "W1"
-    },
-    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97252",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 2,
-     "w": 0,
+     "gp": 3,
+     "w": 1,
      "l": 2,
      "t": 0,
-     "pts": 0,
+     "pts": 2,
+     "gf": 10,
+     "ga": 10,
+     "diff": 0,
+     "l10": "1-2",
+     "strk": "W1"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97263",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
      "gf": 6,
-     "ga": 9,
-     "diff": -3,
-     "l10": "0-2",
-     "strk": "L2"
+     "ga": 8,
+     "diff": -2,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "Burlington Bulldogs Blue",

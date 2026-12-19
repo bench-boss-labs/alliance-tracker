@@ -1529,14 +1529,17 @@
   "start": "2026-12-18T20:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U18S8",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-18/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3238515
+  }
  },
  {
   "id": 2376011,

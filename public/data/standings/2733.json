@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-19T03:10:52.626Z",
+ "updatedAt": "2026-12-19T03:41:17.810Z",
  "regular": [
   {
    "name": "",
@@ -18,6 +18,21 @@
      "ga": 33,
      "diff": 37,
      "l10": "8-1-1",
+     "strk": "W1"
+    },
+    {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97123",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 18,
+     "w": 12,
+     "l": 5,
+     "t": 1,
+     "pts": 25,
+     "gf": 87,
+     "ga": 45,
+     "diff": 42,
+     "l10": "5-4-1",
      "strk": "W1"
     },
     {
@@ -49,21 +64,6 @@
      "diff": 37,
      "l10": "5-4-1",
      "strk": "W1"
-    },
-    {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97123",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 17,
-     "w": 11,
-     "l": 5,
-     "t": 1,
-     "pts": 23,
-     "gf": 81,
-     "ga": 44,
-     "diff": 37,
-     "l10": "4-5-1",
-     "strk": "L2"
     },
     {
      "team": "Brantford 99ers",
@@ -114,16 +114,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97132",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 16,
+     "gp": 17,
      "w": 7,
-     "l": 7,
+     "l": 8,
      "t": 2,
      "pts": 16,
-     "gf": 51,
-     "ga": 45,
-     "diff": 6,
-     "l10": "4-5-1",
-     "strk": "L1"
+     "gf": 52,
+     "ga": 51,
+     "diff": 1,
+     "l10": "3-6-1",
+     "strk": "L2"
     },
     {
      "team": "Waterloo Wolves Gold",
