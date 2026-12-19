@@ -1742,14 +1742,17 @@
   "start": "2026-12-19T13:05:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U10C27",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240039
+  }
  },
  {
   "id": 2468938,
