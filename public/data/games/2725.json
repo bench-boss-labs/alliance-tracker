@@ -1697,14 +1697,17 @@
   "start": "2026-12-18T20:00:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "London Jr Knights",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U15P52",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3238565
+  }
  },
  {
   "id": 2374892,

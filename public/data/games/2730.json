@@ -2282,14 +2282,17 @@
   "start": "2026-12-18T19:30:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Stronach (B)",
   "code": "U16BB2",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3238513
+  }
  },
  {
   "id": 2471528,

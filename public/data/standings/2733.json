@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-17T15:11:44.100Z",
+ "updatedAt": "2026-12-19T02:41:35.820Z",
  "regular": [
   {
    "name": "",
@@ -129,16 +129,16 @@
      "team": "Waterloo Wolves Gold",
      "teamId": "odb-97130",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 17,
+     "gp": 18,
      "w": 6,
      "l": 8,
-     "t": 3,
-     "pts": 15,
-     "gf": 40,
-     "ga": 51,
+     "t": 4,
+     "pts": 16,
+     "gf": 43,
+     "ga": 54,
      "diff": -11,
      "l10": "2-5-3",
-     "strk": "W2"
+     "strk": "T1"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -219,16 +219,16 @@
      "team": "North London Nationals",
      "teamId": "odb-98277",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 15,
+     "gp": 16,
      "w": 2,
      "l": 11,
-     "t": 2,
-     "pts": 6,
-     "gf": 28,
-     "ga": 60,
+     "t": 3,
+     "pts": 7,
+     "gf": 31,
+     "ga": 63,
      "diff": -32,
-     "l10": "2-6-2",
-     "strk": "T1"
+     "l10": "2-5-3",
+     "strk": "T2"
     },
     {
      "team": "Stratford Warriors",
