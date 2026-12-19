@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-19T20:40:29.859Z",
+ "updatedAt": "2026-12-19T21:09:43.863Z",
  "regular": [
   {
    "name": "East Division",
@@ -24,31 +24,31 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97187",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 15,
-     "w": 9,
+     "gp": 16,
+     "w": 10,
      "l": 2,
      "t": 4,
-     "pts": 22,
-     "gf": 59,
-     "ga": 27,
-     "diff": 32,
-     "l10": "7-0-3",
-     "strk": "W2"
+     "pts": 24,
+     "gf": 62,
+     "ga": 28,
+     "diff": 34,
+     "l10": "8-0-2",
+     "strk": "W3"
     },
     {
      "team": "Brantford 99ers",
      "teamId": "odb-97181",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
+     "gp": 16,
      "w": 9,
-     "l": 4,
+     "l": 5,
      "t": 2,
      "pts": 20,
-     "gf": 54,
-     "ga": 34,
-     "diff": 20,
-     "l10": "7-1-2",
-     "strk": "L1"
+     "gf": 55,
+     "ga": 37,
+     "diff": 18,
+     "l10": "6-2-2",
+     "strk": "L2"
     },
     {
      "team": "Kitchener Jr Rangers",

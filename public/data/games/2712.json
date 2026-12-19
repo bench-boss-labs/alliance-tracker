@@ -2264,14 +2264,17 @@
   "start": "2026-12-19T15:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U10BE11",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2026-12-19/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240027
+  }
  },
  {
   "id": 2379500,

@@ -1697,14 +1697,17 @@
   "start": "2026-12-19T14:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U13BB32",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-19/14:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240178
+  }
  },
  {
   "id": 2471645,

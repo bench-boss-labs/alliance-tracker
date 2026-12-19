@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-15T05:05:04.951Z",
+ "updatedAt": "2026-12-19T21:11:23.908Z",
  "regular": [
   {
    "name": "",
@@ -336,16 +336,31 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97230",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
      "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 5,
-     "ga": 3,
+     "t": 1,
+     "pts": 3,
+     "gf": 7,
+     "ga": 5,
      "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "l10": "1-0-1",
+     "strk": "T1"
+    },
+    {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97228",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 1,
+     "w": 0,
+     "l": 0,
+     "t": 1,
+     "pts": 1,
+     "gf": 2,
+     "ga": 2,
+     "diff": 0,
+     "l10": "0-0-1",
+     "strk": "T1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -366,21 +381,6 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97233",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97228",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
      "gp": 0,
      "w": 0,
      "l": 0,
