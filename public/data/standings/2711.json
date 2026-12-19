@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-19T18:01:59.829Z",
+ "updatedAt": "2026-12-19T19:02:24.233Z",
  "regular": [
   {
    "name": "",
@@ -241,16 +241,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97303",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 1,
      "pts": 1,
-     "gf": 2,
-     "ga": 2,
-     "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
+     "gf": 5,
+     "ga": 8,
+     "diff": -3,
+     "l10": "0-1-1",
+     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",
