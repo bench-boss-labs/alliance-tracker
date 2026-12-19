@@ -1862,14 +1862,17 @@
   "start": "2026-12-19T13:45:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U13P33",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-19/13:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3240552
+  }
  },
  {
   "id": 2374624,

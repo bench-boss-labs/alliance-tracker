@@ -1,6 +1,6 @@
 {
  "divisionId": 2711,
- "updatedAt": "2026-12-19T19:59:23.141Z",
+ "updatedAt": "2026-12-19T20:39:40.098Z",
  "regular": [
   {
    "name": "",
@@ -303,6 +303,21 @@
    "name": "Constellation",
    "rows": [
     {
+     "team": "London Jr Knights Green",
+     "teamId": "odb-97030",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 15,
+     "ga": 2,
+     "diff": 13,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97037",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -348,34 +363,19 @@
      "strk": "W1"
     },
     {
-     "team": "London Jr Knights Green",
-     "teamId": "odb-97030",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 10,
-     "ga": 1,
-     "diff": 9,
-     "l10": "1-0",
-     "strk": "W1"
-    },
-    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97032",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 2,
-     "gf": 4,
-     "ga": 2,
-     "diff": 2,
-     "l10": "1-0",
-     "strk": "W1"
+     "gf": 5,
+     "ga": 7,
+     "diff": -2,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "Woodstock Jr Navy Vets",

@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-19T19:41:48.745Z",
+ "updatedAt": "2026-12-19T20:41:29.936Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96979",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 19,
-     "w": 10,
+     "gp": 20,
+     "w": 11,
      "l": 7,
      "t": 2,
-     "pts": 22,
-     "gf": 77,
-     "ga": 63,
-     "diff": 14,
+     "pts": 24,
+     "gf": 85,
+     "ga": 64,
+     "diff": 21,
      "l10": "4-5-1",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
@@ -129,16 +129,16 @@
      "team": "Elgin-Middlesex Canucks",
      "teamId": "odb-96972",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 19,
+     "gp": 20,
      "w": 4,
-     "l": 13,
+     "l": 14,
      "t": 2,
      "pts": 10,
-     "gf": 33,
-     "ga": 79,
-     "diff": -46,
+     "gf": 34,
+     "ga": 87,
+     "diff": -53,
      "l10": "4-6",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",

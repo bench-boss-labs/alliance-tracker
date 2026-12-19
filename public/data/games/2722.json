@@ -1805,14 +1805,17 @@
   "start": "2026-12-19T14:00:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Huron-Perth Lakers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "PERC (PERC)",
   "code": "U14P31",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2026-12-19/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3240294
+  }
  },
  {
   "id": 2374718,

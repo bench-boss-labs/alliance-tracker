@@ -1760,14 +1760,17 @@
   "start": "2026-12-19T14:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U10C4",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240040
+  }
  },
  {
   "id": 2468945,
