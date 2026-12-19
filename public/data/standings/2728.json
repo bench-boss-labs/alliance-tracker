@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-19T03:39:57.865Z",
+ "updatedAt": "2026-12-19T23:10:42.731Z",
  "regular": [
   {
    "name": "",
@@ -114,16 +114,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97010",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 15,
+     "gp": 16,
      "w": 4,
      "l": 9,
-     "t": 2,
-     "pts": 10,
-     "gf": 35,
-     "ga": 52,
+     "t": 3,
+     "pts": 11,
+     "gf": 40,
+     "ga": 57,
      "diff": -17,
-     "l10": "2-6-2",
-     "strk": "L1"
+     "l10": "2-5-3",
+     "strk": "T1"
     },
     {
      "team": "Cambridge Jr RedHawks",
@@ -144,16 +144,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-97011",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 14,
+     "gp": 15,
      "w": 0,
      "l": 13,
-     "t": 1,
-     "pts": 1,
-     "gf": 14,
-     "ga": 74,
+     "t": 2,
+     "pts": 2,
+     "gf": 19,
+     "ga": 79,
      "diff": -60,
-     "l10": "0-9-1",
-     "strk": "L2"
+     "l10": "0-8-2",
+     "strk": "T1"
     }
    ]
   }
