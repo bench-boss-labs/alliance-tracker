@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-19T20:21:56.130Z",
+ "updatedAt": "2026-12-19T20:51:12.915Z",
  "regular": [
   {
    "name": "",
@@ -321,16 +321,31 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97077",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 3,
-     "w": 1,
+     "gp": 4,
+     "w": 2,
      "l": 1,
      "t": 1,
-     "pts": 3,
-     "gf": 7,
+     "pts": 5,
+     "gf": 9,
+     "ga": 6,
+     "diff": 3,
+     "l10": "2-1-1",
+     "strk": "W1"
+    },
+    {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97087",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
+     "gf": 4,
      "ga": 5,
-     "diff": 2,
-     "l10": "1-1-1",
-     "strk": "L1"
+     "diff": -1,
+     "l10": "1-1",
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -351,46 +366,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97088",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "pts": 0,
-     "gf": 4,
-     "ga": 14,
-     "diff": -10,
-     "l10": "0-3",
-     "strk": "L3"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97087",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 1,
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 1,
-     "ga": 5,
-     "diff": -4,
-     "l10": "0-1",
-     "strk": "L1"
-    },
-    {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97084",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 1,
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 2,
-     "diff": -2,
-     "l10": "0-1",
-     "strk": "L1"
+     "gf": 5,
+     "ga": 16,
+     "diff": -11,
+     "l10": "0-4",
+     "strk": "L4"
     },
     {
      "team": "Mt. Brydges Cougars",
@@ -406,6 +391,21 @@
      "diff": -3,
      "l10": "0-1",
      "strk": "L1"
+    },
+    {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97084",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 2,
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "pts": 0,
+     "gf": 0,
+     "ga": 5,
+     "diff": -5,
+     "l10": "0-2",
+     "strk": "L2"
     }
    ]
   }

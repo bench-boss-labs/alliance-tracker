@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-12-17T15:09:01.418Z",
+ "updatedAt": "2026-12-19T20:52:12.830Z",
  "regular": [
   {
    "name": "",
@@ -211,16 +211,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97091",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 3,
-     "w": 2,
+     "gp": 4,
+     "w": 3,
      "l": 0,
      "t": 1,
-     "pts": 5,
-     "gf": 12,
+     "pts": 7,
+     "gf": 16,
      "ga": 5,
-     "diff": 7,
-     "l10": "2-0-1",
-     "strk": "W1"
+     "diff": 11,
+     "l10": "3-0-1",
+     "strk": "W2"
     },
     {
      "team": "Stratford Warriors",
@@ -241,16 +241,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97327",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 3,
+     "gp": 4,
      "w": 2,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 4,
      "gf": 10,
-     "ga": 4,
-     "diff": 6,
-     "l10": "2-1",
-     "strk": "W1"
+     "ga": 8,
+     "diff": 2,
+     "l10": "2-2",
+     "strk": "L1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
