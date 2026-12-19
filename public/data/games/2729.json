@@ -1862,14 +1862,17 @@
   "start": "2026-12-18T19:15:00-05:00",
   "away": "London Jr Knights Green",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16S57",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-18/19:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3238617
+  }
  },
  {
   "id": 2375773,
