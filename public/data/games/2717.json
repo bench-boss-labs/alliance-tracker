@@ -1772,14 +1772,17 @@
   "start": "2026-12-19T17:15:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Sportsworld (Prac)",
   "code": "U12C13",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2026-12-19/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240723
+  }
  },
  {
   "id": 2469873,
