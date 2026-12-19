@@ -1715,14 +1715,17 @@
   "start": "2026-12-19T15:15:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P110",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-19/15:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3240545
+  }
  },
  {
   "id": 2374954,
