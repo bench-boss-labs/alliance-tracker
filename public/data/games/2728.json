@@ -1607,14 +1607,17 @@
   "start": "2026-12-19T19:30:00-05:00",
   "away": "Chatham-Kent Cyclones",
   "home": "Cambridge Jr RedHawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Preston Aud (1)",
   "code": "U16P54",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2026-12-19/19:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3241091
+  }
  },
  {
   "id": 2375228,

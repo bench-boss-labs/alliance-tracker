@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-20T02:08:01.947Z",
+ "updatedAt": "2026-12-20T02:37:52.916Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves White",
      "teamId": "odb-97133",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 18,
-     "w": 14,
+     "gp": 19,
+     "w": 15,
      "l": 2,
      "t": 2,
-     "pts": 30,
-     "gf": 70,
-     "ga": 33,
-     "diff": 37,
+     "pts": 32,
+     "gf": 76,
+     "ga": 34,
+     "diff": 42,
      "l10": "8-1-1",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Cambridge Hawks",
@@ -69,16 +69,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-97124",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 17,
+     "gp": 18,
      "w": 11,
-     "l": 5,
+     "l": 6,
      "t": 1,
      "pts": 23,
-     "gf": 68,
-     "ga": 31,
-     "diff": 37,
-     "l10": "5-4-1",
-     "strk": "W1"
+     "gf": 69,
+     "ga": 37,
+     "diff": 32,
+     "l10": "4-5-1",
+     "strk": "L1"
     },
     {
      "team": "West London Hawks Black",
