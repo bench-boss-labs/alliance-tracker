@@ -1901,14 +1901,17 @@
   "start": "2026-12-19T18:30:00-05:00",
   "away": "Brantford 99ers",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Essex (Libro)",
   "code": "U13P151",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2026-12-19/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3241083
+  }
  },
  {
   "id": 2374565,
