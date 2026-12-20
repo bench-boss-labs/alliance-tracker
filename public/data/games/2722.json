@@ -1910,14 +1910,17 @@
   "start": "2026-12-20T16:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U14P172",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3242425
+  }
  },
  {
   "id": 2374826,

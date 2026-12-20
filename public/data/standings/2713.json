@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-20T21:50:21.075Z",
+ "updatedAt": "2026-12-20T22:40:46.384Z",
  "regular": [
   {
    "name": "East Division",
@@ -24,16 +24,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96951",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 16,
-     "w": 10,
+     "gp": 17,
+     "w": 11,
      "l": 5,
      "t": 1,
-     "pts": 21,
-     "gf": 66,
-     "ga": 47,
-     "diff": 19,
+     "pts": 23,
+     "gf": 70,
+     "ga": 48,
+     "diff": 22,
      "l10": "7-3",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Waterloo Wolves",
@@ -69,16 +69,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96947",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 14,
+     "gp": 15,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "pts": 5,
-     "gf": 34,
-     "ga": 73,
-     "diff": -39,
-     "l10": "2-8",
-     "strk": "L8"
+     "gf": 35,
+     "ga": 77,
+     "diff": -42,
+     "l10": "1-9",
+     "strk": "L9"
     }
    ]
   },

@@ -1811,14 +1811,17 @@
   "start": "2026-12-20T16:00:00-05:00",
   "away": "Brant Battalion",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 9,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U15A11",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242270
+  }
  },
  {
   "id": 2469069,
@@ -1826,14 +1829,17 @@
   "start": "2026-12-20T16:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U15C16",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-20/16:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242269
+  }
  },
  {
   "id": 2469029,

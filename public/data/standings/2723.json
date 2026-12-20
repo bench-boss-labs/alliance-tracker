@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-20T01:56:40.056Z",
+ "updatedAt": "2026-12-20T22:43:16.425Z",
  "regular": [
   {
    "name": "",
@@ -333,6 +333,21 @@
      "strk": "W1"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97087",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 3,
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "pts": 4,
+     "gf": 6,
+     "ga": 5,
+     "diff": 1,
+     "l10": "2-1",
+     "strk": "W2"
+    },
+    {
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97081",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
@@ -345,21 +360,6 @@
      "ga": 10,
      "diff": 0,
      "l10": "2-2",
-     "strk": "W1"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97087",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 5,
-     "diff": -1,
-     "l10": "1-1",
      "strk": "W1"
     },
     {
@@ -381,16 +381,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97289",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 2,
+     "gp": 3,
      "w": 0,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 0,
      "gf": 1,
-     "ga": 7,
-     "diff": -6,
-     "l10": "0-2",
-     "strk": "L2"
+     "ga": 9,
+     "diff": -8,
+     "l10": "0-3",
+     "strk": "L3"
     },
     {
      "team": "Sarnia Jr. Sting",
