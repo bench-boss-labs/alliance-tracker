@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-19T02:40:26.026Z",
+ "updatedAt": "2026-12-20T02:27:59.681Z",
  "regular": [
   {
    "name": "",
@@ -253,6 +253,21 @@
    "name": "Tier 1 - BB",
    "rows": [
     {
+     "team": "Waterloo Wolves",
+     "teamId": "odb-97275",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 5,
+     "ga": 1,
+     "diff": 4,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97274",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -266,21 +281,6 @@
      "diff": 2,
      "l10": "1-0-1",
      "strk": "T1"
-    },
-    {
-     "team": "Waterloo Wolves",
-     "teamId": "odb-97275",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 1,
-     "ga": 0,
-     "diff": 1,
-     "l10": "1-0",
-     "strk": "W1"
     },
     {
      "team": "North London Nationals",
@@ -316,16 +316,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97276",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 0,
+     "l": 1,
      "t": 1,
      "pts": 1,
-     "gf": 2,
-     "ga": 2,
-     "diff": 0,
-     "l10": "0-0-1",
-     "strk": "T1"
+     "gf": 3,
+     "ga": 6,
+     "diff": -3,
+     "l10": "0-1-1",
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers Red",
