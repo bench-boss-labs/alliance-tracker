@@ -1583,14 +1583,17 @@
   "start": "2026-12-19T18:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Rec Complex (Rec Complex)",
   "code": "U18S98",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2026-12-19/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3241070
+  }
  },
  {
   "id": 2376083,
