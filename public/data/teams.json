@@ -1616,20 +1616,20 @@
   "logo": "logos/e85b73e63ae2.png"
  },
  {
-  "id": "2722:waterloo-wolves",
-  "name": "Waterloo Wolves",
-  "divisionId": 2722,
-  "division": "U14 AAA",
-  "association": "Waterloo Minor Hockey",
-  "logo": "logos/1953df906ca9.png"
- },
- {
   "id": "2722:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2722,
   "division": "U14 AAA",
   "association": "Windsor AAA Zone",
   "logo": "logos/1d06ddd6cd32.png"
+ },
+ {
+  "id": "2722:waterloo-wolves",
+  "name": "Waterloo Wolves",
+  "divisionId": 2722,
+  "division": "U14 AAA",
+  "association": "Waterloo Minor Hockey",
+  "logo": "logos/1953df906ca9.png"
  },
  {
   "id": "2722:sun-county-panthers",

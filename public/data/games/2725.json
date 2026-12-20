@@ -1787,14 +1787,17 @@
   "start": "2026-12-20T13:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U15P90",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-20/13:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3242240
+  }
  },
  {
   "id": 2375101,

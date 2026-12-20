@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-20T01:57:29.623Z",
+ "updatedAt": "2026-12-20T20:12:50.012Z",
  "regular": [
   {
    "name": "",
@@ -24,16 +24,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96995",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 17,
-     "w": 13,
+     "gp": 18,
+     "w": 14,
      "l": 2,
      "t": 2,
-     "pts": 28,
-     "gf": 61,
+     "pts": 30,
+     "gf": 63,
      "ga": 23,
-     "diff": 38,
+     "diff": 40,
      "l10": "8-1-1",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -54,16 +54,16 @@
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96998",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 16,
+     "gp": 17,
      "w": 12,
-     "l": 3,
+     "l": 4,
      "t": 1,
      "pts": 25,
      "gf": 56,
-     "ga": 21,
-     "diff": 35,
-     "l10": "9-1",
-     "strk": "W5"
+     "ga": 23,
+     "diff": 33,
+     "l10": "8-2",
+     "strk": "L1"
     },
     {
      "team": "Huron-Perth Lakers",
