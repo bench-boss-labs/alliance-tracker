@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-20T00:59:12.001Z",
+ "updatedAt": "2026-12-20T04:26:29.722Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96991",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 17,
-     "w": 13,
+     "gp": 18,
+     "w": 14,
      "l": 3,
      "t": 1,
-     "pts": 27,
-     "gf": 74,
-     "ga": 28,
-     "diff": 46,
-     "l10": "7-2-1",
-     "strk": "W4"
+     "pts": 29,
+     "gf": 77,
+     "ga": 29,
+     "diff": 48,
+     "l10": "8-2",
+     "strk": "W5"
     },
     {
      "team": "Sun County Panthers",
@@ -129,16 +129,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96981",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 18,
+     "gp": 19,
      "w": 3,
-     "l": 13,
+     "l": 14,
      "t": 2,
      "pts": 8,
-     "gf": 27,
-     "ga": 81,
-     "diff": -54,
+     "gf": 28,
+     "ga": 84,
+     "diff": -56,
      "l10": "1-7-2",
-     "strk": "L1"
+     "strk": "L2"
     },
     {
      "team": "Cambridge Hawks",
