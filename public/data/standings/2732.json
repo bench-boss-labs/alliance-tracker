@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-20T20:23:41.690Z",
+ "updatedAt": "2026-12-20T20:53:04.494Z",
  "regular": [
   {
    "name": "",
@@ -54,15 +54,30 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97117",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
+     "gp": 16,
      "w": 9,
-     "l": 3,
+     "l": 4,
      "t": 3,
      "pts": 21,
-     "gf": 45,
-     "ga": 29,
-     "diff": 16,
-     "l10": "8-1-1",
+     "gf": 46,
+     "ga": 31,
+     "diff": 15,
+     "l10": "7-2-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97112",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 18,
+     "w": 7,
+     "l": 9,
+     "t": 2,
+     "pts": 16,
+     "gf": 41,
+     "ga": 50,
+     "diff": -9,
+     "l10": "5-5",
      "strk": "W2"
     },
     {
@@ -94,21 +109,6 @@
      "diff": -15,
      "l10": "5-4-1",
      "strk": "W2"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97112",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
-     "w": 6,
-     "l": 9,
-     "t": 2,
-     "pts": 14,
-     "gf": 39,
-     "ga": 49,
-     "diff": -10,
-     "l10": "4-5-1",
-     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
