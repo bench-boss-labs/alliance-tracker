@@ -1,6 +1,6 @@
 {
  "divisionId": 2728,
- "updatedAt": "2026-12-20T14:36:26.974Z",
+ "updatedAt": "2026-12-20T22:23:41.853Z",
  "regular": [
   {
    "name": "",
@@ -66,34 +66,34 @@
      "strk": "W1"
     },
     {
-     "team": "Chatham-Kent Cyclones",
-     "teamId": "odb-97007",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 17,
-     "w": 8,
-     "l": 7,
-     "t": 2,
-     "pts": 18,
-     "gf": 54,
-     "ga": 42,
-     "diff": 12,
-     "l10": "5-4-1",
-     "strk": "W2"
-    },
-    {
      "team": "Brantford 99ers",
      "teamId": "odb-97005",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
-     "w": 7,
+     "gp": 18,
+     "w": 8,
      "l": 7,
      "t": 3,
-     "pts": 17,
-     "gf": 46,
-     "ga": 49,
-     "diff": -3,
+     "pts": 19,
+     "gf": 48,
+     "ga": 50,
+     "diff": -2,
+     "l10": "6-3-1",
+     "strk": "W3"
+    },
+    {
+     "team": "Chatham-Kent Cyclones",
+     "teamId": "odb-97007",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
+     "gp": 18,
+     "w": 8,
+     "l": 8,
+     "t": 2,
+     "pts": 18,
+     "gf": 55,
+     "ga": 44,
+     "diff": 11,
      "l10": "5-4-1",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Huron-Perth Lakers",

@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-20T14:37:38.075Z",
+ "updatedAt": "2026-12-20T22:24:51.963Z",
  "regular": [
   {
    "name": "",
@@ -66,6 +66,21 @@
      "strk": "W4"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97018",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 22,
+     "w": 10,
+     "l": 12,
+     "t": 0,
+     "pts": 20,
+     "gf": 78,
+     "ga": 95,
+     "diff": -17,
+     "l10": "6-4-0",
+     "strk": "W2"
+    },
+    {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-97022",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
@@ -81,34 +96,19 @@
      "strk": "L1"
     },
     {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97018",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 21,
-     "w": 9,
-     "l": 12,
-     "t": 0,
-     "pts": 18,
-     "gf": 75,
-     "ga": 94,
-     "diff": -19,
-     "l10": "6-4-0",
-     "strk": "W1"
-    },
-    {
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-97025",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 19,
+     "gp": 20,
      "w": 6,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 12,
-     "gf": 55,
-     "ga": 99,
-     "diff": -44,
+     "gf": 56,
+     "ga": 102,
+     "diff": -46,
      "l10": "3-7-0",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Huron-Perth Lakers",
