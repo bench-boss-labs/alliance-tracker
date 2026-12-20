@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-19T23:38:18.691Z",
+ "updatedAt": "2026-12-20T18:41:28.053Z",
  "regular": [
   {
    "name": "",
@@ -84,15 +84,30 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96967",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 17,
+     "gp": 18,
      "w": 7,
      "l": 8,
-     "t": 2,
-     "pts": 16,
-     "gf": 46,
-     "ga": 53,
+     "t": 3,
+     "pts": 17,
+     "gf": 51,
+     "ga": 58,
      "diff": -7,
-     "l10": "4-5-1",
+     "l10": "3-5-2",
+     "strk": "T2"
+    },
+    {
+     "team": "Brantford 99ers",
+     "teamId": "odb-96957",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 19,
+     "w": 5,
+     "l": 10,
+     "t": 4,
+     "pts": 14,
+     "gf": 46,
+     "ga": 75,
+     "diff": -29,
+     "l10": "2-4-4",
      "strk": "T1"
     },
     {
@@ -109,21 +124,6 @@
      "diff": 3,
      "l10": "4-6",
      "strk": "W2"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-96957",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 18,
-     "w": 5,
-     "l": 10,
-     "t": 3,
-     "pts": 13,
-     "gf": 41,
-     "ga": 70,
-     "diff": -29,
-     "l10": "2-5-3",
-     "strk": "W1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
