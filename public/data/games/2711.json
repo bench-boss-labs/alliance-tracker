@@ -1814,14 +1814,17 @@
   "start": "2026-12-20T11:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U10C41",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2026-12-20/11:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3241710
+  }
  },
  {
   "id": 2469934,
