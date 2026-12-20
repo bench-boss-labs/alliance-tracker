@@ -1769,14 +1769,17 @@
   "start": "2026-12-19T19:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Nature Fresh RC (Unico)",
   "code": "U15P122",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4525/2026-12-19/19:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3241056
+  }
  },
  {
   "id": 2375073,

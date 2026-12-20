@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-20T00:40:32.825Z",
+ "updatedAt": "2026-12-20T01:58:19.621Z",
  "regular": [
   {
    "name": "",
@@ -114,16 +114,16 @@
      "team": "Kitchener Jr Rangers Red",
      "teamId": "odb-97104",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 17,
+     "gp": 18,
      "w": 7,
-     "l": 7,
+     "l": 8,
      "t": 3,
      "pts": 17,
-     "gf": 48,
-     "ga": 51,
-     "diff": -3,
-     "l10": "4-4-2",
-     "strk": "W2"
+     "gf": 51,
+     "ga": 55,
+     "diff": -4,
+     "l10": "4-5-1",
+     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",
@@ -144,16 +144,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97106",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 19,
-     "w": 4,
+     "gp": 20,
+     "w": 5,
      "l": 13,
      "t": 2,
-     "pts": 10,
-     "gf": 50,
-     "ga": 88,
-     "diff": -38,
-     "l10": "3-6-1",
-     "strk": "L1"
+     "pts": 12,
+     "gf": 54,
+     "ga": 91,
+     "diff": -37,
+     "l10": "4-6",
+     "strk": "W1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
