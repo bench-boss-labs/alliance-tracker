@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-20T18:59:22.767Z",
+ "updatedAt": "2026-12-20T20:19:22.429Z",
  "regular": [
   {
    "name": "East Division",
@@ -9,16 +9,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96945",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 16,
-     "w": 13,
+     "gp": 17,
+     "w": 14,
      "l": 1,
      "t": 2,
-     "pts": 28,
-     "gf": 98,
+     "pts": 30,
+     "gf": 104,
      "ga": 30,
-     "diff": 68,
+     "diff": 74,
      "l10": "8-1-1",
-     "strk": "W5"
+     "strk": "W6"
     },
     {
      "team": "Brantford 99ers",
@@ -69,16 +69,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96938",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 15,
+     "gp": 16,
      "w": 1,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 2,
      "gf": 30,
-     "ga": 108,
-     "diff": -78,
+     "ga": 114,
+     "diff": -84,
      "l10": "0-10",
-     "strk": "L12"
+     "strk": "L13"
     }
    ]
   },
