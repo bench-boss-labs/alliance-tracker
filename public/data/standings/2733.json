@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-20T02:37:52.916Z",
+ "updatedAt": "2026-12-20T20:44:41.220Z",
  "regular": [
   {
    "name": "",
@@ -189,31 +189,31 @@
      "team": "Lambeth Lancers",
      "teamId": "odb-98279",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 15,
-     "w": 2,
+     "gp": 16,
+     "w": 3,
      "l": 8,
      "t": 5,
-     "pts": 9,
-     "gf": 30,
+     "pts": 11,
+     "gf": 32,
      "ga": 59,
-     "diff": -29,
-     "l10": "1-5-4",
-     "strk": "L1"
+     "diff": -27,
+     "l10": "2-5-3",
+     "strk": "W1"
     },
     {
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97127",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 15,
+     "gp": 16,
      "w": 3,
-     "l": 10,
+     "l": 11,
      "t": 2,
      "pts": 8,
      "gf": 46,
-     "ga": 80,
-     "diff": -34,
+     "ga": 82,
+     "diff": -36,
      "l10": "2-7-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "North London Nationals",

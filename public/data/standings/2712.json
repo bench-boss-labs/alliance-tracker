@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-20T18:16:24.967Z",
+ "updatedAt": "2026-12-20T20:40:21.099Z",
  "regular": [
   {
    "name": "East Division",
@@ -149,16 +149,16 @@
      "team": "North London Nationals",
      "teamId": "odb-97177",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 16,
+     "gp": 17,
      "w": 12,
-     "l": 4,
+     "l": 5,
      "t": 0,
      "pts": 24,
-     "gf": 73,
-     "ga": 28,
-     "diff": 45,
-     "l10": "7-3",
-     "strk": "W1"
+     "gf": 74,
+     "ga": 30,
+     "diff": 44,
+     "l10": "6-4",
+     "strk": "L1"
     },
     {
      "team": "Oakridge Aeros",

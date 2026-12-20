@@ -2414,14 +2414,17 @@
   "start": "2026-12-20T14:00:00-05:00",
   "away": "St. Thomas Jr Stars",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U12BB54",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-20/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242400
+  }
  },
  {
   "id": 2471144,

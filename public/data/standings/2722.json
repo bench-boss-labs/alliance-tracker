@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-20T20:12:10.418Z",
+ "updatedAt": "2026-12-20T20:43:01.085Z",
  "regular": [
   {
    "name": "",
@@ -129,16 +129,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96981",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 19,
-     "w": 3,
+     "gp": 20,
+     "w": 4,
      "l": 14,
      "t": 2,
-     "pts": 8,
-     "gf": 28,
-     "ga": 84,
-     "diff": -56,
-     "l10": "1-7-2",
-     "strk": "L2"
+     "pts": 10,
+     "gf": 32,
+     "ga": 87,
+     "diff": -55,
+     "l10": "2-7-1",
+     "strk": "W1"
     },
     {
      "team": "Cambridge Hawks",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96983",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 19,
+     "gp": 20,
      "w": 1,
-     "l": 17,
+     "l": 18,
      "t": 1,
      "pts": 3,
-     "gf": 16,
-     "ga": 130,
-     "diff": -114,
+     "gf": 19,
+     "ga": 134,
+     "diff": -115,
      "l10": "0-9-1",
-     "strk": "T1"
+     "strk": "L1"
     }
    ]
   }

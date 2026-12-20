@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-20T17:14:56.522Z",
+ "updatedAt": "2026-12-20T20:42:31.127Z",
  "regular": [
   {
    "name": "",
@@ -114,16 +114,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96978",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 16,
-     "w": 5,
+     "gp": 17,
+     "w": 6,
      "l": 9,
      "t": 2,
-     "pts": 12,
-     "gf": 33,
-     "ga": 61,
-     "diff": -28,
+     "pts": 14,
+     "gf": 37,
+     "ga": 62,
+     "diff": -25,
      "l10": "3-6-1",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "Elgin-Middlesex Canucks",
@@ -174,16 +174,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96971",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 18,
+     "gp": 19,
      "w": 1,
-     "l": 16,
+     "l": 17,
      "t": 1,
      "pts": 3,
-     "gf": 26,
-     "ga": 111,
-     "diff": -85,
+     "gf": 27,
+     "ga": 115,
+     "diff": -88,
      "l10": "0-9-1",
-     "strk": "L8"
+     "strk": "L9"
     }
    ]
   }
