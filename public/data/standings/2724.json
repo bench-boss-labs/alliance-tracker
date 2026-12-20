@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-20T23:12:51.471Z",
+ "updatedAt": "2026-12-20T23:39:06.017Z",
  "regular": [
   {
    "name": "",
@@ -283,6 +283,21 @@
      "strk": "W2"
     },
     {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97245",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 3,
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "pts": 4,
+     "gf": 13,
+     "ga": 8,
+     "diff": 5,
+     "l10": "2-1",
+     "strk": "W1"
+    },
+    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97248",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
@@ -296,21 +311,6 @@
      "diff": 0,
      "l10": "1-1-1",
      "strk": "W1"
-    },
-    {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97245",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 7,
-     "diff": 0,
-     "l10": "1-1",
-     "strk": "L1"
     },
     {
      "team": "Lambeth Lancers",
@@ -331,16 +331,16 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97433",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
+     "gp": 3,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 1,
      "pts": 1,
-     "gf": 3,
-     "ga": 9,
-     "diff": -6,
-     "l10": "0-1-1",
-     "strk": "T1"
+     "gf": 4,
+     "ga": 15,
+     "diff": -11,
+     "l10": "0-2-1",
+     "strk": "L1"
     },
     {
      "team": "Brantford 99ers",

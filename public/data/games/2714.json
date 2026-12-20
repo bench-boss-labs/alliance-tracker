@@ -1766,14 +1766,17 @@
   "start": "2026-12-20T15:00:00-05:00",
   "away": "Mt. Brydges Cougars",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Gretzky Center (#3)",
   "code": "U11C7",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2026-12-20/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242614
+  }
  },
  {
   "id": 2470046,

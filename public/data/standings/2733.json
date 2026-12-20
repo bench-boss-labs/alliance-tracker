@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-20T21:55:20.759Z",
+ "updatedAt": "2026-12-20T23:41:45.674Z",
  "regular": [
   {
    "name": "",
@@ -219,31 +219,31 @@
      "team": "North London Nationals",
      "teamId": "odb-98277",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 16,
+     "gp": 17,
      "w": 2,
-     "l": 11,
+     "l": 12,
      "t": 3,
      "pts": 7,
-     "gf": 31,
-     "ga": 63,
-     "diff": -32,
-     "l10": "2-5-3",
-     "strk": "T2"
+     "gf": 35,
+     "ga": 69,
+     "diff": -34,
+     "l10": "1-6-3",
+     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",
      "teamId": "odb-98278",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 16,
-     "w": 1,
+     "gp": 17,
+     "w": 2,
      "l": 14,
      "t": 1,
-     "pts": 3,
-     "gf": 25,
-     "ga": 88,
-     "diff": -63,
-     "l10": "0-10",
-     "strk": "L12"
+     "pts": 5,
+     "gf": 31,
+     "ga": 92,
+     "diff": -61,
+     "l10": "1-9",
+     "strk": "W1"
     }
    ]
   }
