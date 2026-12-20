@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-20T00:29:43.870Z",
+ "updatedAt": "2026-12-20T19:41:38.394Z",
  "regular": [
   {
    "name": "",
@@ -241,16 +241,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97070",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 4,
+     "gp": 5,
      "w": 3,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 6,
-     "gf": 15,
-     "ga": 7,
-     "diff": 8,
-     "l10": "3-1",
-     "strk": "L1"
+     "gf": 17,
+     "ga": 14,
+     "diff": 3,
+     "l10": "3-2",
+     "strk": "L2"
     },
     {
      "team": "Woodstock Jr Navy Vets",

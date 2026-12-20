@@ -1838,14 +1838,17 @@
   "start": "2026-12-20T13:00:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "London Bandits",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U11B23",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242525
+  }
  },
  {
   "id": 2471044,

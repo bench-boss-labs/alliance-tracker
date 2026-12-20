@@ -1,6 +1,6 @@
 {
  "divisionId": 2715,
- "updatedAt": "2026-12-20T04:25:59.940Z",
+ "updatedAt": "2026-12-20T19:40:28.533Z",
  "regular": [
   {
    "name": "",
@@ -336,16 +336,16 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97191",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
-     "w": 1,
+     "gp": 3,
+     "w": 2,
      "l": 0,
      "t": 1,
-     "pts": 3,
-     "gf": 8,
-     "ga": 4,
-     "diff": 4,
-     "l10": "1-0-1",
-     "strk": "W1"
+     "pts": 5,
+     "gf": 16,
+     "ga": 7,
+     "diff": 9,
+     "l10": "2-0-1",
+     "strk": "W2"
     },
     {
      "team": "Waterloo Wolves",
@@ -378,21 +378,6 @@
      "strk": "W1"
     },
     {
-     "team": "London Bandits",
-     "teamId": "odb-97200",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 2,
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "pts": 2,
-     "gf": 7,
-     "ga": 12,
-     "diff": -5,
-     "l10": "1-1",
-     "strk": "L1"
-    },
-    {
      "team": "Oakridge Aeros",
      "teamId": "odb-97195",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
@@ -406,6 +391,21 @@
      "diff": -3,
      "l10": "1-1",
      "strk": "W1"
+    },
+    {
+     "team": "London Bandits",
+     "teamId": "odb-97200",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
+     "gp": 3,
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "pts": 2,
+     "gf": 10,
+     "ga": 20,
+     "diff": -10,
+     "l10": "1-2",
+     "strk": "L2"
     },
     {
      "team": "West London Hawks",

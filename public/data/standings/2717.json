@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-20T01:28:21.185Z",
+ "updatedAt": "2026-12-20T19:40:58.355Z",
  "regular": [
   {
    "name": "",
@@ -271,16 +271,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97052",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 3,
+     "gp": 4,
      "w": 2,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 4,
-     "gf": 19,
-     "ga": 4,
-     "diff": 15,
-     "l10": "2-1",
-     "strk": "W1"
+     "gf": 20,
+     "ga": 8,
+     "diff": 12,
+     "l10": "2-2",
+     "strk": "L1"
     },
     {
      "team": "Burlington Raiders",
