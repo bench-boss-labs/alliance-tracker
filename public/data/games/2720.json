@@ -1850,14 +1850,17 @@
   "start": "2026-12-20T15:00:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Reeves CC (Red)",
   "code": "U13A60",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2026-12-20/15:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242517
+  }
  },
  {
   "id": 2469434,
@@ -1865,14 +1868,17 @@
   "start": "2026-12-20T15:15:00-05:00",
   "away": "Stratford Warriors",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U13C16",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-20/15:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242518
+  }
  },
  {
   "id": 2470083,

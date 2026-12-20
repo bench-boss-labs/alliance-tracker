@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-20T20:42:01.329Z",
+ "updatedAt": "2026-12-20T21:41:35.047Z",
  "regular": [
   {
    "name": "",
@@ -253,6 +253,21 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "London Bandits",
+     "teamId": "odb-97211",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
+     "gp": 4,
+     "w": 2,
+     "l": 1,
+     "t": 1,
+     "pts": 5,
+     "gf": 14,
+     "ga": 14,
+     "diff": 0,
+     "l10": "2-1-1",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97206",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -271,30 +286,15 @@
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97218",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
+     "gp": 3,
      "w": 2,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 4,
-     "gf": 7,
-     "ga": 2,
-     "diff": 5,
-     "l10": "2-0",
-     "strk": "W2"
-    },
-    {
-     "team": "London Bandits",
-     "teamId": "odb-97211",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 3,
-     "w": 1,
-     "l": 1,
-     "t": 1,
-     "pts": 3,
-     "gf": 9,
-     "ga": 10,
-     "diff": -1,
-     "l10": "1-1-1",
+     "gf": 11,
+     "ga": 7,
+     "diff": 4,
+     "l10": "2-1",
      "strk": "L1"
     },
     {

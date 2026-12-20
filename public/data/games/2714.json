@@ -1664,14 +1664,17 @@
   "start": "2026-12-19T16:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Nichols (A)",
   "code": "U11C31",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240555
+  }
  },
  {
   "id": 2468829,
