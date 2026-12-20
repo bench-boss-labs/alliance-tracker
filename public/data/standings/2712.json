@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-20T17:14:26.711Z",
+ "updatedAt": "2026-12-20T18:16:24.967Z",
  "regular": [
   {
    "name": "East Division",
@@ -131,6 +131,21 @@
    "name": "West Division",
    "rows": [
     {
+     "team": "West London Hawks",
+     "teamId": "odb-97180",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
+     "gp": 18,
+     "w": 11,
+     "l": 4,
+     "t": 3,
+     "pts": 25,
+     "gf": 50,
+     "ga": 46,
+     "diff": 4,
+     "l10": "6-2-2",
+     "strk": "W3"
+    },
+    {
      "team": "North London Nationals",
      "teamId": "odb-97177",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
@@ -144,21 +159,6 @@
      "diff": 45,
      "l10": "7-3",
      "strk": "W1"
-    },
-    {
-     "team": "West London Hawks",
-     "teamId": "odb-97180",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 17,
-     "w": 10,
-     "l": 4,
-     "t": 3,
-     "pts": 23,
-     "gf": 47,
-     "ga": 44,
-     "diff": 3,
-     "l10": "5-2-3",
-     "strk": "W2"
     },
     {
      "team": "Oakridge Aeros",
@@ -194,16 +194,16 @@
      "team": "London Bandits",
      "teamId": "odb-97182",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
-     "gp": 16,
+     "gp": 17,
      "w": 3,
-     "l": 13,
+     "l": 14,
      "t": 0,
      "pts": 6,
-     "gf": 43,
-     "ga": 106,
-     "diff": -63,
+     "gf": 45,
+     "ga": 109,
+     "diff": -64,
      "l10": "1-9",
-     "strk": "W1"
+     "strk": "L1"
     }
    ]
   }
