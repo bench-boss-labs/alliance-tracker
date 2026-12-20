@@ -1496,14 +1496,17 @@
   "start": "2026-12-19T19:30:00-05:00",
   "away": "Windsor Jr Spitfires",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U18P100",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3241090
+  }
  },
  {
   "id": 2373289,
