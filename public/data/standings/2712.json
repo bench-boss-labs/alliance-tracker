@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-20T00:07:35.141Z",
+ "updatedAt": "2026-12-20T17:14:26.711Z",
  "regular": [
   {
    "name": "East Division",
@@ -39,16 +39,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-97181",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 16,
-     "w": 9,
+     "gp": 17,
+     "w": 10,
      "l": 5,
      "t": 2,
-     "pts": 20,
-     "gf": 55,
-     "ga": 37,
-     "diff": 18,
+     "pts": 22,
+     "gf": 59,
+     "ga": 38,
+     "diff": 21,
      "l10": "6-2-2",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -69,16 +69,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97183",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 15,
+     "gp": 16,
      "w": 8,
-     "l": 6,
+     "l": 7,
      "t": 1,
      "pts": 17,
-     "gf": 46,
-     "ga": 35,
-     "diff": 11,
-     "l10": "6-4",
-     "strk": "W3"
+     "gf": 47,
+     "ga": 39,
+     "diff": 8,
+     "l10": "5-5",
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
