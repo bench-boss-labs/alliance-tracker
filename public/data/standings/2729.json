@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-20T00:11:35.096Z",
+ "updatedAt": "2026-12-20T00:40:32.825Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97291",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 17,
-     "w": 10,
+     "gp": 18,
+     "w": 11,
      "l": 3,
      "t": 4,
-     "pts": 24,
-     "gf": 63,
-     "ga": 39,
-     "diff": 24,
+     "pts": 26,
+     "gf": 67,
+     "ga": 41,
+     "diff": 26,
      "l10": "4-3-3",
-     "strk": "W1"
+     "strk": "W2"
     },
     {
      "team": "Sarnia Jr. Sting",
@@ -174,16 +174,16 @@
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97302",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 18,
+     "gp": 19,
      "w": 1,
-     "l": 15,
+     "l": 16,
      "t": 2,
      "pts": 4,
-     "gf": 29,
-     "ga": 73,
-     "diff": -44,
+     "gf": 31,
+     "ga": 77,
+     "diff": -46,
      "l10": "0-9-1",
-     "strk": "L7"
+     "strk": "L8"
     }
    ]
   }

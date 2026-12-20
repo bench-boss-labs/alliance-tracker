@@ -1,6 +1,6 @@
 {
  "divisionId": 2718,
- "updatedAt": "2026-12-19T22:21:26.265Z",
+ "updatedAt": "2026-12-20T00:38:42.919Z",
  "regular": [
   {
    "name": "",
@@ -253,6 +253,21 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97206",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 13,
+     "ga": 3,
+     "diff": 10,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97218",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -281,21 +296,6 @@
      "diff": -1,
      "l10": "1-1-1",
      "strk": "L1"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97206",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 6,
-     "ga": 1,
-     "diff": 5,
-     "l10": "1-0",
-     "strk": "W1"
     },
     {
      "team": "West London Hawks",
@@ -361,16 +361,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97219",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 2,
+     "gp": 3,
      "w": 0,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "pts": 0,
-     "gf": 3,
-     "ga": 8,
-     "diff": -5,
-     "l10": "0-2",
-     "strk": "L2"
+     "gf": 5,
+     "ga": 15,
+     "diff": -10,
+     "l10": "0-3",
+     "strk": "L3"
     }
    ]
   },
