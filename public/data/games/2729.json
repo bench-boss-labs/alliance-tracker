@@ -1970,14 +1970,17 @@
   "start": "2026-12-20T14:00:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 11,
+  "status": "final",
   "venue": "Activa (PJD)",
   "code": "U16S4",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2026-12-20/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242222
+  }
  },
  {
   "id": 2375853,

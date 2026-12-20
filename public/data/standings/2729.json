@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-20T01:58:19.621Z",
+ "updatedAt": "2026-12-20T21:13:05.853Z",
  "regular": [
   {
    "name": "",
@@ -66,19 +66,19 @@
      "strk": "W2"
     },
     {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97107",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 16,
-     "w": 9,
-     "l": 6,
-     "t": 1,
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97104",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 19,
+     "w": 8,
+     "l": 8,
+     "t": 3,
      "pts": 19,
      "gf": 62,
-     "ga": 62,
-     "diff": 0,
-     "l10": "7-2-1",
-     "strk": "W2"
+     "ga": 57,
+     "diff": 5,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -96,6 +96,21 @@
      "strk": "W1"
     },
     {
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97107",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 16,
+     "w": 9,
+     "l": 6,
+     "t": 1,
+     "pts": 19,
+     "gf": 62,
+     "ga": 62,
+     "diff": 0,
+     "l10": "7-2-1",
+     "strk": "W2"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97103",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -109,21 +124,6 @@
      "diff": -14,
      "l10": "3-6-1",
      "strk": "L4"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-97104",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 18,
-     "w": 7,
-     "l": 8,
-     "t": 3,
-     "pts": 17,
-     "gf": 51,
-     "ga": 55,
-     "diff": -4,
-     "l10": "4-5-1",
-     "strk": "L1"
     },
     {
      "team": "Stratford Warriors",
@@ -159,16 +159,16 @@
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97110",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 17,
+     "gp": 18,
      "w": 2,
-     "l": 15,
+     "l": 16,
      "t": 0,
      "pts": 4,
-     "gf": 34,
-     "ga": 72,
-     "diff": -38,
-     "l10": "2-8",
-     "strk": "L5"
+     "gf": 36,
+     "ga": 83,
+     "diff": -47,
+     "l10": "1-9",
+     "strk": "L6"
     },
     {
      "team": "Kitchener Jr Rangers Blue",
