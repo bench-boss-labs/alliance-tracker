@@ -1814,14 +1814,17 @@
   "start": "2026-12-19T17:45:00-05:00",
   "away": "New Hamburg Huskies",
   "home": "Kitchener Jr Rangers Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Activa (Tom Graham)",
   "code": "U13A32",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2026-12-19/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3240701
+  }
  },
  {
   "id": 2470024,

@@ -1,6 +1,6 @@
 {
  "divisionId": 2720,
- "updatedAt": "2026-12-19T22:01:19.372Z",
+ "updatedAt": "2026-12-20T00:29:43.870Z",
  "regular": [
   {
    "name": "",
@@ -268,6 +268,21 @@
      "strk": "W2"
     },
     {
+     "team": "Kitchener Jr Rangers Blue",
+     "teamId": "odb-97299",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 4,
+     "w": 1,
+     "l": 2,
+     "t": 1,
+     "pts": 3,
+     "gf": 10,
+     "ga": 11,
+     "diff": -1,
+     "l10": "1-2-1",
+     "strk": "W1"
+    },
+    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97065",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
@@ -281,21 +296,6 @@
      "diff": 1,
      "l10": "1-2",
      "strk": "L1"
-    },
-    {
-     "team": "Kitchener Jr Rangers Blue",
-     "teamId": "odb-97299",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 3,
-     "w": 0,
-     "l": 2,
-     "t": 1,
-     "pts": 1,
-     "gf": 7,
-     "ga": 10,
-     "diff": -3,
-     "l10": "0-2-1",
-     "strk": "T1"
     }
    ]
   },
