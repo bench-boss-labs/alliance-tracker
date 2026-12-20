@@ -2450,14 +2450,17 @@
   "start": "2026-12-20T17:15:00-05:00",
   "away": "Woodstock Jr Navy Vets",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "AMC (West)",
   "code": "U12BB16",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2026-12-20/17:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242402
+  }
  },
  {
   "id": 2471098,

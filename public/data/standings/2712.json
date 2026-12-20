@@ -1,10 +1,25 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-20T22:50:06.346Z",
+ "updatedAt": "2026-12-20T23:20:13.381Z",
  "regular": [
   {
    "name": "East Division",
    "rows": [
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97184",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 16,
+     "w": 13,
+     "l": 2,
+     "t": 1,
+     "pts": 27,
+     "gf": 62,
+     "ga": 23,
+     "diff": 39,
+     "l10": "8-2",
+     "strk": "W4"
+    },
     {
      "team": "Burlington Raiders",
      "teamId": "odb-97187",
@@ -19,21 +34,6 @@
      "diff": 37,
      "l10": "8-0-2",
      "strk": "W4"
-    },
-    {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97184",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 15,
-     "w": 12,
-     "l": 2,
-     "t": 1,
-     "pts": 25,
-     "gf": 57,
-     "ga": 23,
-     "diff": 34,
-     "l10": "8-2",
-     "strk": "W3"
     },
     {
      "team": "Brantford 99ers",
@@ -99,16 +99,16 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97186",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 14,
+     "gp": 15,
      "w": 2,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 4,
      "gf": 21,
-     "ga": 62,
-     "diff": -41,
+     "ga": 67,
+     "diff": -46,
      "l10": "1-9",
-     "strk": "L4"
+     "strk": "L5"
     },
     {
      "team": "Woodstock Jr Navy Vets",
