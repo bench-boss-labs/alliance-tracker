@@ -2318,7 +2318,7 @@
  {
   "id": 2471344,
   "divisionId": 2727,
-  "start": "2027-01-23T19:45:00-05:00",
+  "start": "2027-01-23T20:00:00-05:00",
   "away": "North London Nationals",
   "home": "West London Hawks",
   "awayScore": null,
@@ -3471,21 +3471,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471291,
-  "divisionId": 2727,
-  "start": "2027-03-21T14:00:00-04:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Stronach (A)",
-  "code": "U15BB58",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471459,
   "divisionId": 2727,
   "start": "2027-03-21T14:15:00-04:00",
@@ -3511,6 +3496,21 @@
   "status": "scheduled",
   "venue": "Sports Park (1)",
   "code": "U15B63",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471291,
+  "divisionId": 2727,
+  "start": "2027-03-21T15:30:00-04:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "North London Nationals",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Stronach (B)",
+  "code": "U15BB58",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-20T02:27:59.681Z",
+ "updatedAt": "2026-12-20T14:37:15.303Z",
  "regular": [
   {
    "name": "",
@@ -268,6 +268,21 @@
      "strk": "W2"
     },
     {
+     "team": "North London Nationals",
+     "teamId": "odb-97273",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 2,
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "pts": 4,
+     "gf": 9,
+     "ga": 5,
+     "diff": 4,
+     "l10": "2-0",
+     "strk": "W2"
+    },
+    {
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97274",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
@@ -281,21 +296,6 @@
      "diff": 2,
      "l10": "1-0-1",
      "strk": "T1"
-    },
-    {
-     "team": "North London Nationals",
-     "teamId": "odb-97273",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 4,
-     "ga": 1,
-     "diff": 3,
-     "l10": "1-0",
-     "strk": "W1"
     },
     {
      "team": "Burlington Bulldogs Gold",
@@ -343,6 +343,21 @@
      "strk": "L1"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-97268",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 4,
+     "ga": 5,
+     "diff": -1,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97280",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -356,21 +371,6 @@
      "diff": -3,
      "l10": "0-2",
      "strk": "L2"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-97268",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   },
