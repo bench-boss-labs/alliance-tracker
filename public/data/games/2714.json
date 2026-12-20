@@ -1712,14 +1712,17 @@
   "start": "2026-12-20T11:30:00-05:00",
   "away": "GLHA Jr Mustangs Purple",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U11A34",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-20/11:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242798
+  }
  },
  {
   "id": 2469910,
