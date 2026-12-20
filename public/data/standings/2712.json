@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2026-12-19T22:47:15.485Z",
+ "updatedAt": "2026-12-20T00:07:35.141Z",
  "regular": [
   {
    "name": "East Division",
@@ -131,6 +131,21 @@
    "name": "West Division",
    "rows": [
     {
+     "team": "North London Nationals",
+     "teamId": "odb-97177",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 16,
+     "w": 12,
+     "l": 4,
+     "t": 0,
+     "pts": 24,
+     "gf": 73,
+     "ga": 28,
+     "diff": 45,
+     "l10": "7-3",
+     "strk": "W1"
+    },
+    {
      "team": "West London Hawks",
      "teamId": "odb-97180",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -144,21 +159,6 @@
      "diff": 3,
      "l10": "5-2-3",
      "strk": "W2"
-    },
-    {
-     "team": "North London Nationals",
-     "teamId": "odb-97177",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 15,
-     "w": 11,
-     "l": 4,
-     "t": 0,
-     "pts": 22,
-     "gf": 64,
-     "ga": 28,
-     "diff": 36,
-     "l10": "7-3",
-     "strk": "L2"
     },
     {
      "team": "Oakridge Aeros",

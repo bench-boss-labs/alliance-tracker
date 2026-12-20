@@ -2318,14 +2318,17 @@
   "start": "2026-12-19T17:30:00-05:00",
   "away": "North London Nationals",
   "home": "Elgin-Thames 73s",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 9,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Belmont (Belmont)",
   "code": "U10BRS-110",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3241067
+  }
  },
  {
   "id": 2379422,
