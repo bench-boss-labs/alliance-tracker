@@ -1,6 +1,6 @@
 {
  "divisionId": 2724,
- "updatedAt": "2026-12-20T22:43:46.438Z",
+ "updatedAt": "2026-12-20T23:12:51.471Z",
  "regular": [
   {
    "name": "",
@@ -253,6 +253,21 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "North London Nationals",
+     "teamId": "odb-97242",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
+     "gp": 3,
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "pts": 6,
+     "gf": 10,
+     "ga": 4,
+     "diff": 6,
+     "l10": "3-0",
+     "strk": "W3"
+    },
+    {
      "team": "West London Hawks",
      "teamId": "odb-97244",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
@@ -264,21 +279,6 @@
      "gf": 15,
      "ga": 2,
      "diff": 13,
-     "l10": "2-0",
-     "strk": "W2"
-    },
-    {
-     "team": "North London Nationals",
-     "teamId": "odb-97242",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100062.png",
-     "gp": 2,
-     "w": 2,
-     "l": 0,
-     "t": 0,
-     "pts": 4,
-     "gf": 5,
-     "ga": 2,
-     "diff": 3,
      "l10": "2-0",
      "strk": "W2"
     },
@@ -298,21 +298,6 @@
      "strk": "W1"
     },
     {
-     "team": "Lambeth Lancers",
-     "teamId": "odb-97249",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
-     "gp": 1,
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "pts": 2,
-     "gf": 3,
-     "ga": 2,
-     "diff": 1,
-     "l10": "1-0",
-     "strk": "W1"
-    },
-    {
      "team": "Burlington Bulldogs Blue",
      "teamId": "odb-97245",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
@@ -324,6 +309,21 @@
      "gf": 7,
      "ga": 7,
      "diff": 0,
+     "l10": "1-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Lambeth Lancers",
+     "teamId": "odb-97249",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100088.png",
+     "gp": 2,
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 7,
+     "diff": -2,
      "l10": "1-1",
      "strk": "L1"
     },

@@ -2372,14 +2372,17 @@
   "start": "2026-12-20T14:00:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Mountainside (Mountainside)",
   "code": "U10BE104",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4336/2026-12-20/14:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242444
+  }
  },
  {
   "id": 2408491,

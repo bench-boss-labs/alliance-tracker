@@ -2375,14 +2375,17 @@
   "start": "2026-12-20T16:30:00-05:00",
   "away": "Lambeth Lancers",
   "home": "North London Nationals",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Stronach (A)",
   "code": "U14B10",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242274
+  }
  },
  {
   "id": 2471235,

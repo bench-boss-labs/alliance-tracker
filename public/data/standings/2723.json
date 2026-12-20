@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-20T22:43:16.425Z",
+ "updatedAt": "2026-12-20T23:12:21.461Z",
  "regular": [
   {
    "name": "",
@@ -291,16 +291,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97085",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 4,
+     "gp": 5,
      "w": 4,
      "l": 0,
-     "t": 0,
-     "pts": 8,
-     "gf": 14,
-     "ga": 3,
+     "t": 1,
+     "pts": 9,
+     "gf": 16,
+     "ga": 5,
      "diff": 11,
-     "l10": "4-0",
-     "strk": "W4"
+     "l10": "4-0-1",
+     "strk": "T1"
     },
     {
      "team": "London Jr Knights Green",
@@ -333,6 +333,21 @@
      "strk": "W1"
     },
     {
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97081",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 5,
+     "w": 2,
+     "l": 2,
+     "t": 1,
+     "pts": 5,
+     "gf": 12,
+     "ga": 12,
+     "diff": 0,
+     "l10": "2-2-1",
+     "strk": "T1"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-97087",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -346,21 +361,6 @@
      "diff": 1,
      "l10": "2-1",
      "strk": "W2"
-    },
-    {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-97081",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 4,
-     "w": 2,
-     "l": 2,
-     "t": 0,
-     "pts": 4,
-     "gf": 10,
-     "ga": 10,
-     "diff": 0,
-     "l10": "2-2",
-     "strk": "W1"
     },
     {
      "team": "St. Thomas Jr Stars",
