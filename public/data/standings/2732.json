@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-20T01:21:39.354Z",
+ "updatedAt": "2026-12-20T01:48:35.545Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "T1"
     },
     {
+     "team": "London Jr Knights White",
+     "teamId": "odb-97120",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 17,
+     "w": 6,
+     "l": 9,
+     "t": 2,
+     "pts": 14,
+     "gf": 44,
+     "ga": 63,
+     "diff": -19,
+     "l10": "4-5-1",
+     "strk": "W1"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97112",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -126,21 +141,6 @@
      "strk": "T1"
     },
     {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97120",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 16,
-     "w": 5,
-     "l": 9,
-     "t": 2,
-     "pts": 12,
-     "gf": 40,
-     "ga": 61,
-     "diff": -21,
-     "l10": "3-6-1",
-     "strk": "L2"
-    },
-    {
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97121",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
@@ -159,16 +159,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97113",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 17,
+     "gp": 18,
      "w": 2,
-     "l": 14,
+     "l": 15,
      "t": 1,
      "pts": 5,
-     "gf": 33,
-     "ga": 69,
-     "diff": -36,
+     "gf": 35,
+     "ga": 73,
+     "diff": -38,
      "l10": "1-9",
-     "strk": "L6"
+     "strk": "L7"
     }
    ]
   }
