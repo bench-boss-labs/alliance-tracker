@@ -2832,20 +2832,20 @@
   "logo": "logos/6c3aa7a1db2c.png"
  },
  {
-  "id": "2732:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2732,
-  "division": "U18 AA-A",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
- },
- {
   "id": "2732:brantford-99ers",
   "name": "Brantford 99ers",
   "divisionId": 2732,
   "division": "U18 AA-A",
   "association": "Brantford Minor Hockey",
   "logo": "logos/d5124fd4f472.png"
+ },
+ {
+  "id": "2732:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
+  "divisionId": 2732,
+  "division": "U18 AA-A",
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
  },
  {
   "id": "2732:mt-brydges-cougars",
