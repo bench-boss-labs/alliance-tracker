@@ -2303,14 +2303,17 @@
   "start": "2026-12-19T17:30:00-05:00",
   "away": "London Bandits",
   "home": "Woodstock Jr Navy Vets",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Reeves CC (Green)",
   "code": "U14BB49",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2026-12-19/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3240711
+  }
  },
  {
   "id": 2471271,

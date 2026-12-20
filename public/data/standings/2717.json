@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-19T23:28:36.103Z",
+ "updatedAt": "2026-12-19T23:58:20.665Z",
  "regular": [
   {
    "name": "",
@@ -208,6 +208,21 @@
    "name": "Bristol",
    "rows": [
     {
+     "team": "London Jr Knights White",
+     "teamId": "odb-97057",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 4,
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "pts": 6,
+     "gf": 13,
+     "ga": 4,
+     "diff": 9,
+     "l10": "3-1",
+     "strk": "W1"
+    },
+    {
      "team": "Stratford Warriors",
      "teamId": "odb-97059",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
@@ -250,21 +265,6 @@
      "ga": 14,
      "diff": -8,
      "l10": "2-3",
-     "strk": "L1"
-    },
-    {
-     "team": "London Jr Knights White",
-     "teamId": "odb-97057",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 3,
-     "w": 2,
-     "l": 1,
-     "t": 0,
-     "pts": 4,
-     "gf": 9,
-     "ga": 4,
-     "diff": 5,
-     "l10": "2-1",
      "strk": "L1"
     },
     {

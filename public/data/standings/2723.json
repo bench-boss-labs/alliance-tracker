@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-19T22:12:29.936Z",
+ "updatedAt": "2026-12-20T00:00:00.597Z",
  "regular": [
   {
    "name": "",
@@ -211,16 +211,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97083",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 3,
-     "w": 3,
+     "gp": 4,
+     "w": 4,
      "l": 0,
      "t": 0,
-     "pts": 6,
-     "gf": 12,
+     "pts": 8,
+     "gf": 16,
      "ga": 5,
-     "diff": 7,
-     "l10": "3-0",
-     "strk": "W3"
+     "diff": 11,
+     "l10": "4-0",
+     "strk": "W4"
     },
     {
      "team": "Waterloo Wolves",
@@ -271,16 +271,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97089",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "pts": 0,
      "gf": 2,
-     "ga": 7,
-     "diff": -5,
-     "l10": "0-1",
-     "strk": "L1"
+     "ga": 11,
+     "diff": -9,
+     "l10": "0-2",
+     "strk": "L2"
     }
    ]
   },
