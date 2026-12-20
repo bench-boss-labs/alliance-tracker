@@ -1,6 +1,6 @@
 {
  "divisionId": 2716,
- "updatedAt": "2026-12-20T18:41:28.053Z",
+ "updatedAt": "2026-12-20T19:10:20.643Z",
  "regular": [
   {
    "name": "",
@@ -54,16 +54,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-96966",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 17,
-     "w": 8,
+     "gp": 18,
+     "w": 9,
      "l": 7,
      "t": 2,
-     "pts": 18,
-     "gf": 53,
-     "ga": 55,
-     "diff": -2,
+     "pts": 20,
+     "gf": 59,
+     "ga": 59,
+     "diff": 0,
      "l10": "7-2-1",
-     "strk": "L2"
+     "strk": "W1"
     },
     {
      "team": "Huron-Perth Lakers",
@@ -114,16 +114,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96963",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 15,
+     "gp": 16,
      "w": 7,
-     "l": 8,
+     "l": 9,
      "t": 0,
      "pts": 14,
-     "gf": 47,
-     "ga": 44,
-     "diff": 3,
+     "gf": 51,
+     "ga": 50,
+     "diff": 1,
      "l10": "4-6",
-     "strk": "W2"
+     "strk": "L1"
     },
     {
      "team": "Sault Major Jr Greyhounds",
