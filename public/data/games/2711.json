@@ -1796,14 +1796,17 @@
   "start": "2026-12-20T10:00:00-05:00",
   "away": "Ayr Flames",
   "home": "Stratford Warriors",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Allman (Allman)",
   "code": "U10A23",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-20/10:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242791
+  }
  },
  {
   "id": 2468988,
