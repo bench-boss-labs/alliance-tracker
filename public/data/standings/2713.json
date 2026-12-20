@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-20T18:40:18.530Z",
+ "updatedAt": "2026-12-20T21:50:21.075Z",
  "regular": [
   {
    "name": "East Division",
@@ -104,16 +104,16 @@
      "team": "Windsor Jr Spitfires",
      "teamId": "odb-96956",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100010.png",
-     "gp": 14,
-     "w": 8,
+     "gp": 15,
+     "w": 9,
      "l": 3,
      "t": 3,
-     "pts": 19,
-     "gf": 57,
+     "pts": 21,
+     "gf": 64,
      "ga": 35,
-     "diff": 22,
+     "diff": 29,
      "l10": "6-2-2",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "London Jr Knights",
@@ -164,16 +164,16 @@
      "team": "Sun County Panthers",
      "teamId": "odb-97284",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 14,
+     "gp": 15,
      "w": 0,
-     "l": 14,
+     "l": 15,
      "t": 0,
      "pts": 0,
      "gf": 22,
-     "ga": 69,
-     "diff": -47,
+     "ga": 76,
+     "diff": -54,
      "l10": "0-10",
-     "strk": "L14"
+     "strk": "L15"
     }
    ]
   }

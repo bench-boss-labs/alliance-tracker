@@ -2960,20 +2960,20 @@
   "logo": "logos/704c833c6aca.png"
  },
  {
-  "id": "2733:oakridge-aeros",
-  "name": "Oakridge Aeros",
-  "divisionId": 2733,
-  "division": "U18 BB",
-  "association": "Greater London Hockey Association",
-  "logo": "logos/ae847321ae88.png"
- },
- {
   "id": "2733:burlington-raiders",
   "name": "Burlington Raiders",
   "divisionId": 2733,
   "division": "U18 BB",
   "association": "Burlington Raiders Hockey Club",
   "logo": "logos/8845e5146a9b.png"
+ },
+ {
+  "id": "2733:oakridge-aeros",
+  "name": "Oakridge Aeros",
+  "divisionId": 2733,
+  "division": "U18 BB",
+  "association": "Greater London Hockey Association",
+  "logo": "logos/ae847321ae88.png"
  },
  {
   "id": "2733:lambeth-lancers",
