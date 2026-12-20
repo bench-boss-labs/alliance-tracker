@@ -2279,14 +2279,17 @@
   "start": "2026-12-19T18:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Gretzky Center (#4)",
   "code": "U18BR237",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2026-12-19/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3241100
+  }
  },
  {
   "id": 2379110,
