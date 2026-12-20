@@ -1814,14 +1814,17 @@
   "start": "2026-12-20T16:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "GLHA Jr Mustangs Grey",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Medway (Medway)",
   "code": "U11A-IL7",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3254536
+  }
  },
  {
   "id": 2469613,

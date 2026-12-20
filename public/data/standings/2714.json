@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-20T22:41:16.591Z",
+ "updatedAt": "2026-12-20T22:50:26.633Z",
  "regular": [
   {
    "name": "",
@@ -196,16 +196,16 @@
      "team": "Sarnia Jr. Sting",
      "teamId": "odb-97045",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 6,
-     "w": 4,
+     "gp": 7,
+     "w": 5,
      "l": 1,
      "t": 1,
-     "pts": 9,
-     "gf": 20,
-     "ga": 13,
-     "diff": 7,
-     "l10": "4-1-1",
-     "strk": "L1"
+     "pts": 11,
+     "gf": 24,
+     "ga": 14,
+     "diff": 10,
+     "l10": "5-1-1",
+     "strk": "W1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
