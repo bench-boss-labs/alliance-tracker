@@ -1787,14 +1787,17 @@
   "start": "2026-12-20T12:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "Kitchener Jr Rangers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Sportsworld (Prac)",
   "code": "U13BB16",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2026-12-20/12:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3241656
+  }
  },
  {
   "id": 2471631,
