@@ -1,6 +1,6 @@
 {
  "divisionId": 2733,
- "updatedAt": "2026-12-20T01:11:14.619Z",
+ "updatedAt": "2026-12-20T02:08:01.947Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "West London Hawks Gold",
      "teamId": "odb-97126",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100065.png",
-     "gp": 16,
+     "gp": 17,
      "w": 11,
      "l": 3,
-     "t": 2,
-     "pts": 24,
-     "gf": 74,
-     "ga": 42,
+     "t": 3,
+     "pts": 25,
+     "gf": 77,
+     "ga": 45,
      "diff": 32,
-     "l10": "7-2-1",
-     "strk": "L1"
+     "l10": "6-2-2",
+     "strk": "T1"
     },
     {
      "team": "Brantford 99ers",
@@ -174,16 +174,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-98275",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 12,
+     "gp": 13,
      "w": 3,
      "l": 5,
-     "t": 4,
-     "pts": 10,
-     "gf": 27,
-     "ga": 36,
+     "t": 5,
+     "pts": 11,
+     "gf": 30,
+     "ga": 39,
      "diff": -9,
-     "l10": "2-5-3",
-     "strk": "W1"
+     "l10": "1-5-4",
+     "strk": "T1"
     },
     {
      "team": "Lambeth Lancers",
