@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-19T21:53:17.374Z",
+ "updatedAt": "2026-12-20T01:00:01.939Z",
  "regular": [
   {
    "name": "",
@@ -69,16 +69,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96997",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 17,
-     "w": 9,
+     "gp": 18,
+     "w": 10,
      "l": 7,
      "t": 1,
-     "pts": 19,
-     "gf": 46,
-     "ga": 40,
-     "diff": 6,
-     "l10": "5-4-1",
-     "strk": "W2"
+     "pts": 21,
+     "gf": 50,
+     "ga": 41,
+     "diff": 9,
+     "l10": "6-3-1",
+     "strk": "W3"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
@@ -159,16 +159,16 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97002",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 16,
+     "gp": 17,
      "w": 2,
-     "l": 13,
+     "l": 14,
      "t": 1,
      "pts": 5,
-     "gf": 22,
-     "ga": 53,
-     "diff": -31,
+     "gf": 23,
+     "ga": 57,
+     "diff": -34,
      "l10": "1-8-1",
-     "strk": "T1"
+     "strk": "L1"
     },
     {
      "team": "Windsor Jr Spitfires",
