@@ -1805,14 +1805,17 @@
   "start": "2026-12-20T15:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Burlington Bulldogs Blue",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Appleby (3)",
   "code": "U13BB37",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2026-12-20/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242403
+  }
  },
  {
   "id": 2471691,

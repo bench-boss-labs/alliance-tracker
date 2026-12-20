@@ -1886,14 +1886,17 @@
   "start": "2026-12-20T15:30:00-05:00",
   "away": "Cambridge Hawks",
   "home": "South Oxford Storm",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Tillsonburg (Memorial)",
   "code": "U13A-IL-11",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5360/2026-12-20/15:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3254484
+  }
  },
  {
   "id": 2469401,

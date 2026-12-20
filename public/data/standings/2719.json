@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-20T20:42:31.127Z",
+ "updatedAt": "2026-12-20T22:12:48.929Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96973",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 20,
-     "w": 19,
+     "gp": 21,
+     "w": 20,
      "l": 0,
      "t": 1,
-     "pts": 39,
-     "gf": 139,
+     "pts": 41,
+     "gf": 144,
      "ga": 18,
-     "diff": 121,
+     "diff": 126,
      "l10": "10-0",
-     "strk": "W19"
+     "strk": "W20"
     },
     {
      "team": "Sun County Panthers",
@@ -54,16 +54,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-96976",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 19,
+     "gp": 20,
      "w": 12,
-     "l": 5,
+     "l": 6,
      "t": 2,
      "pts": 26,
      "gf": 66,
-     "ga": 40,
-     "diff": 26,
+     "ga": 45,
+     "diff": 21,
      "l10": "8-1-1",
-     "strk": "W6"
+     "strk": "L1"
     },
     {
      "team": "Windsor Jr Spitfires",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96975",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 17,
-     "w": 9,
+     "gp": 18,
+     "w": 10,
      "l": 4,
      "t": 4,
-     "pts": 22,
-     "gf": 48,
-     "ga": 37,
-     "diff": 11,
-     "l10": "5-4-1",
-     "strk": "W2"
+     "pts": 24,
+     "gf": 52,
+     "ga": 39,
+     "diff": 13,
+     "l10": "6-4",
+     "strk": "W3"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96970",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 18,
+     "gp": 19,
      "w": 1,
-     "l": 13,
+     "l": 14,
      "t": 4,
      "pts": 6,
-     "gf": 25,
-     "ga": 60,
-     "diff": -35,
+     "gf": 27,
+     "ga": 64,
+     "diff": -37,
      "l10": "0-9-1",
-     "strk": "L7"
+     "strk": "L8"
     },
     {
      "team": "Sault Major Jr Greyhounds",
