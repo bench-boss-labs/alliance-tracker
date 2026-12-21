@@ -1865,14 +1865,17 @@
   "start": "2026-12-20T20:15:00-05:00",
   "away": "London Jr Knights White",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15C42",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2026-12-20/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242821
+  }
  },
  {
   "id": 2469052,

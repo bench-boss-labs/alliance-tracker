@@ -1,6 +1,6 @@
 {
  "divisionId": 2726,
- "updatedAt": "2026-12-21T00:39:50.315Z",
+ "updatedAt": "2026-12-21T04:23:40.417Z",
  "regular": [
   {
    "name": "",
@@ -306,16 +306,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97096",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 3,
+     "gp": 4,
      "w": 2,
-     "l": 0,
+     "l": 1,
      "t": 1,
      "pts": 5,
-     "gf": 11,
-     "ga": 4,
-     "diff": 7,
-     "l10": "2-0-1",
-     "strk": "T1"
+     "gf": 13,
+     "ga": 8,
+     "diff": 5,
+     "l10": "2-1-1",
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers Red",
@@ -381,16 +381,16 @@
      "team": "Mt. Brydges Cougars",
      "teamId": "odb-97290",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100091.png",
-     "gp": 2,
-     "w": 0,
+     "gp": 3,
+     "w": 1,
      "l": 1,
      "t": 1,
-     "pts": 1,
-     "gf": 4,
-     "ga": 6,
-     "diff": -2,
-     "l10": "0-1-1",
-     "strk": "L1"
+     "pts": 3,
+     "gf": 8,
+     "ga": 8,
+     "diff": 0,
+     "l10": "1-1-1",
+     "strk": "W1"
     },
     {
      "team": "Sarnia Jr. Sting",
