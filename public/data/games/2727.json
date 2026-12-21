@@ -2189,7 +2189,7 @@
  {
   "id": 2471426,
   "divisionId": 2727,
-  "start": "2027-01-17T18:00:00-05:00",
+  "start": "2027-01-17T19:00:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Cambridge Hawks",
   "awayScore": null,
@@ -3177,6 +3177,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471304,
+  "divisionId": 2727,
+  "start": "2027-03-06T14:45:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U15BB24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471313,
   "divisionId": 2727,
   "start": "2027-03-06T15:15:00-05:00",
@@ -3187,21 +3202,6 @@
   "status": "scheduled",
   "venue": "Rec Complex",
   "code": "U15BB46",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471304,
-  "divisionId": 2727,
-  "start": "2027-03-06T16:15:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
-  "code": "U15BB24",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

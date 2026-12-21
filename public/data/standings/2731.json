@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-20T23:41:15.835Z",
+ "updatedAt": "2026-12-21T18:00:43.033Z",
  "regular": [
   {
    "name": "",
@@ -39,16 +39,16 @@
      "team": "London Jr Knights",
      "teamId": "odb-97023",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 22,
-     "w": 11,
+     "gp": 23,
+     "w": 12,
      "l": 8,
      "t": 0,
-     "pts": 25,
-     "gf": 80,
+     "pts": 27,
+     "gf": 84,
      "ga": 77,
-     "diff": 3,
-     "l10": "4-4-2",
-     "strk": "L1"
+     "diff": 7,
+     "l10": "5-4-1",
+     "strk": "W1"
     },
     {
      "team": "Waterloo Wolves",
@@ -114,16 +114,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-97020",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 17,
+     "gp": 18,
      "w": 2,
-     "l": 15,
+     "l": 16,
      "t": 0,
      "pts": 4,
      "gf": 40,
-     "ga": 85,
-     "diff": -45,
+     "ga": 89,
+     "diff": -49,
      "l10": "1-9-0",
-     "strk": "W1"
+     "strk": "L1"
     }
    ]
   }

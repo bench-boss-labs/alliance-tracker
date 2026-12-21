@@ -2742,21 +2742,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471173,
-  "divisionId": 2724,
-  "start": "2027-01-17T13:30:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Galt Arena",
-  "code": "U14BB44",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471211,
   "divisionId": 2724,
   "start": "2027-01-17T13:30:00-05:00",
@@ -2767,6 +2752,21 @@
   "status": "scheduled",
   "venue": "Allman",
   "code": "U14BB46",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471173,
+  "divisionId": 2724,
+  "start": "2027-01-17T14:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Galt Arena",
+  "code": "U14BB44",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2937,6 +2937,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471195,
+  "divisionId": 2724,
+  "start": "2027-01-29T20:15:00-05:00",
+  "away": "St. Thomas Jr Stars",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Sarnia PASA (Rink 2)",
+  "code": "U14BB4",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471239,
   "divisionId": 2724,
   "start": "2027-01-30T13:30:00-05:00",
@@ -3012,21 +3027,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471241,
-  "divisionId": 2724,
-  "start": "2027-01-31T15:30:00-05:00",
-  "away": "Brantford 99ers",
-  "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Appleby (3)",
-  "code": "U14B5",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471187,
   "divisionId": 2724,
   "start": "2027-01-31T16:30:00-05:00",
@@ -3037,6 +3037,21 @@
   "status": "scheduled",
   "venue": "Argyle (B)",
   "code": "U14BB37",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471241,
+  "divisionId": 2724,
+  "start": "2027-01-31T18:00:00-05:00",
+  "away": "Brantford 99ers",
+  "home": "Burlington Bulldogs White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (3)",
+  "code": "U14B5",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3447,21 +3462,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471195,
-  "divisionId": 2724,
-  "start": "2027-02-27T15:00:00-05:00",
-  "away": "St. Thomas Jr Stars",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
-  "code": "U14BB4",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471250,
   "divisionId": 2724,
   "start": "2027-02-27T19:15:00-05:00",
@@ -3492,6 +3492,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471192,
+  "divisionId": 2724,
+  "start": "2027-03-06T13:15:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U14BB8",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471219,
   "divisionId": 2724,
   "start": "2027-03-06T13:45:00-05:00",
@@ -3502,21 +3517,6 @@
   "status": "scheduled",
   "venue": "Rec Complex",
   "code": "U14BB51",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471192,
-  "divisionId": 2724,
-  "start": "2027-03-06T14:45:00-05:00",
-  "away": "Cambridge Hawks",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
-  "code": "U14BB8",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

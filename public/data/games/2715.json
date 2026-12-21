@@ -2265,21 +2265,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471010,
-  "divisionId": 2715,
-  "start": "2027-01-17T15:00:00-05:00",
-  "away": "London Bandits",
-  "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Galt Arena",
-  "code": "U11B16",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2470947,
   "divisionId": 2715,
   "start": "2027-01-17T15:15:00-05:00",
@@ -2290,6 +2275,21 @@
   "status": "scheduled",
   "venue": "Mountainside",
   "code": "U11BB17",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471010,
+  "divisionId": 2715,
+  "start": "2027-01-17T16:00:00-05:00",
+  "away": "London Bandits",
+  "home": "Cambridge Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Galt Arena",
+  "code": "U11B16",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2565,6 +2565,21 @@
   "gamesheet": null
  },
  {
+  "id": 2470949,
+  "divisionId": 2715,
+  "start": "2027-01-31T11:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Burlington Bulldogs White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mainway (B)",
+  "code": "U11BB2",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470978,
   "divisionId": 2715,
   "start": "2027-01-31T15:15:00-05:00",
@@ -2575,6 +2590,21 @@
   "status": "scheduled",
   "venue": "Mountainside",
   "code": "U11BB24",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2470982,
+  "divisionId": 2715,
+  "start": "2027-01-31T15:30:00-05:00",
+  "away": "Sarnia Jr. Sting",
+  "home": "Burlington Bulldogs White",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Appleby (3)",
+  "code": "U11BB36",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -2680,21 +2710,6 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U11BB27",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2470949,
-  "divisionId": 2715,
-  "start": "2027-02-07T15:15:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mountainside",
-  "code": "U11BB2",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3045,21 +3060,6 @@
   "gamesheet": null
  },
  {
-  "id": 2470982,
-  "divisionId": 2715,
-  "start": "2027-02-21T15:15:00-05:00",
-  "away": "Sarnia Jr. Sting",
-  "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mountainside",
-  "code": "U11BB36",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471008,
   "divisionId": 2715,
   "start": "2027-02-21T16:00:00-05:00",
@@ -3205,6 +3205,21 @@
   "status": "scheduled",
   "venue": "Carling (B)",
   "code": "U11BB32",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2470990,
+  "divisionId": 2715,
+  "start": "2027-03-06T16:30:00-05:00",
+  "away": "Burlington Bulldogs Gold",
+  "home": "Sarnia Jr. Sting",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Pat Stapleton Arena",
+  "code": "U11BB63",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
@@ -3460,21 +3475,6 @@
   "status": "scheduled",
   "venue": "Oakridge",
   "code": "U11B28",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2470990,
-  "divisionId": 2715,
-  "start": "2027-03-20T14:45:00-04:00",
-  "away": "Burlington Bulldogs Gold",
-  "home": "Sarnia Jr. Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Clearwater (Red)",
-  "code": "U11BB63",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

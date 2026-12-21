@@ -3114,6 +3114,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471576,
+  "divisionId": 2730,
+  "start": "2027-02-07T17:00:00-05:00",
+  "away": "Cambridge Hawks",
+  "home": "West London Hawks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Bostwick (A)",
+  "code": "U16B14",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2471581,
   "divisionId": 2730,
   "start": "2027-02-07T17:45:00-05:00",
@@ -3139,21 +3154,6 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16BB50",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471576,
-  "divisionId": 2730,
-  "start": "2027-02-07T19:30:00-05:00",
-  "away": "Cambridge Hawks",
-  "home": "West London Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Bostwick (B)",
-  "code": "U16B14",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
