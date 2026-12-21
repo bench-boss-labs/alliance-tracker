@@ -2411,14 +2411,17 @@
   "start": "2026-12-20T17:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Preston Aud (2)",
   "code": "U14BB11",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242807
+  }
  },
  {
   "id": 2471200,
@@ -2426,14 +2429,17 @@
   "start": "2026-12-20T17:45:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U14BB10",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2026-12-20/17:45",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242808
+  }
  },
  {
   "id": 2471196,

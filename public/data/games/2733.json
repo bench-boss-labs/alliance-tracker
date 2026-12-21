@@ -2390,14 +2390,17 @@
   "start": "2026-12-20T17:45:00-05:00",
   "away": "Cambridge Hawks",
   "home": "Waterloo Wolves Gold",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U18BR181",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242853
+  }
  },
  {
   "id": 2379314,

@@ -1913,14 +1913,17 @@
   "start": "2026-12-20T17:30:00-05:00",
   "away": "Stratford Warriors",
   "home": "GLHA Jr Mustangs Grey",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 5,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Medway (Medway)",
   "code": "U12A-IL4",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15516,
+   "game": 3254587
+  }
  },
  {
   "id": 2469282,
@@ -1928,14 +1931,17 @@
   "start": "2026-12-20T18:00:00-05:00",
   "away": "Brantford 99ers",
   "home": "Mt. Brydges Cougars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 4,
+  "status": "final",
   "venue": "Tri-Township (Tri-Township)",
   "code": "U12C28",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242804
+  }
  },
  {
   "id": 2469336,

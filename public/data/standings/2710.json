@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-20T20:19:22.429Z",
+ "updatedAt": "2026-12-21T00:35:10.478Z",
  "regular": [
   {
    "name": "East Division",
@@ -89,31 +89,31 @@
      "team": "Sun County Panthers",
      "teamId": "odb-97285",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 12,
-     "w": 10,
+     "gp": 13,
+     "w": 11,
      "l": 1,
      "t": 1,
-     "pts": 21,
-     "gf": 102,
-     "ga": 26,
-     "diff": 76,
+     "pts": 23,
+     "gf": 111,
+     "ga": 30,
+     "diff": 81,
      "l10": "8-1-1",
-     "strk": "T1"
+     "strk": "W1"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96943",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 13,
+     "gp": 14,
      "w": 10,
-     "l": 2,
+     "l": 3,
      "t": 1,
      "pts": 21,
-     "gf": 88,
-     "ga": 33,
-     "diff": 55,
-     "l10": "9-1",
-     "strk": "W2"
+     "gf": 92,
+     "ga": 42,
+     "diff": 50,
+     "l10": "8-2",
+     "strk": "L1"
     },
     {
      "team": "Elgin-Middlesex Canucks",

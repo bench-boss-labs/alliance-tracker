@@ -1475,14 +1475,17 @@
   "start": "2026-12-20T17:30:00-05:00",
   "away": "Sarnia-Lambton Jr Sting",
   "home": "Sun County Panthers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 9,
+  "status": "final",
   "venue": "Essex (Shaheen)",
   "code": "U10P126",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2026-12-20/17:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3242805
+  }
  },
  {
   "id": 2373918,

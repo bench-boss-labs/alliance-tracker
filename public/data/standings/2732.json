@@ -1,6 +1,6 @@
 {
  "divisionId": 2732,
- "updatedAt": "2026-12-20T20:53:04.494Z",
+ "updatedAt": "2026-12-21T00:42:19.973Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "London Jr Knights Green",
      "teamId": "odb-97115",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 18,
-     "w": 15,
+     "gp": 19,
+     "w": 16,
      "l": 1,
      "t": 2,
-     "pts": 32,
-     "gf": 87,
-     "ga": 31,
-     "diff": 56,
+     "pts": 34,
+     "gf": 95,
+     "ga": 32,
+     "diff": 63,
      "l10": "9-1",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Stratford Warriors",
@@ -159,16 +159,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-97113",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 18,
+     "gp": 19,
      "w": 2,
-     "l": 15,
+     "l": 16,
      "t": 1,
      "pts": 5,
-     "gf": 35,
-     "ga": 73,
-     "diff": -38,
+     "gf": 36,
+     "ga": 81,
+     "diff": -45,
      "l10": "1-9",
-     "strk": "L7"
+     "strk": "L8"
     }
    ]
   }

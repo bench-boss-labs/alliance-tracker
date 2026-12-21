@@ -1661,14 +1661,17 @@
   "start": "2026-12-20T17:00:00-05:00",
   "away": "London Jr Knights",
   "home": "Cambridge Jr RedHawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 8,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Galt Arena (Galt Arena)",
   "code": "U16P33",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2026-12-20/17:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3242860
+  }
  },
  {
   "id": 2375190,
