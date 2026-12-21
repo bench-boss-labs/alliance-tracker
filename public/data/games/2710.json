@@ -1445,14 +1445,17 @@
   "start": "2026-12-20T12:00:00-05:00",
   "away": "Elgin-Middlesex Canucks",
   "home": "Chatham-Kent Cyclones",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 10,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Blenheim (Blenheim)",
   "code": "U10P102",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2026-12-20/12:00",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3241763
+  }
  },
  {
   "id": 2373880,
@@ -1460,14 +1463,17 @@
   "start": "2026-12-20T17:15:00-05:00",
   "away": "Huron-Perth Lakers",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 3,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U10P59",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3242376
+  }
  },
  {
   "id": 2374014,

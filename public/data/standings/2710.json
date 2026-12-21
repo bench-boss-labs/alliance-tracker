@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-21T00:35:10.478Z",
+ "updatedAt": "2026-12-21T01:53:19.633Z",
  "regular": [
   {
    "name": "East Division",
@@ -24,16 +24,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96937",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 15,
-     "w": 9,
+     "gp": 16,
+     "w": 10,
      "l": 5,
      "t": 1,
-     "pts": 19,
-     "gf": 62,
-     "ga": 41,
-     "diff": 21,
-     "l10": "6-3-1",
-     "strk": "W1"
+     "pts": 21,
+     "gf": 69,
+     "ga": 44,
+     "diff": 25,
+     "l10": "7-2-1",
+     "strk": "W2"
     },
     {
      "team": "Kitchener Jr Rangers",
@@ -54,16 +54,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96941",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 13,
+     "gp": 14,
      "w": 3,
-     "l": 10,
+     "l": 11,
      "t": 0,
      "pts": 6,
-     "gf": 44,
-     "ga": 81,
-     "diff": -37,
+     "gf": 47,
+     "ga": 88,
+     "diff": -41,
      "l10": "3-7",
-     "strk": "W1"
+     "strk": "L1"
     },
     {
      "team": "Cambridge Hawks",
@@ -101,6 +101,21 @@
      "strk": "W1"
     },
     {
+     "team": "Elgin-Middlesex Canucks",
+     "teamId": "odb-96940",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
+     "gp": 14,
+     "w": 10,
+     "l": 2,
+     "t": 2,
+     "pts": 22,
+     "gf": 90,
+     "ga": 21,
+     "diff": 69,
+     "l10": "7-1-2",
+     "strk": "W1"
+    },
+    {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96943",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
@@ -114,21 +129,6 @@
      "diff": 50,
      "l10": "8-2",
      "strk": "L1"
-    },
-    {
-     "team": "Elgin-Middlesex Canucks",
-     "teamId": "odb-96940",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100006.png",
-     "gp": 13,
-     "w": 9,
-     "l": 2,
-     "t": 2,
-     "pts": 20,
-     "gf": 80,
-     "ga": 20,
-     "diff": 60,
-     "l10": "6-2-2",
-     "strk": "T1"
     },
     {
      "team": "London Jr Knights",
@@ -164,16 +164,16 @@
      "team": "Chatham-Kent Cyclones",
      "teamId": "odb-96939",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100009.png",
-     "gp": 15,
+     "gp": 16,
      "w": 3,
-     "l": 12,
+     "l": 13,
      "t": 0,
      "pts": 6,
-     "gf": 40,
-     "ga": 118,
-     "diff": -78,
+     "gf": 41,
+     "ga": 128,
+     "diff": -87,
      "l10": "3-7",
-     "strk": "L4"
+     "strk": "L5"
     }
    ]
   }
