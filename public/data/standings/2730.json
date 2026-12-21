@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-21T01:40:44.808Z",
+ "updatedAt": "2026-12-21T02:54:06.590Z",
  "regular": [
   {
    "name": "",
@@ -378,6 +378,21 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "Cambridge Hawks",
+     "teamId": "odb-97270",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
+     "gp": 3,
+     "w": 2,
+     "l": 0,
+     "t": 1,
+     "pts": 5,
+     "gf": 9,
+     "ga": 4,
+     "diff": 5,
+     "l10": "2-0-1",
+     "strk": "W2"
+    },
+    {
      "team": "Woodstock Jr Navy Vets",
      "teamId": "odb-98142",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
@@ -393,34 +408,19 @@
      "strk": "W2"
     },
     {
-     "team": "Cambridge Hawks",
-     "teamId": "odb-97270",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 2,
-     "w": 1,
-     "l": 0,
-     "t": 1,
-     "pts": 3,
-     "gf": 6,
-     "ga": 4,
-     "diff": 2,
-     "l10": "1-0-1",
-     "strk": "W1"
-    },
-    {
      "team": "Kitchener Jr Rangers Blue",
      "teamId": "odb-97271",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 2,
      "gf": 6,
-     "ga": 1,
-     "diff": 5,
-     "l10": "1-0",
-     "strk": "W1"
+     "ga": 4,
+     "diff": 2,
+     "l10": "1-1",
+     "strk": "L1"
     },
     {
      "team": "Burlington Bulldogs White",

@@ -1,6 +1,6 @@
 {
  "divisionId": 2729,
- "updatedAt": "2026-12-21T01:55:28.951Z",
+ "updatedAt": "2026-12-21T02:53:36.259Z",
  "regular": [
   {
    "name": "",
@@ -66,19 +66,19 @@
      "strk": "L1"
     },
     {
-     "team": "Kitchener Jr Rangers Red",
-     "teamId": "odb-97104",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 19,
-     "w": 8,
-     "l": 8,
-     "t": 3,
-     "pts": 19,
-     "gf": 62,
-     "ga": 57,
-     "diff": 5,
-     "l10": "4-5-1",
-     "strk": "W1"
+     "team": "Sarnia Jr. Sting",
+     "teamId": "odb-97107",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
+     "gp": 17,
+     "w": 9,
+     "l": 6,
+     "t": 2,
+     "pts": 20,
+     "gf": 65,
+     "ga": 65,
+     "diff": 0,
+     "l10": "7-1-2",
+     "strk": "T1"
     },
     {
      "team": "St. Thomas Jr Stars",
@@ -96,19 +96,19 @@
      "strk": "W1"
     },
     {
-     "team": "Sarnia Jr. Sting",
-     "teamId": "odb-97107",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100071.png",
-     "gp": 16,
-     "w": 9,
-     "l": 6,
-     "t": 1,
+     "team": "Kitchener Jr Rangers Red",
+     "teamId": "odb-97104",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
+     "gp": 19,
+     "w": 8,
+     "l": 8,
+     "t": 3,
      "pts": 19,
      "gf": 62,
-     "ga": 62,
-     "diff": 0,
-     "l10": "7-2-1",
-     "strk": "W2"
+     "ga": 57,
+     "diff": 5,
+     "l10": "4-5-1",
+     "strk": "W1"
     },
     {
      "team": "Cambridge Hawks",
@@ -144,16 +144,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97106",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 20,
+     "gp": 21,
      "w": 5,
      "l": 13,
-     "t": 2,
-     "pts": 12,
-     "gf": 54,
-     "ga": 91,
+     "t": 3,
+     "pts": 13,
+     "gf": 57,
+     "ga": 94,
      "diff": -37,
-     "l10": "4-6",
-     "strk": "W1"
+     "l10": "4-5-1",
+     "strk": "T1"
     },
     {
      "team": "Woodstock Jr Navy Vets",
