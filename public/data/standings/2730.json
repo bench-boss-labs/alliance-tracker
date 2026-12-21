@@ -1,6 +1,6 @@
 {
  "divisionId": 2730,
- "updatedAt": "2026-12-21T00:41:40.249Z",
+ "updatedAt": "2026-12-21T01:40:44.808Z",
  "regular": [
   {
    "name": "",
@@ -426,15 +426,30 @@
      "team": "Burlington Bulldogs White",
      "teamId": "odb-97269",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 1,
+     "gp": 2,
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "pts": 2,
-     "gf": 4,
-     "ga": 2,
-     "diff": 2,
-     "l10": "1-0",
+     "gf": 5,
+     "ga": 4,
+     "diff": 1,
+     "l10": "1-1",
+     "strk": "L1"
+    },
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97278",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 3,
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "pts": 2,
+     "gf": 5,
+     "ga": 12,
+     "diff": -7,
+     "l10": "1-2",
      "strk": "W1"
     },
     {
@@ -466,21 +481,6 @@
      "diff": -2,
      "l10": "0-1",
      "strk": "L1"
-    },
-    {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97278",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
-     "w": 0,
-     "l": 2,
-     "t": 0,
-     "pts": 0,
-     "gf": 3,
-     "ga": 11,
-     "diff": -8,
-     "l10": "0-2",
-     "strk": "L2"
     },
     {
      "team": "Burlington Raiders",

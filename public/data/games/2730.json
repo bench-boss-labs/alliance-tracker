@@ -2408,14 +2408,17 @@
   "start": "2026-12-20T18:30:00-05:00",
   "away": "Burlington Bulldogs Blue",
   "home": "Burlington Bulldogs White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 1,
+  "status": "final",
   "venue": "Appleby (2)",
   "code": "U16B49",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2026-12-20/18:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3242795
+  }
  },
  {
   "id": 2471555,

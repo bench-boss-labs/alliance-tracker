@@ -1,6 +1,6 @@
 {
  "divisionId": 2727,
- "updatedAt": "2026-12-21T00:40:20.215Z",
+ "updatedAt": "2026-12-21T01:39:54.811Z",
  "regular": [
   {
    "name": "",
@@ -298,34 +298,34 @@
      "strk": "L1"
     },
     {
-     "team": "Burlington Bulldogs Blue",
-     "teamId": "odb-97259",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
-     "gp": 2,
-     "w": 0,
-     "l": 2,
-     "t": 0,
-     "pts": 0,
-     "gf": 5,
-     "ga": 8,
-     "diff": -3,
-     "l10": "0-2",
-     "strk": "L2"
-    },
-    {
      "team": "Cambridge Hawks",
      "teamId": "odb-97261",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 1,
+     "gp": 2,
      "w": 0,
      "l": 1,
-     "t": 0,
-     "pts": 0,
-     "gf": 1,
-     "ga": 2,
+     "t": 1,
+     "pts": 1,
+     "gf": 4,
+     "ga": 5,
      "diff": -1,
-     "l10": "0-1",
-     "strk": "L1"
+     "l10": "0-1-1",
+     "strk": "T1"
+    },
+    {
+     "team": "Burlington Bulldogs Blue",
+     "teamId": "odb-97259",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100066.png",
+     "gp": 3,
+     "w": 0,
+     "l": 2,
+     "t": 1,
+     "pts": 1,
+     "gf": 8,
+     "ga": 11,
+     "diff": -3,
+     "l10": "0-2-1",
+     "strk": "T1"
     }
    ]
   },

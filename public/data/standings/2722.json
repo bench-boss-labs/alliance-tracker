@@ -1,6 +1,6 @@
 {
  "divisionId": 2722,
- "updatedAt": "2026-12-20T22:42:35.937Z",
+ "updatedAt": "2026-12-21T01:38:14.421Z",
  "regular": [
   {
    "name": "",
@@ -81,6 +81,21 @@
      "strk": "L1"
     },
     {
+     "team": "London Jr Knights",
+     "teamId": "odb-96988",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
+     "gp": 19,
+     "w": 9,
+     "l": 7,
+     "t": 3,
+     "pts": 21,
+     "gf": 69,
+     "ga": 59,
+     "diff": 10,
+     "l10": "5-4-1",
+     "strk": "W3"
+    },
+    {
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96987",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
@@ -96,34 +111,19 @@
      "strk": "L1"
     },
     {
-     "team": "London Jr Knights",
-     "teamId": "odb-96988",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 18,
-     "w": 8,
-     "l": 7,
-     "t": 3,
-     "pts": 19,
-     "gf": 62,
-     "ga": 57,
-     "diff": 5,
-     "l10": "5-4-1",
-     "strk": "W2"
-    },
-    {
      "team": "Kitchener Jr Rangers",
      "teamId": "odb-96986",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100000.png",
-     "gp": 18,
+     "gp": 19,
      "w": 5,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "pts": 11,
-     "gf": 29,
-     "ga": 70,
-     "diff": -41,
-     "l10": "3-6-1",
-     "strk": "L1"
+     "gf": 31,
+     "ga": 77,
+     "diff": -46,
+     "l10": "2-7-1",
+     "strk": "L2"
     },
     {
      "team": "Brantford 99ers",
