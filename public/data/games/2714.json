@@ -1838,14 +1838,17 @@
   "start": "2026-12-21T19:00:00-05:00",
   "away": "Cambridge Hawks",
   "home": "New Hamburg Huskies",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 7,
+  "homeScore": 2,
+  "status": "final",
   "venue": "Wilmot Complex (Schout)",
   "code": "U11A-IL-10",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15518,
+   "game": 3256039
+  }
  },
  {
   "id": 2468868,
