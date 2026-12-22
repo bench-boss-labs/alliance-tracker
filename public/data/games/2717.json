@@ -1862,14 +1862,17 @@
   "start": "2026-12-20T13:00:00-05:00",
   "away": "Kitchener Jr Rangers Red",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 0,
+  "homeScore": 1,
+  "status": "final",
   "venue": "RIM Park (Optimists)",
   "code": "U12C48",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3242551
+  }
  },
  {
   "id": 2469326,
