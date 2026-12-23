@@ -2784,6 +2784,21 @@
   "gamesheet": null
  },
  {
+  "id": 2408503,
+  "divisionId": 2712,
+  "start": "2027-01-10T16:00:00-05:00",
+  "away": "Mt. Brydges Cougars",
+  "home": "Oakridge Aeros",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Carling (A)",
+  "code": "U10BRS-144",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2411536,
   "divisionId": 2712,
   "start": "2027-01-10T16:30:00-05:00",
@@ -2794,21 +2809,6 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U10BW20",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2408503,
-  "divisionId": 2712,
-  "start": "2027-01-10T17:30:00-05:00",
-  "away": "Mt. Brydges Cougars",
-  "home": "Oakridge Aeros",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Oakridge",
-  "code": "U10BRS-144",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
