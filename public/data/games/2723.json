@@ -1880,14 +1880,17 @@
   "start": "2026-12-22T20:30:00-05:00",
   "away": "Ausable Valley Coyotes",
   "home": "London Jr Knights White",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 8,
+  "status": "final",
   "venue": "Western Fair (Collins Clothiers)",
   "code": "U14A30",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4444/2026-12-22/20:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3257531
+  }
  },
  {
   "id": 2469807,

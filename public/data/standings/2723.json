@@ -1,6 +1,6 @@
 {
  "divisionId": 2723,
- "updatedAt": "2026-12-21T01:38:54.865Z",
+ "updatedAt": "2026-12-23T03:12:25.843Z",
  "regular": [
   {
    "name": "",
@@ -211,16 +211,16 @@
      "team": "London Jr Knights White",
      "teamId": "odb-97083",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 5,
-     "w": 5,
+     "gp": 6,
+     "w": 6,
      "l": 0,
      "t": 0,
-     "pts": 10,
-     "gf": 18,
-     "ga": 5,
-     "diff": 13,
-     "l10": "5-0",
-     "strk": "W5"
+     "pts": 12,
+     "gf": 26,
+     "ga": 6,
+     "diff": 20,
+     "l10": "6-0",
+     "strk": "W6"
     },
     {
      "team": "Cambridge Hawks",

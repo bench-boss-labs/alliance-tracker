@@ -1586,14 +1586,17 @@
   "start": "2026-12-22T19:30:00-05:00",
   "away": "Waterloo Wolves",
   "home": "Brantford 99ers",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 7,
+  "status": "final",
   "venue": "Civic Centre (Civic Centre)",
   "code": "U18P53",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3246194
+  }
  },
  {
   "id": 2373309,

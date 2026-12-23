@@ -1,6 +1,6 @@
 {
  "divisionId": 2731,
- "updatedAt": "2026-12-22T03:10:27.915Z",
+ "updatedAt": "2026-12-23T03:13:15.558Z",
  "regular": [
   {
    "name": "",
@@ -54,31 +54,31 @@
      "team": "Waterloo Wolves",
      "teamId": "odb-97024",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100002.png",
-     "gp": 18,
+     "gp": 19,
      "w": 13,
-     "l": 5,
+     "l": 6,
      "t": 0,
      "pts": 26,
-     "gf": 81,
-     "ga": 44,
-     "diff": 37,
+     "gf": 87,
+     "ga": 51,
+     "diff": 36,
      "l10": "7-3-0",
-     "strk": "W5"
+     "strk": "L1"
     },
     {
      "team": "Brantford 99ers",
      "teamId": "odb-97018",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 22,
-     "w": 10,
+     "gp": 23,
+     "w": 11,
      "l": 12,
      "t": 0,
-     "pts": 20,
-     "gf": 78,
-     "ga": 95,
-     "diff": -17,
+     "pts": 22,
+     "gf": 85,
+     "ga": 101,
+     "diff": -16,
      "l10": "6-4-0",
-     "strk": "W2"
+     "strk": "W3"
     },
     {
      "team": "Sarnia-Lambton Jr Sting",
