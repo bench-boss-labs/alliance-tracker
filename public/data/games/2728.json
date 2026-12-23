@@ -1697,14 +1697,17 @@
   "start": "2026-12-22T20:15:00-05:00",
   "away": "London Jr Knights",
   "home": "Sarnia-Lambton Jr Sting",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 4,
+  "homeScore": 0,
+  "status": "final",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U16P90",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2026-12-22/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3246240
+  }
  },
  {
   "id": 2375166,
@@ -1712,14 +1715,17 @@
   "start": "2026-12-22T20:30:00-05:00",
   "away": "Kitchener Jr Rangers",
   "home": "Waterloo Wolves",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 4,
+  "status": "final",
   "venue": "RIM Park (Lions)",
   "code": "U16P57",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15447,
+   "game": 3246241
+  }
  },
  {
   "id": 2375233,
