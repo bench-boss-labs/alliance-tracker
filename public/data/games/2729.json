@@ -2060,14 +2060,17 @@
   "start": "2026-12-22T20:15:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "London Jr Knights Green",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 2,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S89",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2026-12-22/20:15",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15448,
+   "game": 3246226
+  }
  },
  {
   "id": 2375903,
