@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-20T22:12:48.929Z",
+ "updatedAt": "2026-12-24T01:25:37.703Z",
  "regular": [
   {
    "name": "",
@@ -21,6 +21,21 @@
      "strk": "W20"
     },
     {
+     "team": "Brantford 99ers",
+     "teamId": "odb-96969",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
+     "gp": 23,
+     "w": 14,
+     "l": 7,
+     "t": 2,
+     "pts": 30,
+     "gf": 97,
+     "ga": 69,
+     "diff": 28,
+     "l10": "6-3-1",
+     "strk": "W1"
+    },
+    {
      "team": "Sun County Panthers",
      "teamId": "odb-96977",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
@@ -34,21 +49,6 @@
      "diff": 45,
      "l10": "7-3",
      "strk": "W2"
-    },
-    {
-     "team": "Brantford 99ers",
-     "teamId": "odb-96969",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 22,
-     "w": 13,
-     "l": 7,
-     "t": 2,
-     "pts": 28,
-     "gf": 93,
-     "ga": 69,
-     "diff": 24,
-     "l10": "5-4-1",
-     "strk": "L2"
     },
     {
      "team": "London Jr Knights",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96970",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 19,
+     "gp": 20,
      "w": 1,
-     "l": 14,
+     "l": 15,
      "t": 4,
      "pts": 6,
      "gf": 27,
-     "ga": 64,
-     "diff": -37,
+     "ga": 68,
+     "diff": -41,
      "l10": "0-9-1",
-     "strk": "L8"
+     "strk": "L9"
     },
     {
      "team": "Sault Major Jr Greyhounds",
