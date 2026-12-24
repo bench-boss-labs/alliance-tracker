@@ -1,6 +1,6 @@
 {
  "divisionId": 2710,
- "updatedAt": "2026-12-21T01:53:19.633Z",
+ "updatedAt": "2026-12-24T15:40:14.479Z",
  "regular": [
   {
    "name": "East Division",
@@ -89,15 +89,15 @@
      "team": "Sun County Panthers",
      "teamId": "odb-97285",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 13,
-     "w": 11,
+     "gp": 14,
+     "w": 12,
      "l": 1,
      "t": 1,
-     "pts": 23,
-     "gf": 111,
-     "ga": 30,
-     "diff": 81,
-     "l10": "8-1-1",
+     "pts": 25,
+     "gf": 115,
+     "ga": 32,
+     "diff": 83,
+     "l10": "9-0-1",
      "strk": "W1"
     },
     {
@@ -134,15 +134,15 @@
      "team": "London Jr Knights",
      "teamId": "odb-96944",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100005.png",
-     "gp": 13,
+     "gp": 14,
      "w": 7,
-     "l": 5,
+     "l": 6,
      "t": 1,
      "pts": 15,
-     "gf": 43,
-     "ga": 44,
-     "diff": -1,
-     "l10": "4-5-1",
+     "gf": 45,
+     "ga": 48,
+     "diff": -3,
+     "l10": "3-6-1",
      "strk": "W2"
     },
     {

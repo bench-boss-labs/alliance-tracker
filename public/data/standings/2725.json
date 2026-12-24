@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-23T02:42:34.085Z",
+ "updatedAt": "2026-12-24T15:46:00.617Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Brantford 99ers",
      "teamId": "odb-96993",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
-     "gp": 17,
-     "w": 16,
+     "gp": 18,
+     "w": 17,
      "l": 1,
      "t": 0,
-     "pts": 32,
-     "gf": 66,
-     "ga": 19,
-     "diff": 47,
+     "pts": 34,
+     "gf": 73,
+     "ga": 20,
+     "diff": 53,
      "l10": "9-1",
-     "strk": "W6"
+     "strk": "W7"
     },
     {
      "team": "Chatham-Kent Cyclones",
@@ -144,16 +144,16 @@
      "team": "Cambridge Hawks",
      "teamId": "odb-96994",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100001.png",
-     "gp": 18,
+     "gp": 19,
      "w": 3,
-     "l": 14,
+     "l": 15,
      "t": 1,
      "pts": 7,
-     "gf": 24,
-     "ga": 100,
-     "diff": -76,
+     "gf": 25,
+     "ga": 107,
+     "diff": -82,
      "l10": "2-8",
-     "strk": "L6"
+     "strk": "L7"
     },
     {
      "team": "Waterloo Wolves",
