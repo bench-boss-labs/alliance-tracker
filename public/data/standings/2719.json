@@ -1,6 +1,6 @@
 {
  "divisionId": 2719,
- "updatedAt": "2026-12-27T20:31:26.195Z",
+ "updatedAt": "2026-12-27T21:41:42.329Z",
  "regular": [
   {
    "name": "",
@@ -9,16 +9,16 @@
      "team": "Huron-Perth Lakers",
      "teamId": "odb-96973",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100003.png",
-     "gp": 21,
-     "w": 20,
+     "gp": 22,
+     "w": 21,
      "l": 0,
      "t": 1,
-     "pts": 41,
-     "gf": 144,
-     "ga": 18,
-     "diff": 126,
+     "pts": 43,
+     "gf": 149,
+     "ga": 19,
+     "diff": 130,
      "l10": "10-0",
-     "strk": "W20"
+     "strk": "W21"
     },
     {
      "team": "Brantford 99ers",
@@ -84,16 +84,16 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96975",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 18,
+     "gp": 19,
      "w": 10,
-     "l": 4,
+     "l": 5,
      "t": 4,
      "pts": 24,
-     "gf": 52,
-     "ga": 39,
-     "diff": 13,
+     "gf": 53,
+     "ga": 44,
+     "diff": 9,
      "l10": "6-4",
-     "strk": "W3"
+     "strk": "L1"
     },
     {
      "team": "Kitchener Jr Rangers",
