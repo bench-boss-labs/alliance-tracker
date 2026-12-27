@@ -1,6 +1,6 @@
 {
  "divisionId": 2725,
- "updatedAt": "2026-12-24T15:46:00.617Z",
+ "updatedAt": "2026-12-27T21:52:16.569Z",
  "regular": [
   {
    "name": "",
@@ -84,31 +84,31 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96999",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 19,
-     "w": 8,
+     "gp": 20,
+     "w": 9,
      "l": 8,
      "t": 3,
-     "pts": 19,
-     "gf": 57,
-     "ga": 44,
-     "diff": 13,
-     "l10": "4-5-1",
-     "strk": "T1"
+     "pts": 21,
+     "gf": 61,
+     "ga": 46,
+     "diff": 15,
+     "l10": "5-4-1",
+     "strk": "W1"
     },
     {
      "team": "Sun County Panthers",
      "teamId": "odb-97001",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 21,
+     "gp": 22,
      "w": 7,
-     "l": 10,
+     "l": 11,
      "t": 4,
      "pts": 18,
-     "gf": 48,
-     "ga": 66,
-     "diff": -18,
+     "gf": 50,
+     "ga": 70,
+     "diff": -20,
      "l10": "4-5-1",
-     "strk": "L2"
+     "strk": "L3"
     },
     {
      "team": "London Jr Knights",

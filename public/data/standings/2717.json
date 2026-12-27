@@ -1,6 +1,6 @@
 {
  "divisionId": 2717,
- "updatedAt": "2026-12-22T15:53:28.427Z",
+ "updatedAt": "2026-12-27T21:51:27.090Z",
  "regular": [
   {
    "name": "",
@@ -211,16 +211,16 @@
      "team": "Stratford Warriors",
      "teamId": "odb-97059",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100063.png",
-     "gp": 5,
-     "w": 4,
+     "gp": 6,
+     "w": 5,
      "l": 1,
      "t": 0,
-     "pts": 8,
-     "gf": 31,
+     "pts": 10,
+     "gf": 34,
      "ga": 9,
-     "diff": 22,
-     "l10": "4-1",
-     "strk": "W2"
+     "diff": 25,
+     "l10": "5-1",
+     "strk": "W3"
     },
     {
      "team": "London Jr Knights White",
@@ -286,16 +286,16 @@
      "team": "Burlington Raiders",
      "teamId": "odb-97062",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100561.png",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "pts": 0,
      "gf": 2,
-     "ga": 20,
-     "diff": -18,
-     "l10": "0-3",
-     "strk": "L3"
+     "ga": 23,
+     "diff": -21,
+     "l10": "0-4",
+     "strk": "L4"
     }
    ]
   },
