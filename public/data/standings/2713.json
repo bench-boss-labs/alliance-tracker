@@ -1,6 +1,6 @@
 {
  "divisionId": 2713,
- "updatedAt": "2026-12-20T22:40:46.384Z",
+ "updatedAt": "2026-12-27T18:51:04.534Z",
  "regular": [
   {
    "name": "East Division",
@@ -149,31 +149,31 @@
      "team": "Sarnia-Lambton Jr Sting",
      "teamId": "odb-96953",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100004.png",
-     "gp": 15,
-     "w": 4,
+     "gp": 16,
+     "w": 5,
      "l": 8,
      "t": 3,
-     "pts": 11,
-     "gf": 44,
-     "ga": 58,
-     "diff": -14,
-     "l10": "2-6-2",
-     "strk": "L1"
+     "pts": 13,
+     "gf": 49,
+     "ga": 59,
+     "diff": -10,
+     "l10": "3-5-2",
+     "strk": "W1"
     },
     {
      "team": "Sun County Panthers",
      "teamId": "odb-97284",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100008.png",
-     "gp": 15,
+     "gp": 16,
      "w": 0,
-     "l": 15,
+     "l": 16,
      "t": 0,
      "pts": 0,
-     "gf": 22,
-     "ga": 76,
-     "diff": -54,
+     "gf": 23,
+     "ga": 81,
+     "diff": -58,
      "l10": "0-10",
-     "strk": "L15"
+     "strk": "L16"
     }
    ]
   }
