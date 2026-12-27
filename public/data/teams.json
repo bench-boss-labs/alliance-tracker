@@ -1208,28 +1208,12 @@
   "logo": "logos/e0787358df89.png"
  },
  {
-  "id": "2719:huron-perth-lakers",
-  "name": "Huron-Perth Lakers",
+  "id": "2719:elgin-middlesex-canucks",
+  "name": "Elgin-Middlesex Canucks",
   "divisionId": 2719,
   "division": "U13 AAA",
-  "association": "Huron-Perth Lakers",
-  "logo": "logos/e85b73e63ae2.png"
- },
- {
-  "id": "2719:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2719,
-  "division": "U13 AAA",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
- },
- {
-  "id": "2719:sun-county-panthers",
-  "name": "Sun County Panthers",
-  "divisionId": 2719,
-  "division": "U13 AAA",
-  "association": "Sun County Panthers",
-  "logo": "logos/8998f15cb7f8.png"
+  "association": "Elgin-Middlesex Canucks",
+  "logo": "logos/2573db2f4749.png"
  },
  {
   "id": "2719:london-jr-knights",
@@ -1240,12 +1224,28 @@
   "logo": "logos/08d490425be3.png"
  },
  {
+  "id": "2719:brantford-99ers",
+  "name": "Brantford 99ers",
+  "divisionId": 2719,
+  "division": "U13 AAA",
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
+ },
+ {
   "id": "2719:windsor-jr-spitfires",
   "name": "Windsor Jr Spitfires",
   "divisionId": 2719,
   "division": "U13 AAA",
   "association": "Windsor AAA Zone",
   "logo": "logos/1d06ddd6cd32.png"
+ },
+ {
+  "id": "2719:huron-perth-lakers",
+  "name": "Huron-Perth Lakers",
+  "divisionId": 2719,
+  "division": "U13 AAA",
+  "association": "Huron-Perth Lakers",
+  "logo": "logos/e85b73e63ae2.png"
  },
  {
   "id": "2719:sarnia-lambton-jr-sting",
@@ -1256,28 +1256,12 @@
   "logo": "logos/bcc449715362.png"
  },
  {
-  "id": "2719:kitchener-jr-rangers",
-  "name": "Kitchener Jr Rangers",
+  "id": "2719:sun-county-panthers",
+  "name": "Sun County Panthers",
   "divisionId": 2719,
   "division": "U13 AAA",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
- },
- {
-  "id": "2719:waterloo-wolves",
-  "name": "Waterloo Wolves",
-  "divisionId": 2719,
-  "division": "U13 AAA",
-  "association": "Waterloo Minor Hockey",
-  "logo": "logos/1953df906ca9.png"
- },
- {
-  "id": "2719:elgin-middlesex-canucks",
-  "name": "Elgin-Middlesex Canucks",
-  "divisionId": 2719,
-  "division": "U13 AAA",
-  "association": "Elgin-Middlesex Canucks",
-  "logo": "logos/2573db2f4749.png"
+  "association": "Sun County Panthers",
+  "logo": "logos/8998f15cb7f8.png"
  },
  {
   "id": "2719:cambridge-hawks",
@@ -1288,12 +1272,12 @@
   "logo": "logos/e0787358df89.png"
  },
  {
-  "id": "2719:sault-major-jr-greyhounds",
-  "name": "Sault Major Jr Greyhounds",
+  "id": "2719:kitchener-jr-rangers",
+  "name": "Kitchener Jr Rangers",
   "divisionId": 2719,
   "division": "U13 AAA",
-  "association": null,
-  "logo": "logos/91cb455aba29.png"
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
  },
  {
   "id": "2719:chatham-kent-cyclones",
@@ -1304,28 +1288,20 @@
   "logo": "logos/b0bd0d065caa.png"
  },
  {
-  "id": "2720:london-jr-knights-green",
-  "name": "London Jr Knights Green",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": "London Jr Knights",
-  "logo": "logos/08d490425be3.png"
+  "id": "2719:sault-major-jr-greyhounds",
+  "name": "Sault Major Jr Greyhounds",
+  "divisionId": 2719,
+  "division": "U13 AAA",
+  "association": null,
+  "logo": null
  },
  {
-  "id": "2720:stratford-warriors",
-  "name": "Stratford Warriors",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": "Stratford Minor Hockey",
-  "logo": "logos/51ff29ef905f.png"
- },
- {
-  "id": "2720:brantford-99ers",
-  "name": "Brantford 99ers",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": "Brantford Minor Hockey",
-  "logo": "logos/d5124fd4f472.png"
+  "id": "2719:waterloo-wolves",
+  "name": "Waterloo Wolves",
+  "divisionId": 2719,
+  "division": "U13 AAA",
+  "association": "Waterloo Minor Hockey",
+  "logo": "logos/1953df906ca9.png"
  },
  {
   "id": "2720:waterloo-wolves",
@@ -1336,12 +1312,12 @@
   "logo": "logos/1953df906ca9.png"
  },
  {
-  "id": "2720:kitchener-jr-rangers-red",
-  "name": "Kitchener Jr Rangers Red",
+  "id": "2720:st-thomas-jr-stars",
+  "name": "St. Thomas Jr Stars",
   "divisionId": 2720,
   "division": "U13 AA-A",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
+  "association": null,
+  "logo": null
  },
  {
   "id": "2720:mt-brydges-cougars",
@@ -1349,23 +1325,15 @@
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
-  "logo": "logos/0f4ddfdee820.png"
+  "logo": null
  },
  {
-  "id": "2720:st-thomas-jr-stars",
-  "name": "St. Thomas Jr Stars",
+  "id": "2720:brantford-99ers",
+  "name": "Brantford 99ers",
   "divisionId": 2720,
   "division": "U13 AA-A",
-  "association": null,
-  "logo": "logos/612db499a971.png"
- },
- {
-  "id": "2720:sarnia-jr-sting",
-  "name": "Sarnia Jr. Sting",
-  "divisionId": 2720,
-  "division": "U13 AA-A",
-  "association": "Sarnia Minor Hockey",
-  "logo": "logos/704c833c6aca.png"
+  "association": "Brantford Minor Hockey",
+  "logo": "logos/d5124fd4f472.png"
  },
  {
   "id": "2720:burlington-raiders",
@@ -1376,6 +1344,30 @@
   "logo": "logos/8845e5146a9b.png"
  },
  {
+  "id": "2720:woodstock-jr-navy-vets",
+  "name": "Woodstock Jr Navy Vets",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": "Woodstock Minor Hockey",
+  "logo": "logos/6c3aa7a1db2c.png"
+ },
+ {
+  "id": "2720:london-jr-knights-green",
+  "name": "London Jr Knights Green",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": "London Jr Knights",
+  "logo": "logos/08d490425be3.png"
+ },
+ {
+  "id": "2720:kitchener-jr-rangers-red",
+  "name": "Kitchener Jr Rangers Red",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
+ },
+ {
   "id": "2720:london-jr-knights-white",
   "name": "London Jr Knights White",
   "divisionId": 2720,
@@ -1384,12 +1376,20 @@
   "logo": "logos/08d490425be3.png"
  },
  {
-  "id": "2720:woodstock-jr-navy-vets",
-  "name": "Woodstock Jr Navy Vets",
+  "id": "2720:sarnia-jr-sting",
+  "name": "Sarnia Jr. Sting",
   "divisionId": 2720,
   "division": "U13 AA-A",
-  "association": "Woodstock Minor Hockey",
-  "logo": "logos/6c3aa7a1db2c.png"
+  "association": "Sarnia Minor Hockey",
+  "logo": "logos/704c833c6aca.png"
+ },
+ {
+  "id": "2720:kitchener-jr-rangers-blue",
+  "name": "Kitchener Jr Rangers Blue",
+  "divisionId": 2720,
+  "division": "U13 AA-A",
+  "association": "Kitchener Minor Hockey",
+  "logo": "logos/27ddb8f454a5.png"
  },
  {
   "id": "2720:cambridge-hawks",
@@ -1400,12 +1400,12 @@
   "logo": "logos/e0787358df89.png"
  },
  {
-  "id": "2720:kitchener-jr-rangers-blue",
-  "name": "Kitchener Jr Rangers Blue",
+  "id": "2720:stratford-warriors",
+  "name": "Stratford Warriors",
   "divisionId": 2720,
   "division": "U13 AA-A",
-  "association": "Kitchener Minor Hockey",
-  "logo": "logos/27ddb8f454a5.png"
+  "association": "Stratford Minor Hockey",
+  "logo": "logos/51ff29ef905f.png"
  },
  {
   "id": "2720:strathroy-jr-rockets",
