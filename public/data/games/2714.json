@@ -2679,6 +2679,21 @@
   "gamesheet": null
  },
  {
+  "id": 2468860,
+  "divisionId": 2714,
+  "start": "2027-02-20T15:30:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Kitchener Jr Rangers Red",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Activa (Tom Graham)",
+  "code": "U11C19",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2468914,
   "divisionId": 2714,
   "start": "2027-02-20T16:00:00-05:00",
@@ -2689,21 +2704,6 @@
   "status": "scheduled",
   "venue": "Grand River",
   "code": "U11A41",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2468860,
-  "divisionId": 2714,
-  "start": "2027-02-20T16:15:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Kitchener Jr Rangers Red",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Activa (Tom Graham)",
-  "code": "U11C19",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

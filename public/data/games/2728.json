@@ -2343,6 +2343,21 @@
   "gamesheet": null
  },
  {
+  "id": 2375289,
+  "divisionId": 2728,
+  "start": "2027-02-06T12:15:00-05:00",
+  "away": "Waterloo Wolves",
+  "home": "Elgin-Middlesex Canucks",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Komoka CW&RC (1 - Molson)",
+  "code": "U16P116",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2375173,
   "divisionId": 2728,
   "start": "2027-02-06T15:00:00-05:00",
@@ -2368,21 +2383,6 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16P55",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2375289,
-  "divisionId": 2728,
-  "start": "2027-02-06T16:45:00-05:00",
-  "away": "Waterloo Wolves",
-  "home": "Elgin-Middlesex Canucks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Komoka CW&RC (1 - Molson)",
-  "code": "U16P116",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
