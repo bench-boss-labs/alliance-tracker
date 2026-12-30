@@ -3420,6 +3420,21 @@
   "gamesheet": null
  },
  {
+  "id": 2471014,
+  "divisionId": 2715,
+  "start": "2027-03-14T18:30:00-04:00",
+  "away": "Burlington Bulldogs Blue",
+  "home": "London Bandits",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Argyle (B)",
+  "code": "U11B43",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2470975,
   "divisionId": 2715,
   "start": "2027-03-20T11:00:00-04:00",
@@ -3445,21 +3460,6 @@
   "status": "scheduled",
   "venue": "AMC (East)",
   "code": "U11B57",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2471014,
-  "divisionId": 2715,
-  "start": "2027-03-20T12:30:00-04:00",
-  "away": "Burlington Bulldogs Blue",
-  "home": "London Bandits",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Argyle (B)",
-  "code": "U11B43",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
