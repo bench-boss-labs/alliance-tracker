@@ -2943,6 +2943,21 @@
   "gamesheet": null
  },
  {
+  "id": 2469095,
+  "divisionId": 2726,
+  "start": "2027-03-06T14:30:00-05:00",
+  "away": "Brantford 99ers",
+  "home": "St. Thomas Jr Stars",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Joe Thornton CC (STMHA)",
+  "code": "U15C56",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
   "id": 2469054,
   "divisionId": 2726,
   "start": "2027-03-06T15:45:00-05:00",
@@ -2953,21 +2968,6 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U15A48",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
-  "id": 2469095,
-  "divisionId": 2726,
-  "start": "2027-03-06T15:45:00-05:00",
-  "away": "Brantford 99ers",
-  "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Joe Thornton CC (STMHA)",
-  "code": "U15C56",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null

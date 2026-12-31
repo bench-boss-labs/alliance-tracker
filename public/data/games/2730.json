@@ -2469,21 +2469,6 @@
   "gamesheet": null
  },
  {
-  "id": 2471551,
-  "divisionId": 2730,
-  "start": "2027-01-02T16:00:00-05:00",
-  "away": "Woodstock Jr Navy Vets",
-  "home": "Burlington Raiders",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
-  "venue": "Mr Lube + Tires (Black)",
-  "code": "U16B39",
-  "liveBarn": null,
-  "type": "regular",
-  "gamesheet": null
- },
- {
   "id": 2471530,
   "divisionId": 2730,
   "start": "2027-01-02T16:45:00-05:00",
@@ -3176,7 +3161,7 @@
  {
   "id": 2471567,
   "divisionId": 2730,
-  "start": "2027-02-12T20:15:00-05:00",
+  "start": "2027-02-12T20:00:00-05:00",
   "away": "Burlington Bulldogs White",
   "home": "Lambeth Lancers",
   "awayScore": null,
@@ -3544,6 +3529,21 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U16B50",
+  "liveBarn": null,
+  "type": "regular",
+  "gamesheet": null
+ },
+ {
+  "id": 2471551,
+  "divisionId": 2730,
+  "start": "2027-03-07T15:15:00-05:00",
+  "away": "Woodstock Jr Navy Vets",
+  "home": "Burlington Raiders",
+  "awayScore": null,
+  "homeScore": null,
+  "status": "scheduled",
+  "venue": "Mr Lube + Tires (Red)",
+  "code": "U16B39",
   "liveBarn": null,
   "type": "regular",
   "gamesheet": null
