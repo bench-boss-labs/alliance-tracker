@@ -1637,7 +1637,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U18P117",
   "liveBarn": null,
   "type": "regular",
@@ -1654,7 +1654,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18P44",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-05/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1669,7 +1669,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Collins Clothiers)",
   "code": "U18P49",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4444/2027-01-06/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1684,7 +1684,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U18P8",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-08/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1699,7 +1699,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P58",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-09/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1714,7 +1714,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U18P82",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-09/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1729,7 +1729,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P64",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-10/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1744,7 +1744,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U18P15",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2027-01-10/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1774,7 +1774,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18P39",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-19/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1789,7 +1789,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U18P127",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-22/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1804,7 +1804,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P112",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-22/20:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1834,7 +1834,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P29",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-23/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1864,7 +1864,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U18P18",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2027-01-24/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1892,7 +1892,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U18P22",
   "liveBarn": null,
   "type": "regular",
@@ -1909,7 +1909,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U18P116",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-26/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1924,7 +1924,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U18P130",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-26/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1939,7 +1939,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U18P69",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-29/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1954,7 +1954,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P125",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-29/20:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1984,7 +1984,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U18P140",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-30/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1997,7 +1997,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U18P48",
   "liveBarn": null,
   "type": "regular",
@@ -2014,7 +2014,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U18P114",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2027-01-31/19:30",
   "type": "regular",
   "gamesheet": null
  },

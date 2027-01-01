@@ -1588,7 +1588,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P3",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-02/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1618,7 +1618,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Prac)",
   "code": "U12P4",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4168/2027-01-02/18:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1633,7 +1633,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P142",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-03/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1648,7 +1648,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U12P93",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-03/13:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1663,7 +1663,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U12P101",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2027-01-03/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -1678,7 +1678,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P9",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-06/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1708,7 +1708,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P21",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-08/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1723,7 +1723,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U12P76",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-09/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1753,7 +1753,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P85",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-09/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1766,9 +1766,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "PERC",
+  "venue": "PERC (PERC)",
   "code": "U12P97",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2027-01-09/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1783,7 +1783,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U12P56",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-10/11:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1798,7 +1798,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U12P75",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-10/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1828,7 +1828,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P57",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-10/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1841,7 +1841,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Zurich",
+  "venue": "Zurich (Zurich)",
   "code": "U12P127",
   "liveBarn": null,
   "type": "regular",
@@ -1858,7 +1858,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P49",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-20/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1873,7 +1873,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P27",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-21/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1888,7 +1888,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P59",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-21/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1903,7 +1903,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P43",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-23/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1918,7 +1918,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U12P103",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2027-01-23/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1948,7 +1948,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P26",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-23/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1963,7 +1963,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P148",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-24/10:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1978,7 +1978,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P12",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-24/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2008,7 +2008,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P144",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-24/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2023,7 +2023,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U12P77",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-30/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2038,7 +2038,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U12P122",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-30/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2053,7 +2053,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U12P81",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2027-01-30/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2083,7 +2083,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U12P102",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-31/10:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2098,7 +2098,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12P28",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-31/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2113,7 +2113,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U12P149",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-31/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2128,7 +2128,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U12P91",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-31/17:00",
   "type": "regular",
   "gamesheet": null
  },

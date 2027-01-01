@@ -2473,7 +2473,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12BB18",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-02/10:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2486,9 +2486,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Grand River",
+  "venue": "Grand River (Grand River)",
   "code": "U12BB38",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2027-01-02/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2518,7 +2518,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12B53",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-03/11:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2548,7 +2548,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U12BB27",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-03/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2576,9 +2576,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U12BB12",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-06/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2593,7 +2593,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12BB23",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-09/10:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2621,9 +2621,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Central",
+  "venue": "Central (Central)",
   "code": "U12BB52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2027-01-09/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2638,7 +2638,7 @@
   "status": "scheduled",
   "venue": "Carling (B)",
   "code": "U12B51",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5028/2027-01-09/14:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2653,7 +2653,7 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U12B15",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2027-01-09/16:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2668,7 +2668,7 @@
   "status": "scheduled",
   "venue": "AMC (West)",
   "code": "U12BB4",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2027-01-10/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2698,7 +2698,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U12B33",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2027-01-13/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2713,7 +2713,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U12B8",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-16/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2728,7 +2728,7 @@
   "status": "scheduled",
   "venue": "Bostwick (A)",
   "code": "U12B52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5025/2027-01-16/14:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2741,9 +2741,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U12BB36",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-16/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2758,7 +2758,7 @@
   "status": "scheduled",
   "venue": "Carling (A)",
   "code": "U12B45",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2027-01-16/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2771,9 +2771,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Grand River",
+  "venue": "Grand River (Grand River)",
   "code": "U12BB13",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2027-01-16/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2788,7 +2788,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12BB46",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-17/12:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2803,7 +2803,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Black)",
   "code": "U12B44",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/242/2027-01-17/13:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2816,7 +2816,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U12B31",
   "liveBarn": null,
   "type": "regular",
@@ -2831,9 +2831,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U12BB1",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-17/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2846,9 +2846,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Central",
+  "venue": "Central (Central)",
   "code": "U12B38",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4335/2027-01-23/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2863,7 +2863,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U12BB53",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2027-01-23/12:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2878,7 +2878,7 @@
   "status": "scheduled",
   "venue": "Carling (A)",
   "code": "U12B50",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2027-01-23/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2906,9 +2906,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Grand River",
+  "venue": "Grand River (Grand River)",
   "code": "U12BB50",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4191/2027-01-23/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2938,7 +2938,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U12BB42",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-24/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2953,7 +2953,7 @@
   "status": "scheduled",
   "venue": "Carling (A)",
   "code": "U12BB28",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5027/2027-01-24/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2968,7 +2968,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U12B26",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-30/14:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2998,7 +2998,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Green)",
   "code": "U12BB55",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4268/2027-01-30/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -3013,7 +3013,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U12BB45",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-31/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -3028,7 +3028,7 @@
   "status": "scheduled",
   "venue": "AMC (West)",
   "code": "U12BB24",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4627/2027-01-31/17:15",
   "type": "regular",
   "gamesheet": null
  },

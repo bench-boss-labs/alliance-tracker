@@ -1916,9 +1916,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U15P125",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-02/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1948,7 +1948,7 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U15P164",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2027-01-02/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1961,9 +1961,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Memorial",
+  "venue": "Memorial (Memorial)",
   "code": "U15P129",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4507/2027-01-06/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1978,7 +1978,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U15P53",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-08/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2006,9 +2006,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U15P108",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-09/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2038,7 +2038,7 @@
   "status": "scheduled",
   "venue": "Nature Fresh RC (Unico)",
   "code": "U15P61",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4525/2027-01-09/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2068,7 +2068,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P132",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-10/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2081,9 +2081,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U15P92",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2027-01-10/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2098,7 +2098,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U15P99",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2027-01-13/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2113,7 +2113,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P144",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-16/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2128,7 +2128,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P44",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-17/14:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2143,7 +2143,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U15P76",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-17/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2158,7 +2158,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 2)",
   "code": "U15P72",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-21/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2173,7 +2173,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#3)",
   "code": "U15P48",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4551/2027-01-22/19:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2188,7 +2188,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P21",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-23/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2201,9 +2201,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U15P116",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-23/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2218,7 +2218,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P96",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-23/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2248,7 +2248,7 @@
   "status": "scheduled",
   "venue": "Nature Fresh RC (Unico)",
   "code": "U15P165",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4525/2027-01-23/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2261,9 +2261,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U15P10",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2027-01-24/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2276,9 +2276,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Blenheim",
+  "venue": "Blenheim (Blenheim)",
   "code": "U15P161",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2027-01-24/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2293,7 +2293,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P68",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-24/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2308,7 +2308,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U15P5",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-24/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2323,7 +2323,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15P140",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2027-01-24/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2351,9 +2351,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U15P103",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-30/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2368,7 +2368,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U15P149",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-30/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2383,7 +2383,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U15P71",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-30/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2398,7 +2398,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#1)",
   "code": "U15P83",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4550/2027-01-30/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2411,9 +2411,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Galt Arena",
+  "venue": "Galt Arena (Galt Arena)",
   "code": "U15P54",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2608/2027-01-31/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2428,7 +2428,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U15P39",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-31/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2443,7 +2443,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U15P174",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-31/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2458,7 +2458,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Major Appliances)",
   "code": "U15P91",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4442/2027-01-31/17:30",
   "type": "regular",
   "gamesheet": null
  },

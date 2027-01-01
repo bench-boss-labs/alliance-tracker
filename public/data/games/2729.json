@@ -2083,7 +2083,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S147",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-02/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2098,7 +2098,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S13",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-02/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2113,7 +2113,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16S64",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-02/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2128,7 +2128,7 @@
   "status": "scheduled",
   "venue": "Preston Aud (1)",
   "code": "U16S98",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2624/2027-01-02/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2158,7 +2158,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U16S48",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-03/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2188,7 +2188,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U16S134",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-03/14:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2203,7 +2203,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-03/16:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2218,7 +2218,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16S195",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-03/18:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2233,7 +2233,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S192",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2027-01-03/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2246,9 +2246,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U16S71",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-04/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2321,9 +2321,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
+  "venue": "Pat Stapleton Arena (Pat Stapleton Arena)",
   "code": "U16S183",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4699/2027-01-10/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2338,7 +2338,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16S143",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-10/18:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2353,7 +2353,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S151",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-12/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2383,7 +2383,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U16S51",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-13/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2398,7 +2398,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U16S20",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-16/15:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2411,7 +2411,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Tri-Township",
+  "venue": "Tri-Township (Tri-Township)",
   "code": "U16S114",
   "liveBarn": null,
   "type": "regular",
@@ -2428,7 +2428,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16S145",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-16/17:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2443,7 +2443,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U16S108",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-17/13:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2458,7 +2458,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S165",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-17/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2471,9 +2471,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U16S162",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-17/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2488,7 +2488,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16S93",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-17/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2516,7 +2516,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Tri-Township",
+  "venue": "Tri-Township (Tri-Township)",
   "code": "U16S102",
   "liveBarn": null,
   "type": "regular",
@@ -2533,7 +2533,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16S132",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-23/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2546,9 +2546,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
+  "venue": "Pat Stapleton Arena (Pat Stapleton Arena)",
   "code": "U16S196",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4699/2027-01-23/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2563,7 +2563,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U16S121",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2027-01-23/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2578,7 +2578,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S17",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-23/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2593,7 +2593,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U16S161",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-24/13:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2623,7 +2623,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U16S29",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-24/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2636,9 +2636,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
+  "venue": "Pat Stapleton Arena (Pat Stapleton Arena)",
   "code": "U16S68",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4699/2027-01-24/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2653,7 +2653,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U16S191",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2027-01-24/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2666,9 +2666,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U16S26",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2026-12-14/20:00",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-25/20:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2683,7 +2683,7 @@
   "status": "scheduled",
   "venue": "Gretzky Center (#4)",
   "code": "U16S96",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4548/2027-01-30/17:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2741,9 +2741,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Allman",
+  "venue": "Allman (Allman)",
   "code": "U16S43",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4857/2027-01-31/15:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2756,9 +2756,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Pat Stapleton Arena",
+  "venue": "Pat Stapleton Arena (Pat Stapleton Arena)",
   "code": "U16S149",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4699/2027-01-31/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2773,7 +2773,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U16S166",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-31/18:45",
   "type": "regular",
   "gamesheet": null
  },

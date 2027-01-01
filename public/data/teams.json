@@ -1048,16 +1048,16 @@
   "logo": null
  },
  {
-  "id": "2717:elgin-thames-73s",
-  "name": "Elgin-Thames 73s",
+  "id": "2717:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
   "divisionId": 2717,
   "division": "U12 AA-A",
   "association": null,
   "logo": null
  },
  {
-  "id": "2717:strathroy-jr-rockets",
-  "name": "Strathroy Jr. Rockets",
+  "id": "2717:elgin-thames-73s",
+  "name": "Elgin-Thames 73s",
   "divisionId": 2717,
   "division": "U12 AA-A",
   "association": null,
@@ -1424,16 +1424,16 @@
   "logo": null
  },
  {
-  "id": "2720:glha-jr-mustangs-grey",
-  "name": "GLHA Jr Mustangs Grey",
+  "id": "2720:south-oxford-storm",
+  "name": "South Oxford Storm",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
   "logo": null
  },
  {
-  "id": "2720:south-oxford-storm",
-  "name": "South Oxford Storm",
+  "id": "2720:glha-jr-mustangs-grey",
+  "name": "GLHA Jr Mustangs Grey",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
@@ -1480,16 +1480,16 @@
   "logo": null
  },
  {
-  "id": "2720:glha-jr-mustangs-purple",
-  "name": "GLHA Jr Mustangs Purple",
+  "id": "2720:brant-battalion",
+  "name": "Brant Battalion",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
   "logo": null
  },
  {
-  "id": "2720:brant-battalion",
-  "name": "Brant Battalion",
+  "id": "2720:glha-jr-mustangs-purple",
+  "name": "GLHA Jr Mustangs Purple",
   "divisionId": 2720,
   "division": "U13 AA-A",
   "association": null,
@@ -1856,8 +1856,24 @@
   "logo": null
  },
  {
+  "id": "2723:strathroy-jr-rockets",
+  "name": "Strathroy Jr. Rockets",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
   "id": "2723:south-oxford-storm",
   "name": "South Oxford Storm",
+  "divisionId": 2723,
+  "division": "U14 AA-A",
+  "association": null,
+  "logo": null
+ },
+ {
+  "id": "2723:south-huron-sabres",
+  "name": "South Huron Sabres",
   "divisionId": 2723,
   "division": "U14 AA-A",
   "association": null,

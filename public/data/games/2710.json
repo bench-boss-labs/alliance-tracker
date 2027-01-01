@@ -1519,7 +1519,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U10P115",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-02/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1532,9 +1532,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "PERC",
+  "venue": "PERC (PERC)",
   "code": "U10P5",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2027-01-02/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1562,9 +1562,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Blenheim",
+  "venue": "Blenheim (Blenheim)",
   "code": "U10P89",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2027-01-03/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1579,7 +1579,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U10P110",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-03/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1592,7 +1592,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U10P29",
   "liveBarn": null,
   "type": "regular",
@@ -1609,7 +1609,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U10P97",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-03/13:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1639,7 +1639,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (2 - Coors)",
   "code": "U10P76",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2946/2027-01-06/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1669,7 +1669,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U10P96",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-09/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1682,9 +1682,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "PERC",
+  "venue": "PERC (PERC)",
   "code": "U10P16",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2027-01-09/12:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1714,7 +1714,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U10P23",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-09/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1729,7 +1729,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U10P119",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-10/10:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1759,7 +1759,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U10P11",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-10/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1774,7 +1774,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U10P111",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-10/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1789,7 +1789,7 @@
   "status": "scheduled",
   "venue": "Western Fair (Chik-fil-a)",
   "code": "U10P67",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4445/2027-01-10/15:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1819,7 +1819,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U10P19",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-17/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1834,7 +1834,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U10P139",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-17/15:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -1864,7 +1864,7 @@
   "status": "scheduled",
   "venue": "Central Park (North)",
   "code": "U10P122",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4434/2027-01-22/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1877,9 +1877,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Rec Complex",
+  "venue": "Rec Complex (Rec Complex)",
   "code": "U10P39",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2027-01-23/11:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1894,7 +1894,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U10P70",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-23/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1907,9 +1907,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "PERC",
+  "venue": "PERC (PERC)",
   "code": "U10P31",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4939/2027-01-23/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1924,7 +1924,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U10P85",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2027-01-23/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1939,7 +1939,7 @@
   "status": "scheduled",
   "venue": "Activa (PJD)",
   "code": "U10P42",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4199/2027-01-24/11:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1954,7 +1954,7 @@
   "status": "scheduled",
   "venue": "Sarnia PASA (Rink 1)",
   "code": "U10P92",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4681/2027-01-24/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -1969,7 +1969,7 @@
   "status": "scheduled",
   "venue": "Komoka CW&RC (1 - Molson)",
   "code": "U10P112",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/2947/2027-01-24/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -1982,7 +1982,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U10P17",
   "liveBarn": null,
   "type": "regular",
@@ -1999,7 +1999,7 @@
   "status": "scheduled",
   "venue": "Essex (Shaheen)",
   "code": "U10P106",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4371/2027-01-24/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2014,7 +2014,7 @@
   "status": "scheduled",
   "venue": "Essex (Libro)",
   "code": "U10P132",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4370/2027-01-30/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2027,9 +2027,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Blenheim",
+  "venue": "Blenheim (Blenheim)",
   "code": "U10P93",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4518/2027-01-31/12:00",
   "type": "regular",
   "gamesheet": null
  },

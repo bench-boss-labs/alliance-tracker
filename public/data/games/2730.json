@@ -2449,7 +2449,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U16BB1",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-02/12:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2464,7 +2464,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U16B42",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-02/14:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2477,9 +2477,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Rec Complex",
+  "venue": "Rec Complex (Rec Complex)",
   "code": "U16BB45",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2027-01-02/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2509,7 +2509,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16B4",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2027-01-03/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2524,7 +2524,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U16B9",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2027-01-03/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2539,7 +2539,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U16BB56",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-03/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2554,7 +2554,7 @@
   "status": "scheduled",
   "venue": "Appleby (3)",
   "code": "U16B30",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4334/2027-01-03/17:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2569,7 +2569,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16BB16",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2027-01-03/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2584,7 +2584,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U16B18",
-  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2026-12-11/19:30",
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2027-01-08/19:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2597,7 +2597,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Lambeth",
+  "venue": "Lambeth (Lambeth)",
   "code": "U16B6",
   "liveBarn": null,
   "type": "regular",
@@ -2614,7 +2614,7 @@
   "status": "scheduled",
   "venue": "Mr Lube + Tires (Red)",
   "code": "U16B11",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/241/2027-01-09/12:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2659,7 +2659,7 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U16B22",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2027-01-09/19:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2689,7 +2689,7 @@
   "status": "scheduled",
   "venue": "Sportsworld (Spectator)",
   "code": "U16BB32",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4167/2027-01-10/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2702,9 +2702,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U16BB41",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-10/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2719,7 +2719,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16BB48",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2027-01-10/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2732,9 +2732,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U16BB7",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-16/18:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2749,7 +2749,7 @@
   "status": "scheduled",
   "venue": "Bostwick (B)",
   "code": "U16B2",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5026/2027-01-16/18:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2764,7 +2764,7 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U16B46",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2027-01-16/20:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2777,7 +2777,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Civic Centre",
+  "venue": "Civic Centre (Civic Centre)",
   "code": "U16BB21",
   "liveBarn": null,
   "type": "regular",
@@ -2794,7 +2794,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16B34",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-17/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2809,7 +2809,7 @@
   "status": "scheduled",
   "venue": "Joe Thornton CC (Presstran)",
   "code": "U16BB46",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4356/2027-01-17/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2839,7 +2839,7 @@
   "status": "scheduled",
   "venue": "Activa (Tom Graham)",
   "code": "U16B10",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4200/2027-01-23/19:15",
   "type": "regular",
   "gamesheet": null
  },
@@ -2869,7 +2869,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16B12",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2027-01-24/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2884,7 +2884,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16B38",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-24/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2897,9 +2897,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Oakridge",
+  "venue": "Oakridge (Oakridge)",
   "code": "U16BB42",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/5029/2027-01-24/19:00",
   "type": "regular",
   "gamesheet": null
  },
@@ -2912,7 +2912,7 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Lambeth",
+  "venue": "Lambeth (Lambeth)",
   "code": "U16B53",
   "liveBarn": null,
   "type": "regular",
@@ -2927,9 +2927,9 @@
   "awayScore": null,
   "homeScore": null,
   "status": "scheduled",
-  "venue": "Rec Complex",
+  "venue": "Rec Complex (Rec Complex)",
   "code": "U16BB34",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4592/2027-01-30/16:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2959,7 +2959,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16BB12",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2027-01-31/16:30",
   "type": "regular",
   "gamesheet": null
  },
@@ -2974,7 +2974,7 @@
   "status": "scheduled",
   "venue": "Reeves CC (Red)",
   "code": "U16B52",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4269/2027-01-31/17:45",
   "type": "regular",
   "gamesheet": null
  },
@@ -2989,7 +2989,7 @@
   "status": "scheduled",
   "venue": "Appleby (2)",
   "code": "U16B56",
-  "liveBarn": null,
+  "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4333/2027-01-31/18:30",
   "type": "regular",
   "gamesheet": null
  },
