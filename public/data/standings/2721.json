@@ -1,6 +1,6 @@
 {
  "divisionId": 2721,
- "updatedAt": "2026-12-28T19:02:16.072Z",
+ "updatedAt": "2027-01-02T17:54:47.092Z",
  "regular": [
   {
    "name": "",
@@ -333,6 +333,21 @@
    "name": "Tier 2 - B",
    "rows": [
     {
+     "team": "Oakridge Aeros",
+     "teamId": "odb-97227",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
+     "gp": 3,
+     "w": 2,
+     "l": 0,
+     "t": 1,
+     "pts": 5,
+     "gf": 12,
+     "ga": 9,
+     "diff": 3,
+     "l10": "2-0-1",
+     "strk": "W2"
+    },
+    {
      "team": "Brantford 99ers",
      "teamId": "odb-97231",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100007.png",
@@ -344,21 +359,6 @@
      "gf": 7,
      "ga": 4,
      "diff": 3,
-     "l10": "1-0-1",
-     "strk": "W1"
-    },
-    {
-     "team": "Oakridge Aeros",
-     "teamId": "odb-97227",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 2,
-     "w": 1,
-     "l": 0,
-     "t": 1,
-     "pts": 3,
-     "gf": 8,
-     "ga": 7,
-     "diff": 1,
      "l10": "1-0-1",
      "strk": "W1"
     },
@@ -408,6 +408,21 @@
      "strk": "L2"
     },
     {
+     "team": "Woodstock Jr Navy Vets",
+     "teamId": "odb-97232",
+     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
+     "gp": 1,
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pts": 0,
+     "gf": 2,
+     "ga": 4,
+     "diff": -2,
+     "l10": "0-1",
+     "strk": "L1"
+    },
+    {
      "team": "London Bandits",
      "teamId": "odb-97225",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100077.png",
@@ -421,21 +436,6 @@
      "diff": -9,
      "l10": "0-2",
      "strk": "L2"
-    },
-    {
-     "team": "Woodstock Jr Navy Vets",
-     "teamId": "odb-97232",
-     "logo": "https://mbswcdn.com/img/theonedb/associations/100070.png",
-     "gp": 0,
-     "w": 0,
-     "l": 0,
-     "t": 0,
-     "pts": 0,
-     "gf": 0,
-     "ga": 0,
-     "diff": 0,
-     "l10": "0-0",
-     "strk": "-"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "divisionId": 2712,
- "updatedAt": "2027-01-02T17:22:18.945Z",
+ "updatedAt": "2027-01-02T17:53:16.806Z",
  "regular": [
   {
    "name": "East Division",
@@ -179,16 +179,16 @@
      "team": "Oakridge Aeros",
      "teamId": "odb-97178",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100067.png",
-     "gp": 18,
+     "gp": 19,
      "w": 8,
-     "l": 6,
+     "l": 7,
      "t": 4,
      "pts": 20,
-     "gf": 62,
-     "ga": 64,
-     "diff": -2,
-     "l10": "5-4-1",
-     "strk": "T1"
+     "gf": 63,
+     "ga": 67,
+     "diff": -4,
+     "l10": "4-5-1",
+     "strk": "L1"
     },
     {
      "team": "London Bandits",
