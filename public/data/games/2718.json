@@ -2468,14 +2468,17 @@
   "start": "2027-01-02T10:30:00-05:00",
   "away": "Sarnia Jr. Sting",
   "home": "St. Thomas Jr Stars",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 6,
+  "homeScore": 5,
+  "status": "final",
   "venue": "Joe Thornton CC (STMHA)",
   "code": "U12BB18",
   "liveBarn": "https://join.livebarn.com/mzxCcjP?rsLandingPage=https://livebarn.com/en/video/4355/2027-01-02/10:30",
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3260886
+  }
  },
  {
   "id": 2471078,

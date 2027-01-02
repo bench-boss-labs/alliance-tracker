@@ -1910,14 +1910,17 @@
   "start": "2027-01-02T10:15:00-05:00",
   "away": "Oakridge Aeros",
   "home": "Cambridge Hawks",
-  "awayScore": null,
-  "homeScore": null,
-  "status": "scheduled",
+  "awayScore": 1,
+  "homeScore": 3,
+  "status": "final",
   "venue": "Sports Park (2)",
   "code": "U11B5",
   "liveBarn": null,
   "type": "regular",
-  "gamesheet": null
+  "gamesheet": {
+   "season": 15449,
+   "game": 3260809
+  }
  },
  {
   "id": 2470967,

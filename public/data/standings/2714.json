@@ -1,6 +1,6 @@
 {
  "divisionId": 2714,
- "updatedAt": "2026-12-24T01:24:48.214Z",
+ "updatedAt": "2027-01-02T17:22:49.043Z",
  "regular": [
   {
    "name": "",
@@ -271,16 +271,16 @@
      "team": "St. Thomas Jr Stars",
      "teamId": "odb-97050",
      "logo": "https://mbswcdn.com/img/theonedb/associations/100064.png",
-     "gp": 4,
+     "gp": 5,
      "w": 0,
-     "l": 2,
+     "l": 3,
      "t": 2,
      "pts": 2,
-     "gf": 11,
-     "ga": 15,
-     "diff": -4,
-     "l10": "0-2-2",
-     "strk": "T1"
+     "gf": 13,
+     "ga": 18,
+     "diff": -5,
+     "l10": "0-3-2",
+     "strk": "L1"
     }
    ]
   },
